@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T08:53:46.670Z",
+  "generatedAt": "2026-11-29T08:42:10.455Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,22 @@
     },
     {
       "name": "Simon Willison",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "description": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetical…",
+      "content": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here previously</a>), you're very likely to get a useful result, and you may even get one that's aesthetical…",
+      "publishedAt": "2026-11-28T17:45:40.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p> <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!</p> <div style=\"display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;\"> <img src=\"https://raw.githubuser…",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p> <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!</p> <div style=\"display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;\"> <img src=\"https://raw.githubuser…",
+      "publishedAt": "2026-11-28T06:28:23.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "datasette-charts 0.4a0",
       "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p> <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional…",
@@ -164,22 +180,6 @@
       "description": "<p><strong><a href=\"https://www.sqlite.org/rsync.html\">sqlite3_rsync: Database Remote-Copy Tool For SQLite</a></strong></p> This additional SQLite tool has been around for a while now - it was added as \"experimental\" <a href=\"https://www.sqlite.org/releaselog/3_47_0.html\">in SQLite 3.47.0 in October 2024</a> and enhanced in <a href=\"https://www.sqlite.org/releaselog/3_50_0.html\">SQLite 3.50.0 in May 2025</a>. It was only today that I understood one of its most attractive characteristics.</p> <p…",
       "content": "<p><strong><a href=\"https://www.sqlite.org/rsync.html\">sqlite3_rsync: Database Remote-Copy Tool For SQLite</a></strong></p> This additional SQLite tool has been around for a while now - it was added as \"experimental\" <a href=\"https://www.sqlite.org/releaselog/3_47_0.html\">in SQLite 3.47.0 in October 2024</a> and enhanced in <a href=\"https://www.sqlite.org/releaselog/3_50_0.html\">SQLite 3.50.0 in May 2025</a>. It was only today that I understood one of its most attractive characteristics.</p> <p…",
       "publishedAt": "2026-11-26T06:08:25.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "The New York Times warns photographers not to update Photoshop over AI features",
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "description": "<p><a href=\"https://news.ycombinator.com/item?id=50647673#50651685\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50647673\">The New York Times warns photographers not to update Photoshop over AI features</a> &mdash; Hacker News.</p><p>I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photograph…",
-      "content": "<p><a href=\"https://news.ycombinator.com/item?id=50647673#50651685\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50647673\">The New York Times warns photographers not to update Photoshop over AI features</a> &mdash; Hacker News.</p><p>I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photograph…",
-      "publishedAt": "2026-11-26T05:08:46.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Quoting Scott Aaronson",
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "description": "<blockquote cite=\"https://scottaaronson.blog/?p=10379\"><p>It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you <em>some</em> idea of how our resolution into the complexity-theoretic universe, and the whole univer…",
-      "content": "<blockquote cite=\"https://scottaaronson.blog/?p=10379\"><p>It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you <em>some</em> idea of how our resolution into the complexity-theoretic universe, and the whole univer…",
-      "publishedAt": "2026-11-25T23:26:32.000Z"
     },
     {
       "name": "Julia Evans",

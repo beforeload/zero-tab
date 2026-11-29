@@ -1,39 +1,87 @@
 {
-  "generatedAt": "2026-11-28T08:53:46.670Z",
+  "generatedAt": "2026-11-29T08:42:10.455Z",
   "x": [
+    {
+      "name": "Anthropic",
+      "handle": "AnthropicAI",
+      "tweets": [
+        {
+          "id": "2123822989154369958",
+          "text": "_id_str\":\"2123822989154369958\",\"created_at\":\"Fri Nov 20 16:57:13 +0000 2026\",\"display_text_range\":[0,150],\"entities\":{\"media\":[{\"additional_media_info\":{\"description\":\"Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead.\",\"embeddable\":true,\"monetizable\":false,\"title\":\"The making of Anthropic\"},\"display_url\":\"pic.x.com/AkKNhIxLXS\",\"expanded_url\":\"",
+          "createdAt": "2026-11-20T16:57:13.000Z",
+          "url": "https://x.com/AnthropicAI/status/2123822989154369958"
+        },
+        {
+          "id": "2123431689934291083",
+          "text": "\":\"2126959912427716603\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"2123431689934291083\",\"created_at\":\"Thu Nov 19 15:02:20 +0000 2026\",\"display_text_range\":[0,0],\"entities\":{\"media\":[{\"additional_media_info\":{\"description\":\"\",\"embeddable\":true,\"monetizable\":false,\"title\":\"What we make of this moment, will make this moment.\"},\"display_url\":\"pic.x.com/Xa0ucYLnMN\",\"expanded_url\":\"",
+          "createdAt": "2026-11-19T15:02:20.000Z",
+          "url": "https://x.com/AnthropicAI/status/2123431689934291083"
+        },
+        {
+          "id": "2118073667858887068",
+          "text": "\"conversation_id_str\":\"2118073665296228863\",\"created_at\":\"Wed Nov 04 20:11:28 +0000 2026\",\"display_text_range\":[0,52],\"entities\":{\"urls\":[{\"display_url\":\"www-cdn.anthropic.com/76e55fbe85697a…\",\"expanded_url\":\"https://www-cdn.anthropic.com/76e55fbe85697afbaae16b839498dc00797dec30.pdf\",\"indices\":[29,52],\"url\":\"https://t.co/endRhOCTko\"}],\"media\":[{\"display_url\":\"pic.x.com/C2TO3Z4sAS\",\"expanded_url\":\"",
+          "createdAt": "2026-11-04T20:11:28.000Z",
+          "url": "https://x.com/AnthropicAI/status/2118073667858887068"
+        },
+        {
+          "id": "2116349211549843666",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-2116349211549843666\",\"sort_index\":\"2126959912427716590\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"2116349211549843666\",\"created_at\":\"Sat Oct 31 01:59:06 +0000 2026\",\"display_text_range\":[0,273],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/jlmo21NCLZ\",\"expanded_url\":\"",
+          "createdAt": "2026-10-31T01:59:06.000Z",
+          "url": "https://x.com/AnthropicAI/status/2116349211549843666"
+        }
+      ]
+    },
     {
       "name": "Guillermo Rauch",
       "handle": "rauchg",
       "tweets": [
         {
-          "id": "2089179650891432270",
-          "text": "[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel)",
-          "createdAt": "2026-11-28T08:53:50.301Z",
-          "url": "https://x.com/rauchg/status/2089179650891432270"
+          "id": "1198962361941446657",
+          "text": "e,\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1198962361941446657\",\"sort_index\":\"2126959913878945791\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1198962361941446657\",\"created_at\":\"Mon Nov 25 13:51:17 +0000 2019\",\"display_text_range\":[0,0],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/Ndyy2WVL2d\",\"expanded_url\":\"",
+          "createdAt": "2019-11-25T13:51:17.000Z",
+          "url": "https://x.com/rauchg/status/1198962361941446657"
         },
         {
-          "id": "2126503317786530105",
-          "text": "## Guillermo Rauch’s posts",
-          "createdAt": "2026-11-28T08:53:50.301Z",
-          "url": "https://x.com/rauchg/status/2126503317786530105"
+          "id": "1860140704334541243",
+          "text": ",\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1860140704334541243\",\"sort_index\":\"2126959913878945789\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1860140704334541243\",\"created_at\":\"Sat Nov 23 01:57:58 +0000 2024\",\"display_text_range\":[0,21],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/hD1sYnBhW8\",\"expanded_url\":\"",
+          "createdAt": "2024-11-23T01:57:58.000Z",
+          "url": "https://x.com/rauchg/status/1860140704334541243"
         },
         {
-          "id": "2126434620816384451",
-          "text": "jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 10: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [5h](https://x.com/rauchg/status/2126503317786530105) Everyday is breakthrough day [23](https://x.com/compose/post?in_reply_to=2126503317786530105) 21 291 14K",
-          "createdAt": "2026-11-28T08:53:50.302Z",
-          "url": "https://x.com/rauchg/status/2126434620816384451"
+          "id": "1972669025525158031",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1972669025525158031\",\"sort_index\":\"2126959913878945788\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1972669025525158031\",\"created_at\":\"Mon Sep 29 14:25:20 +0000 2025\",\"display_text_range\":[0,279],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/zENBbRig2L\",\"expanded_url\":\"",
+          "createdAt": "2025-09-29T14:25:20.000Z",
+          "url": "https://x.com/rauchg/status/1972669025525158031"
         },
         {
-          "id": "2126416223592473046",
-          "text": "rmon](https://x.com/alecharmon) [10h](https://x.com/alecharmon/status/2126432291123777876) Upgraded [@floraai](https://x.com/floraai) to Vercel's WDK 5.8 today. Orchestration wall time −15%. End-to-end generations −3%. Zero code changes. Hats off to the [@vercel](https://x.com/vercel) Workflow team 👏 [21](https://x.com/compose/post?in_reply_to=2126434620816384451) 3 102 19K",
-          "createdAt": "2026-11-28T08:53:50.302Z",
-          "url": "https://x.com/rauchg/status/2126416223592473046"
+          "id": "1963035563587740149",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1963035563587740149\",\"sort_index\":\"2126959913878945786\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1963035563587740149\",\"created_at\":\"Wed Sep 03 00:25:24 +0000 2025\",\"display_text_range\":[0,188],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/DSmYFzhOII\",\"expanded_url\":\"",
+          "createdAt": "2025-09-03T00:25:24.000Z",
+          "url": "https://x.com/rauchg/status/1963035563587740149"
         },
         {
-          "id": "2126359827849114040",
-          "text": "bsolutely unreal. It runs a full Linux kernal and distro in a browser tab. No tricks. The full thing. It can run coding agents, it can even run Chrome inside Chrome 🤯 and it's… fast!? [Video 3](blob:https://x.com/44ede65c-e1a3-4521-b3de-334c6b12d838) [Pooya Parsa](https://x.com/_pi0_) [205](https://x.com/compose/post?in_reply_to=2126416223592473046) 430 4.1K 182K",
-          "createdAt": "2026-11-28T08:53:50.302Z",
-          "url": "https://x.com/rauchg/status/2126359827849114040"
+          "id": "1874130110120706556",
+          "text": "\"display_text_range\":[0,173],\"entities\":{\"urls\":[{\"display_url\":\"doom-captcha.vercel.app\",\"expanded_url\":\"http://doom-captcha.vercel.app\",\"indices\":[8,31],\"url\":\"https://t.co/YtUfA7fIyM\"}],\"user_mentions\":[{\"id_str\":\"1711764162290847745\",\"indices\":[169,172],\"name\":\"v0\",\"screen_name\":\"v0\"}],\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/kv6TAbJglx\",\"expanded_url\":\"",
+          "createdAt": "2024-12-31T16:26:52.000Z",
+          "url": "https://x.com/rauchg/status/1874130110120706556"
+        },
+        {
+          "id": "1907132415560335674",
+          "text": ",\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1907132415560335674\",\"sort_index\":\"2126959913878945779\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1907132415560335674\",\"created_at\":\"Tue Apr 01 18:06:15 +0000 2025\",\"display_text_range\":[0,95],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/7eNiX1CoF3\",\"expanded_url\":\"",
+          "createdAt": "2025-04-01T18:06:15.000Z",
+          "url": "https://x.com/rauchg/status/1907132415560335674"
+        },
+        {
+          "id": "1264295947938365440",
+          "text": "0\",\"sort_index\":\"2126959913878945776\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1264295947938365440\",\"created_at\":\"Sat May 23 20:43:38 +0000 2020\",\"display_text_range\":[0,36],\"entities\":{\"urls\":[{\"display_url\":\"latex.now.sh\",\"expanded_url\":\"https://latex.now.sh\",\"indices\":[12,35],\"url\":\"https://t.co/n2ETCmle2k\"}],\"media\":[{\"display_url\":\"pic.x.com/guHkIgW1oS\",\"expanded_url\":\"",
+          "createdAt": "2020-05-23T20:43:38.000Z",
+          "url": "https://x.com/rauchg/status/1264295947938365440"
+        },
+        {
+          "id": "1976383911724044554",
+          "text": "\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1976383911724044554\",\"created_at\":\"Thu Oct 09 20:26:58 +0000 2025\",\"display_text_range\":[0,147],\"entities\":{\"user_mentions\":[{\"id_str\":\"31206819\",\"indices\":[13,20],\"name\":\"shadcn\",\"screen_name\":\"shadcn\"},{\"id_str\":\"13334762\",\"indices\":[58,65],\"name\":\"GitHub\",\"screen_name\":\"github\"}],\"media\":[{\"display_url\":\"pic.x.com/HY7OIVDLr0\",\"expanded_url\":\"",
+          "createdAt": "2025-10-09T20:26:58.000Z",
+          "url": "https://x.com/rauchg/status/1976383911724044554"
         }
       ]
     },
@@ -42,34 +90,106 @@
       "handle": "simonw",
       "tweets": [
         {
-          "id": "2125998873252605954",
-          "text": "[simonwillison.net](https://t.co/p4R0XiEYEc)",
-          "createdAt": "2026-11-28T08:53:50.828Z",
-          "url": "https://x.com/simonw/status/2125998873252605954"
+          "id": "1555626060384911360",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1555626060384911360\",\"sort_index\":\"2126959915875434494\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1555626060384911360\",\"created_at\":\"Fri Aug 05 18:45:29 +0000 2022\",\"display_text_range\":[0,112],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/xQ3Vm8p2XW\",\"expanded_url\":\"",
+          "createdAt": "2022-08-05T18:45:29.000Z",
+          "url": "https://x.com/simonw/status/1555626060384911360"
         },
         {
-          "id": "2125816458911600681",
-          "text": "s/2125767584477790270) I get a few emails a day from people who have applied for jobs at Cloudflare and want me to consider them. A few years ago such an email was rare and a sign that someone was really excited about Cloudflare Workers specifically and were not just sending resumes to 100 companies. [163](https://x.com/compose/post?in_reply_to=2125998873252605954) 23 660 70K",
-          "createdAt": "2026-11-28T08:53:50.828Z",
-          "url": "https://x.com/simonw/status/2125816458911600681"
+          "id": "1943444289742332034",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1943444289742332034\",\"sort_index\":\"2126959915875434492\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1943444289742332034\",\"created_at\":\"Thu Jul 10 22:56:40 +0000 2025\",\"display_text_range\":[0,186],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/jlOJE5gYFN\",\"expanded_url\":\"",
+          "createdAt": "2025-07-10T22:56:40.000Z",
+          "url": "https://x.com/simonw/status/1943444289742332034"
         },
         {
-          "id": "2125640464863056148",
-          "text": "us Next (5.6/6) to make an Anthropic-style launch video for \"Claude Pelican 1\", a fake model that only generates SVG pelicans on bicycles gave it their real launch videos as refs. it actually looks like an official ad lol [Video 3](blob:https://x.com/9309cac7-3694-4d80-b127-bc5db8a07610) [86](https://x.com/compose/post?in_reply_to=2125816458911600681) 53 2K 118K",
-          "createdAt": "2026-11-28T08:53:50.828Z",
-          "url": "https://x.com/simonw/status/2125640464863056148"
+          "id": "1864737207111815177",
+          "text": ",\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1864737207111815177\",\"sort_index\":\"2126959915875434489\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1864737207111815177\",\"created_at\":\"Thu Dec 05 18:22:49 +0000 2024\",\"display_text_range\":[0,55],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/JFNNZ4d3sU\",\"expanded_url\":\"",
+          "createdAt": "2024-12-05T18:22:49.000Z",
+          "url": "https://x.com/simonw/status/1864737207111815177"
         },
         {
-          "id": "2125619997796123135",
-          "text": "=medium) [![Image 12: @altinsmaili](https://pbs.twimg.com/profile_images/2089622054509178880/nDzJnP6__normal.jpg) Altin](https://x.com/altinsmaili/status/2120264712722272559) 00:24![Image 13: @altinsmaili](https://pbs.twimg.com/profile_images/2089622054509178880/nDzJnP6__normal.jpg) Altin [156](https://x.com/compose/post?in_reply_to=2125640464863056148) 10 214 33K",
-          "createdAt": "2026-11-28T08:53:50.828Z",
-          "url": "https://x.com/simonw/status/2125619997796123135"
+          "id": "1539038172599836672",
+          "text": "cation\":\"\",\"conversation_id_str\":\"1539038172599836672\",\"created_at\":\"Tue Jun 21 00:11:08 +0000 2022\",\"display_text_range\":[0,140],\"entities\":{\"urls\":[{\"display_url\":\"til.simonwillison.net/sqlite/one-lin…\",\"expanded_url\":\"https://til.simonwillison.net/sqlite/one-line-csv-operations\",\"indices\":[117,140],\"url\":\"https://t.co/DsBYv0CbwN\"}],\"media\":[{\"display_url\":\"pic.x.com/3FQKRrTYx3\",\"expanded_url\":\"",
+          "createdAt": "2022-06-21T00:11:08.000Z",
+          "url": "https://x.com/simonw/status/1539038172599836672"
         },
         {
-          "id": "2125369126877286662",
-          "text": "## Log in or sign up for X",
-          "createdAt": "2026-11-28T08:53:50.828Z",
-          "url": "https://x.com/simonw/status/2125369126877286662"
+          "id": "1941190140380201431",
+          "text": "34487\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1941190140380201431\",\"created_at\":\"Fri Jul 04 17:39:29 +0000 2025\",\"display_text_range\":[0,163],\"entities\":{\"urls\":[{\"display_url\":\"github.com/awwaiid/gremllm\",\"expanded_url\":\"https://github.com/awwaiid/gremllm\",\"indices\":[140,163],\"url\":\"https://t.co/z2fHhirW9z\"}],\"media\":[{\"display_url\":\"pic.x.com/4Ze37zvumS\",\"expanded_url\":\"",
+          "createdAt": "2025-07-04T17:39:29.000Z",
+          "url": "https://x.com/simonw/status/1941190140380201431"
+        },
+        {
+          "id": "1810731216796324080",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1810731216796324080\",\"sort_index\":\"2126959915875434486\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1810731216796324080\",\"created_at\":\"Tue Jul 09 17:42:18 +0000 2024\",\"display_text_range\":[0,263],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/C9tysLBxwd\",\"expanded_url\":\"",
+          "createdAt": "2024-07-09T17:42:18.000Z",
+          "url": "https://x.com/simonw/status/1810731216796324080"
+        },
+        {
+          "id": "1945108916309746077",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1945108916309746077\",\"sort_index\":\"2126959915875434483\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1945108916309746077\",\"created_at\":\"Tue Jul 15 13:11:18 +0000 2025\",\"display_text_range\":[0,144],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/8U03VaIXsn\",\"expanded_url\":\"",
+          "createdAt": "2025-07-15T13:11:18.000Z",
+          "url": "https://x.com/simonw/status/1945108916309746077"
+        },
+        {
+          "id": "1926636807875158060",
+          "text": "434482\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1926636807875158060\",\"created_at\":\"Sun May 25 13:49:44 +0000 2025\",\"display_text_range\":[0,279],\"entities\":{\"user_mentions\":[{\"id_str\":\"1656536425087500288\",\"indices\":[158,172],\"name\":\"Pliny the Liberator 🐉󠅫󠄼󠄿󠅆󠄵󠄐󠅀󠄼󠄹󠄾󠅉󠅭\",\"screen_name\":\"elder_plinius\"}],\"media\":[{\"display_url\":\"pic.x.com/qDKnViikkS\",\"expanded_url\":\"",
+          "createdAt": "2025-05-25T13:49:44.000Z",
+          "url": "https://x.com/simonw/status/1926636807875158060"
+        }
+      ]
+    },
+    {
+      "name": "Addy Osmani",
+      "handle": "addyosmani",
+      "tweets": [
+        {
+          "id": "1568693483845877760",
+          "text": "\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1568693483845877760\",\"sort_index\":\"2126959918048083967\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1568693483845877760\",\"created_at\":\"Sat Sep 10 20:10:46 +0000 2022\",\"display_text_range\":[0,30],\"entities\":{\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/k88CJVWz8g\",\"expanded_url\":\"",
+          "createdAt": "2022-09-10T20:10:46.000Z",
+          "url": "https://x.com/addyosmani/status/1568693483845877760"
+        },
+        {
+          "id": "1114777583302799360",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1114777583302799360\",\"sort_index\":\"2126959918048083966\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1114777583302799360\",\"created_at\":\"Sun Apr 07 06:31:02 +0000 2019\",\"display_text_range\":[0,207],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/luCHEfLkKD\",\"expanded_url\":\"",
+          "createdAt": "2019-04-07T06:31:02.000Z",
+          "url": "https://x.com/addyosmani/status/1114777583302799360"
+        },
+        {
+          "id": "1593447283042881543",
+          "text": "\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1593447283042881543\",\"sort_index\":\"2126959918048083965\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1593447283042881543\",\"created_at\":\"Fri Nov 18 03:33:31 +0000 2022\",\"display_text_range\":[0,43],\"entities\":{\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/ju73TlLZ2G\",\"expanded_url\":\"",
+          "createdAt": "2022-11-18T03:33:31.000Z",
+          "url": "https://x.com/addyosmani/status/1593447283042881543"
+        },
+        {
+          "id": "1253956913659703297",
+          "text": "\"entry_id\":\"tweet-1253956913659703297\",\"sort_index\":\"2126959918048083964\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1253956913659703297\",\"created_at\":\"Sat Apr 25 08:00:00 +0000 2020\",\"display_text_range\":[0,72],\"entities\":{\"media\":[{\"additional_media_info\":{\"description\":\"\",\"embeddable\":true,\"monetizable\":false,\"title\":\"\"},\"display_url\":\"pic.x.com/q5sXfElZGR\",\"expanded_url\":\"",
+          "createdAt": "2020-04-25T08:00:00.000Z",
+          "url": "https://x.com/addyosmani/status/1253956913659703297"
+        },
+        {
+          "id": "1110791058538024960",
+          "text": "8024960\",\"sort_index\":\"2126959918048083962\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1110791058538024960\",\"created_at\":\"Wed Mar 27 06:30:00 +0000 2019\",\"display_text_range\":[0,106],\"entities\":{\"urls\":[{\"display_url\":\"remove.bg\",\"expanded_url\":\"https://remove.bg\",\"indices\":[0,23],\"url\":\"https://t.co/J14rZYL8j5\"}],\"media\":[{\"display_url\":\"pic.x.com/PTnv5yqzBk\",\"expanded_url\":\"",
+          "createdAt": "2019-03-27T06:30:00.000Z",
+          "url": "https://x.com/addyosmani/status/1110791058538024960"
+        },
+        {
+          "id": "1275322697933881344",
+          "text": ",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1275322697933881344\",\"sort_index\":\"2126959918048083961\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1275322697933881344\",\"created_at\":\"Tue Jun 23 07:00:00 +0000 2020\",\"display_text_range\":[0,106],\"entities\":{\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/R4rzDJ36R9\",\"expanded_url\":\"",
+          "createdAt": "2020-06-23T07:00:00.000Z",
+          "url": "https://x.com/addyosmani/status/1275322697933881344"
+        },
+        {
+          "id": "1162789789818474496",
+          "text": "location\":\"\",\"conversation_id_str\":\"1162789789818474496\",\"created_at\":\"Sat Aug 17 18:14:24 +0000 2019\",\"display_text_range\":[0,222],\"entities\":{\"urls\":[{\"display_url\":\"frankforce.com/?p=6378\",\"expanded_url\":\"http://frankforce.com/?p=6378\",\"indices\":[52,75],\"url\":\"https://t.co/SmCQzqLmVk\"}],\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/nspJxGWX8p\",\"expanded_url\":\"",
+          "createdAt": "2019-08-17T18:14:24.000Z",
+          "url": "https://x.com/addyosmani/status/1162789789818474496"
+        },
+        {
+          "id": "1520655031036354560",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1520655031036354560\",\"sort_index\":\"2126959918048083959\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1520655031036354560\",\"created_at\":\"Sun May 01 06:43:06 +0000 2022\",\"display_text_range\":[0,168],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/JPbNfEewfk\",\"expanded_url\":\"",
+          "createdAt": "2022-05-01T06:43:06.000Z",
+          "url": "https://x.com/addyosmani/status/1520655031036354560"
         }
       ]
     },
@@ -78,34 +198,52 @@
       "handle": "swyx",
       "tweets": [
         {
-          "id": "1281424520100737025",
-          "text": "## Log in or sign up for X",
-          "createdAt": "2026-11-28T08:53:55.430Z",
-          "url": "https://x.com/swyx/status/1281424520100737025"
+          "id": "1638968071129030658",
+          "text": ",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1638968071129030658\",\"sort_index\":\"2126959919973269502\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1638968071129030658\",\"created_at\":\"Thu Mar 23 18:16:53 +0000 2023\",\"display_text_range\":[0,280],\"entities\":{\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/RmzlnvuX5F\",\"expanded_url\":\"",
+          "createdAt": "2023-03-23T18:16:53.000Z",
+          "url": "https://x.com/swyx/status/1638968071129030658"
         },
         {
-          "id": "2126528882262348003",
-          "text": "atus/1281424520100737025) 💁‍♂️ How to Play Long Term Games: Systems > Goals Discipline > Motivation Trust > Distrust Principles > Tactics Writing > Reading Vulnerability > Confidence North Stars > Low Hanging Fruit Trends > News Habits > Sprints Questions > Answers Problems > Solutions People > Projects [427](https://x.com/compose/post?in_reply_to=1281424520100737025) 1K 5.9K",
-          "createdAt": "2026-11-28T08:53:55.430Z",
-          "url": "https://x.com/swyx/status/2126528882262348003"
+          "id": "1638550858073006089",
+          "text": "9919973269501\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1638550858073006089\",\"created_at\":\"Wed Mar 22 14:39:02 +0000 2023\",\"display_text_range\":[0,280],\"entities\":{\"user_mentions\":[{\"id_str\":\"14237533\",\"indices\":[16,23],\"name\":\"Thomas Dohmke\",\"screen_name\":\"ashtom\"}],\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/CVgagooOg8\",\"expanded_url\":\"",
+          "createdAt": "2023-03-22T14:39:02.000Z",
+          "url": "https://x.com/swyx/status/1638550858073006089"
         },
         {
-          "id": "2126352854394790172",
-          "text": "_normal.jpg)](https://x.com/Pragmatic_Eng) [@GergelyOrosz](https://x.com/GergelyOrosz) [9h](https://x.com/GergelyOrosz/status/2126458072596140248) Feels like the most straightforward way these days get an offer from Anthropic or OpenAI is “work at Cloudflare” (which itself is hard enough to do fwiw) [17](https://x.com/compose/post?in_reply_to=2126528882262348003) 11 213 12K",
-          "createdAt": "2026-11-28T08:53:55.430Z",
-          "url": "https://x.com/swyx/status/2126352854394790172"
+          "id": "1640491430874591232",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1640491430874591232\",\"sort_index\":\"2126959919973269500\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1640491430874591232\",\"created_at\":\"Mon Mar 27 23:10:10 +0000 2023\",\"display_text_range\":[0,280],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/HIJy8zXBT9\",\"expanded_url\":\"",
+          "createdAt": "2023-03-27T23:10:10.000Z",
+          "url": "https://x.com/swyx/status/1640491430874591232"
         },
         {
-          "id": "2126201671026180469",
-          "text": "followers 🥹 to give thanks: i’m cooking up banked reset & fixing papercuts 🧚🏻‍♀️ how can [@antigravity](https://x.com/antigravity) be improved? ![Image 20: Image](https://pbs.twimg.com/media/HX9TiGqakAAOJ88?format=jpg&name=large) [](https://x.com/eliza_huang/status/2125509510630678798/photo/1) [102](https://x.com/compose/post?in_reply_to=2126352854394790172) 48 1.1K 117K",
-          "createdAt": "2026-11-28T08:53:55.430Z",
-          "url": "https://x.com/swyx/status/2126201671026180469"
+          "id": "1610247438958481408",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1610247438958481408\",\"sort_index\":\"2126959919973269499\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1610247438958481408\",\"created_at\":\"Tue Jan 03 12:11:21 +0000 2023\",\"display_text_range\":[0,280],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/wMmaq4EgWZ\",\"expanded_url\":\"",
+          "createdAt": "2023-01-03T12:11:21.000Z",
+          "url": "https://x.com/swyx/status/1610247438958481408"
         },
         {
-          "id": "2126106139582677088",
-          "text": "Store. It requires a Rex Server running on another device so maybe a hint that a full public release is imminent… in the meantime enjoy the startup animation and screenshots. 😎 [apps.apple.com/us/app/rex-by-…](https://t.co/pj5gq818my \"https://apps.apple.com/us/app/rex-by-superlogical/id6813649254\") [113](https://x.com/compose/post?in_reply_to=2126201671026180469) 39 767 107K",
-          "createdAt": "2026-11-28T08:53:55.430Z",
-          "url": "https://x.com/swyx/status/2126106139582677088"
+          "id": "1536832603411451905",
+          "text": "\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1536832603411451905\",\"created_at\":\"Tue Jun 14 22:07:00 +0000 2022\",\"display_text_range\":[0,109],\"entities\":{\"urls\":[{\"display_url\":\"linuxjournal.com/content/git-or…\",\"expanded_url\":\"https://www.linuxjournal.com/content/git-origin-story\",\"indices\":[86,109],\"url\":\"https://t.co/qEYYeWrdCV\"}],\"media\":[{\"display_url\":\"pic.x.com/AAZquBJS2I\",\"expanded_url\":\"",
+          "createdAt": "2022-06-14T22:07:00.000Z",
+          "url": "https://x.com/swyx/status/1536832603411451905"
+        },
+        {
+          "id": "1605620985624788993",
+          "text": "com/klwtts/status/1513299173482942467\",\"url\":\"https://t.co/wBAwoTackF\"}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1605620985624788993\",\"sort_index\":\"2126959919973269495\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1605620985624788993\",\"created_at\":\"Wed Dec 21 17:47:28 +0000 2022\",\"display_text_range\":[0,131],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/nQKPh21G7X\",\"expanded_url\":\"",
+          "createdAt": "2022-12-21T17:47:28.000Z",
+          "url": "https://x.com/swyx/status/1605620985624788993"
+        },
+        {
+          "id": "1657578738345979905",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1657578738345979905\",\"sort_index\":\"2126959919973269494\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1657578738345979905\",\"created_at\":\"Sun May 14 02:49:02 +0000 2023\",\"display_text_range\":[0,277],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/oTcv43YZRu\",\"expanded_url\":\"",
+          "createdAt": "2023-05-14T02:49:02.000Z",
+          "url": "https://x.com/swyx/status/1657578738345979905"
+        },
+        {
+          "id": "1531488793819500550",
+          "text": "StrangerThings",
+          "createdAt": "2022-05-31T04:12:36.000Z",
+          "url": "https://x.com/swyx/status/1531488793819500550"
         }
       ]
     },
@@ -114,40 +252,52 @@
       "handle": "karpathy",
       "tweets": [
         {
-          "id": "2125779541952246039",
-          "text": "## Andrej Karpathy’s posts",
-          "createdAt": "2026-11-28T08:53:59.618Z",
-          "url": "https://x.com/karpathy/status/2125779541952246039"
+          "id": "1813263734707790301",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1813263734707790301\",\"sort_index\":\"2126959922359828477\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1813263734707790301\",\"created_at\":\"Tue Jul 16 17:25:37 +0000 2024\",\"display_text_range\":[0,279],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/RHPkqdjB8R\",\"expanded_url\":\"",
+          "createdAt": "2024-07-16T17:25:37.000Z",
+          "url": "https://x.com/karpathy/status/1813263734707790301"
         },
         {
-          "id": "2119114537442189652",
-          "text": "r... it works :) - 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA,Show more [Video 2](https://x.com/karpathy)![Image 4: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy?format=jpg&name=medium) 00:00 [1.6K](https://x.com/compose/post?in_reply_to=2125779541952246039) 3.3K 28K 2.9M",
-          "createdAt": "2026-11-28T08:53:59.618Z",
-          "url": "https://x.com/karpathy/status/2119114537442189652"
+          "id": "1902046003567718810",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1902046003567718810\",\"sort_index\":\"2126959922359828476\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1902046003567718810\",\"created_at\":\"Tue Mar 18 17:14:40 +0000 2025\",\"display_text_range\":[0,276],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/gRyeVouko5\",\"expanded_url\":\"",
+          "createdAt": "2025-03-18T17:14:40.000Z",
+          "url": "https://x.com/karpathy/status/1902046003567718810"
         },
         {
-          "id": "2116957135661945283",
-          "text": "ished his top YouTube channels: [thume.ca/2026/11/01/you…](https://t.co/NZ3UCNo6cT \"https://thume.ca/2026/11/01/youtube-tier-list-2026/\") Which looked excellent so clearly I had to turn it into TristanTube: [karpathy.ai/tristan-tube/](https://t.co/l0KyW1WdNH \"https://karpathy.ai/tristan-tube/\") 47K super nerdy videos +TV mode for laid back watching. (One-shotted with Claude Code in 3 minutes) [](",
-          "createdAt": "2026-11-28T08:53:59.618Z",
-          "url": "https://x.com/karpathy/status/2116957135661945283"
+          "id": "1977755427569111362",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1977755427569111362\",\"sort_index\":\"2126959922359828470\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1977755427569111362\",\"created_at\":\"Mon Oct 13 15:16:53 +0000 2025\",\"display_text_range\":[0,270],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/LLhbLCoZFt\",\"expanded_url\":\"",
+          "createdAt": "2025-10-13T15:16:53.000Z",
+          "url": "https://x.com/karpathy/status/1977755427569111362"
         },
         {
-          "id": "2109361546505966046",
-          "text": "icantly* better viewing experience, ~2 hours with Opus 5.5: [hackertube.org](https://t.co/xULTGY6VhH \"https://hackertube.org/\") - Excellent Show more ![Image 9: Image](https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=jpg&name=large) [](https://x.com/karpathy/status/2116957135661945283/photo/1) [2.4K](https://x.com/compose/post?in_reply_to=2116957135661945283) 6.7K 52K 6.1M",
-          "createdAt": "2026-11-28T08:53:59.618Z",
-          "url": "https://x.com/karpathy/status/2109361546505966046"
+          "id": "1615398117683388417",
+          "text": "ontent\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1615398117683388417\",\"created_at\":\"Tue Jan 17 17:18:18 +0000 2023\",\"display_text_range\":[0,260],\"entities\":{\"urls\":[{\"display_url\":\"youtube.com/watch?v=kCc8Fm…\",\"expanded_url\":\"https://www.youtube.com/watch?v=kCc8FmEb1nY\",\"indices\":[84,107],\"url\":\"https://t.co/2pKsvgi3dE\"}],\"media\":[{\"display_url\":\"pic.x.com/6dzimsYPB9\",\"expanded_url\":\"",
+          "createdAt": "2023-01-17T17:18:18.000Z",
+          "url": "https://x.com/karpathy/status/1615398117683388417"
         },
         {
-          "id": "2042334451611693415",
-          "text": "arpathy) [@karpathy](https://x.com/karpathy) [Oct 11](https://x.com/karpathy/status/2109361546505966046) Dusting off this tweet from April because this gap in shared understanding of LLM capability is *widening*. It's now less \"two groups of people speaking past each other\" and more a sharp funnel. - Napkin math somewhere around 6B people (~75% of the population) have barely come Show more [](",
-          "createdAt": "2026-11-28T08:53:59.618Z",
-          "url": "https://x.com/karpathy/status/2042334451611693415"
+          "id": "1887211193099825254",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1887211193099825254\",\"sort_index\":\"2126959922359828465\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1887211193099825254\",\"created_at\":\"Wed Feb 05 18:46:25 +0000 2025\",\"display_text_range\":[0,280],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/Di0XNgdlwC\",\"expanded_url\":\"",
+          "createdAt": "2025-02-05T18:46:25.000Z",
+          "url": "https://x.com/karpathy/status/1887211193099825254"
         },
         {
-          "id": "2105909609487872075",
-          "text": "2042334451611693415) Judging by my tl there is a growing gap in understanding of AI capability. The first issue I think is around recency and tier of use. I think a lot of people tried the free tier of ChatGPT somewhere last year and allowed it to inform their views on AI a little too much. This is [2.2K](https://x.com/compose/post?in_reply_to=2109361546505966046) 8.2K 44K 7M",
-          "createdAt": "2026-11-28T08:53:59.618Z",
-          "url": "https://x.com/karpathy/status/2105909609487872075"
+          "id": "1727731541781152035",
+          "text": "ontent\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1727731541781152035\",\"created_at\":\"Thu Nov 23 16:51:13 +0000 2023\",\"display_text_range\":[0,277],\"entities\":{\"urls\":[{\"display_url\":\"youtube.com/watch?v=zjkBMF…\",\"expanded_url\":\"https://www.youtube.com/watch?v=zjkBMFhNj_g\",\"indices\":[78,101],\"url\":\"https://t.co/Bl4WNuNyFJ\"}],\"media\":[{\"display_url\":\"pic.x.com/JHOa2mqjdh\",\"expanded_url\":\"",
+          "createdAt": "2023-11-23T16:51:13.000Z",
+          "url": "https://x.com/karpathy/status/1727731541781152035"
+        },
+        {
+          "id": "1891720635363254772",
+          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1891720635363254772\",\"sort_index\":\"2126959922359828458\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1891720635363254772\",\"created_at\":\"Tue Feb 18 05:25:20 +0000 2025\",\"display_text_range\":[0,273],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/qIrUAN1IfD\",\"expanded_url\":\"",
+          "createdAt": "2025-02-18T05:25:20.000Z",
+          "url": "https://x.com/karpathy/status/1891720635363254772"
+        },
+        {
+          "id": "1863284668159980007",
+          "text": ",\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1863284668159980007\",\"sort_index\":\"2126959922359828454\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1863284668159980007\",\"created_at\":\"Sun Dec 01 18:10:57 +0000 2024\",\"display_text_range\":[0,30],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/lzDBBpPWnr\",\"expanded_url\":\"",
+          "createdAt": "2024-12-01T18:10:57.000Z",
+          "url": "https://x.com/karpathy/status/1863284668159980007"
         }
       ]
     }
