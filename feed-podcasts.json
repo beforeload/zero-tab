@@ -1,38 +1,6 @@
 {
-  "generatedAt": "2026-11-30T09:49:47.618Z",
+  "generatedAt": "2026-12-01T17:21:10.827Z",
   "podcasts": [
-    {
-      "name": "Latent Space",
-      "title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_the_ai_training_data_market_gabe_greenberg_g2i",
-      "guid": "01a21efa-24c7-73e6-9c0f-67c191aeb8ff",
-      "transcript": "<p>A frontier lab can pay more for training data it gets to keep exclusive, or take a discount on data another lab can buy too. At AI Engineer CODE, G2i founder Gabe Greenberg tells swyx how labs make that decision, how small pilot orders turn into bigger...</p>",
-      "publishedAt": "2026-11-27T22:19:18.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_clay_builds_gtm_agents_jeff_barg_head_of_ai",
-      "guid": "01a21990-d1c6-7354-bf88-7bee4614656f",
-      "transcript": "<p>Clay ( https://www.clay.com/ ) wants you to get about the same results whether you use its own agent or point Claude Code at Clay. Usage is already split close to 50/50 between Clay’s agent and outside harnesses. In this episode, we chat with Jeff Barg...</p>",
-      "publishedAt": "2026-11-26T22:44:44.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/the_revolution_vs_the_renaissance_thariq_shihipar_openai",
-      "guid": "01a214b9-5541-7a74-8098-e2b949bce219",
-      "transcript": "<p>AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...</p>",
-      "publishedAt": "2026-11-25T22:28:01.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo",
-      "guid": "01a1f60c-1b1f-7366-a794-20e0b0bcdc8a",
-      "transcript": "<p>Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saarinen published a post titled \"Issue tracking is dead.\" ( https://linear.app/next ) In this episode, we chat with Cristina Cordova ( htt...</p>",
-      "publishedAt": "2026-11-19T23:38:57.000Z"
-    },
     {
       "name": "Practical AI",
       "title": "Humans in a Post-Human World",

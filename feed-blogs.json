@@ -1,10 +1,17 @@
 {
-  "generatedAt": "2026-11-30T09:49:47.618Z",
+  "generatedAt": "2026-12-01T17:21:10.827Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
       "title": "Skip to main content",
       "url": "https://www.anthropic.com/engineering#main-content",
+      "description": "",
+      "content": ""
+    },
+    {
+      "name": "Anthropic Engineering",
+      "title": "Migrating our Messages API to Rust",
+      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
       "description": "",
       "content": ""
     },
@@ -24,22 +31,15 @@
     },
     {
       "name": "Anthropic Engineering",
-      "title": "Harness design for long-running application development",
-      "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+      "title": "Building strong safety evaluations",
+      "url": "https://www.anthropic.com/research/building-strong-safety-evaluations",
       "description": "",
       "content": ""
     },
     {
       "name": "Anthropic Engineering",
-      "title": "Designing AI-resistant technical evaluations",
-      "url": "https://www.anthropic.com/research/AI-resistant-technical-evaluations",
-      "description": "",
-      "content": ""
-    },
-    {
-      "name": "Anthropic Engineering",
-      "title": "Migrating our Messages API to Rust",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
+      "title": "How we contain Claude across products",
+      "url": "https://www.anthropic.com/research/how-we-contain-claude",
       "description": "",
       "content": ""
     },
@@ -87,6 +87,38 @@
     },
     {
       "name": "OpenAI Blog",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "content": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "publishedAt": "2026-12-01T16:30:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "description": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "content": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "publishedAt": "2026-11-30T08:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "description": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "content": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "publishedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "description": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "content": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "publishedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
       "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
       "description": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
@@ -102,36 +134,20 @@
       "publishedAt": "2026-11-24T11:00:00.000Z"
     },
     {
-      "name": "OpenAI Blog",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
-      "description": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "content": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "publishedAt": "2026-11-24T00:00:00.000Z"
+      "name": "Simon Willison",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "description": "<blockquote cite=\"https://twitter.com/neversitdull/status/2127633937069682742\"><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/neversitdull/status/2127633937069682742\">Josh Dunsterville</a>, responding to <a href=\"https://grok.com/news/cursor-is-no…",
+      "content": "<blockquote cite=\"https://twitter.com/neversitdull/status/2127633937069682742\"><p>Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/neversitdull/status/2127633937069682742\">Josh Dunsterville</a>, responding to <a href=\"https://grok.com/news/cursor-is-no…",
+      "publishedAt": "2026-12-01T16:10:18.000Z"
     },
     {
-      "name": "OpenAI Blog",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
-      "description": "",
-      "content": "",
-      "publishedAt": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "name": "OpenAI Blog",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "description": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "content": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "publishedAt": "2026-11-24T00:00:00.000Z"
-    },
-    {
-      "name": "OpenAI Blog",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "url": "https://openai.com/index/introducing-shirudo",
-      "description": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "content": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "publishedAt": "2026-11-23T21:20:00.000Z"
+      "name": "Simon Willison",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "description": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/week-progress\">Week Progress</a></p> <p>Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.</p> <p><img alt=\"Week progress das…",
+      "content": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/week-progress\">Week Progress</a></p> <p>Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress through the week as a percentage that I can compare with my Anthropic allowance.</p> <p><img alt=\"Week progress das…",
+      "publishedAt": "2026-11-30T19:57:27.000Z"
     },
     {
       "name": "Simon Willison",
@@ -164,22 +180,6 @@
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p> <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!</p> <div style=\"display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;\"> <img src=\"https://raw.githubuser…",
       "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p> <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!</p> <div style=\"display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px;\"> <img src=\"https://raw.githubuser…",
       "publishedAt": "2026-11-28T06:28:23.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette-charts 0.5a0",
-      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.5a0\">datasette-charts 0.5a0</a></p> <p>After some extensive prototyping, I added three new chart types to Datasette Charts:</p> <ul> <li><a href=\"https://charts.datasette.io/gallery/#calendar_heatmap\">Calendar heatmaps</a>, where density of dates over a year is represented as a heatmap calendar.</li> <li><a href=\"https://charts.datasette.io/gallery/#box_plot\">Box plots</a>, capturing the variance…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.5a0\">datasette-charts 0.5a0</a></p> <p>After some extensive prototyping, I added three new chart types to Datasette Charts:</p> <ul> <li><a href=\"https://charts.datasette.io/gallery/#calendar_heatmap\">Calendar heatmaps</a>, where density of dates over a year is represented as a heatmap calendar.</li> <li><a href=\"https://charts.datasette.io/gallery/#box_plot\">Box plots</a>, capturing the variance…",
-      "publishedAt": "2026-11-28T02:50:55.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette-charts 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p> <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p> <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional…",
-      "publishedAt": "2026-11-27T23:57:17.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,30 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+      "description": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "content": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
+      "publishedAt": "2026-11-30T22:02:40.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
+      "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+      "content": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
+      "publishedAt": "2026-11-30T18:51:36.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+      "url": "https://latent.space/p/canva/",
+      "description": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "content": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+      "publishedAt": "2026-11-30T15:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "[AINews] Inside the exploding Coding Data Market",
       "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/",
       "description": "November 27, 2026 — How frontier labs buy training data.",
@@ -252,30 +276,6 @@
       "description": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
       "content": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
       "publishedAt": "2026-11-26T23:02:48.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-      "description": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...",
-      "content": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...",
-      "publishedAt": "2026-11-25T22:28:01.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
-      "description": "November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.",
-      "content": "November 25, 2026 — From Erdős problems to new bounds for matrix multiplication and Fourier transforms.",
-      "publishedAt": "2026-11-25T22:23:41.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-      "url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-      "description": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
-      "content": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
-      "publishedAt": "2026-11-25T04:29:07.000Z"
     },
     {
       "name": "Cursor Blog",
