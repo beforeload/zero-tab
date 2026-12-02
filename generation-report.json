@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-01T17:21:10.827Z",
+  "generatedAt": "2026-12-02T22:41:35.902Z",
   "hasData": true,
   "counts": {
-    "xBuilders": 4,
-    "xTweets": 26,
+    "xBuilders": 3,
+    "xTweets": 16,
     "blogs": 42,
     "podcasts": 4
   },
@@ -11,6 +11,7 @@
     "x:@boris_cherny: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/boris_cherny",
     "x:@AnthropicAI: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/AnthropicAI",
     "x:@addyosmani: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/addyosmani",
+    "x:@swyx: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/swyx",
     "podcast:Latent Space: HTTP 403 for https://api.substack.com/feed/podcast/1084089.rss"
   ]
 }

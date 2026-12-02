@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:21:10.827Z",
+  "generatedAt": "2026-12-02T22:41:35.902Z",
   "x": [
     {
       "name": "Guillermo Rauch",
@@ -7,33 +7,33 @@
       "tweets": [
         {
           "id": "2089179650891432270",
-          "text": "[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel)",
-          "createdAt": "2026-12-01T17:21:22.225Z",
+          "text": "## Guillermo Rauch’s posts",
+          "createdAt": "2026-12-02T22:41:39.847Z",
           "url": "https://x.com/rauchg/status/2089179650891432270"
         },
         {
-          "id": "2127804389272559881",
-          "text": "## Guillermo Rauch’s posts",
-          "createdAt": "2026-12-01T17:21:22.225Z",
-          "url": "https://x.com/rauchg/status/2127804389272559881"
+          "id": "2128193805446746423",
+          "text": "56060249595904/8TfcCN0r_normal.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Aug 17](https://x.com/rauchg/status/2089179650891432270) [▲.to](https://t.co/BaVgd3k0dc \"https://xn--c1h.to\") 347 292 4.7K 2.6M",
+          "createdAt": "2026-12-02T22:41:39.847Z",
+          "url": "https://x.com/rauchg/status/2128193805446746423"
         },
         {
-          "id": "2127790057893601331",
-          "text": ".com/luisgurico/status/2127783621553422343) C4D liquid sim for Vercel X! (Extended cut) Had fun with this one. Deadline extended to Friday, Dec 4th. Apply at [vercel.com/x](https://t.co/zECPgKQ5UI \"https://vercel.com/x\") [Video 3](blob:https://x.com/74f28fb2-b039-4d3a-bf3a-50d3e974005e) [23](https://x.com/compose/post?in_reply_to=2127804389272559881) 9 86 7.2K",
-          "createdAt": "2026-12-01T17:21:22.226Z",
-          "url": "https://x.com/rauchg/status/2127790057893601331"
+          "id": "2128184275874746566",
+          "text": "Code instead of calling the API yourself. Changelog → [vercel.com/changelog/verc…](https://t.co/TcmYpx1A2q \"https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models\") [Video 3](https://x.com/rauchg)![Image 11: Video thumbnail](https://pbs.twimg.com/ext_tw_video_thumb/2128191841715564545/pu/img/tY5ERbLdU1ywVLLr?format=jpg&name=medium) 00:00 31 5 120 12K",
+          "createdAt": "2026-12-02T22:41:39.847Z",
+          "url": "https://x.com/rauchg/status/2128184275874746566"
         },
         {
-          "id": "2127185069630713936",
-          "text": "ringing new spend to Google. 61% of Carbon's first-week spend was new to AI Gateway, and over half of Neon's came from teams traditionally favoring Claude. ![Image 15: Image](https://pbs.twimg.com/media/HYdsx3yXMAAk7DG?format=png&name=large) [](https://x.com/vercel/status/2127788958469816437/photo/1) [83](https://x.com/compose/post?in_reply_to=2127790057893601331) 28 402 20K",
-          "createdAt": "2026-12-01T17:21:22.226Z",
-          "url": "https://x.com/rauchg/status/2127185069630713936"
+          "id": "2127953419788865985",
+          "text": "/status/2128180315495751734) Next.js 16.5 is now available! • 76% faster cold Turbopack compiles and 38% less memory • Cross-deployment caching • Per-link navigation prefetching • Scheduled agent upgrades in CI • Experimental Go routes and image safe mode [nextjs.org/blog/next-16-5](https://t.co/KNnwE0X93i \"https://nextjs.org/blog/next-16-5\") Here's what's new ↓ 52 11 425 27K",
+          "createdAt": "2026-12-02T22:41:39.848Z",
+          "url": "https://x.com/rauchg/status/2127953419788865985"
         },
         {
-          "id": "2127116788391616847",
-          "text": "27185069630713936) Fascinating to watch verifiably-high-IQ people I know refuse to ① acknowledge and ② maximally leverage the supremacy of agentic superintelligence. Not that I ever put IQ on a pedestal, but it’s a reminder that many built up a self-image based on having a great “classical Show more [278](https://x.com/compose/post?in_reply_to=2127185069630713936) 248 2.3K 134K",
-          "createdAt": "2026-12-01T17:21:22.226Z",
-          "url": "https://x.com/rauchg/status/2127116788391616847"
+          "id": "2127907745345229302",
+          "text": "w run Deep Scans across your entire codebase or project. Changelog → [vercel.com/changelog/verc…](https://t.co/BKKnvjgJbB \"https://vercel.com/changelog/vercel-security-deep-scans\") [Video 4](https://x.com/rauchg)![Image 20: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2127881484971425792/img/UAb2MbnFyE6si3y_?format=jpg&name=medium) 00:00 75 29 603 61K",
+          "createdAt": "2026-12-02T22:41:39.848Z",
+          "url": "https://x.com/rauchg/status/2127907745345229302"
         }
       ]
     },
@@ -42,88 +42,34 @@
       "handle": "simonw",
       "tweets": [
         {
-          "id": "2127200261739618540",
+          "id": "2128189454158582210",
           "text": "## Simon Willison’s posts",
-          "createdAt": "2026-12-01T17:21:23.561Z",
+          "createdAt": "2026-12-02T22:41:40.325Z",
+          "url": "https://x.com/simonw/status/2128189454158582210"
+        },
+        {
+          "id": "2127920438517116966",
+          "text": ")[Lenny Rachitsky](https://x.com/lennysan) [@lennysan](https://x.com/lennysan) [4h](https://x.com/lennysan/status/2128180981060554950) \"It doesn't get easier. You just get faster.\" [Video 2](https://x.com/simonw)![Image 5: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2128180574145966080/img/qjZL-oARm_3TmH2C?format=jpg&name=medium) 00:00 23 5 126 11K",
+          "createdAt": "2026-12-02T22:41:40.325Z",
+          "url": "https://x.com/simonw/status/2127920438517116966"
+        },
+        {
+          "id": "2127200261739618540",
+          "text": "ng new: an advent calendar of one video demo a day showcasing new features. Today: large CSV imports, which I shipped a few hours ago! [![Image 7: Card image](https://pbs.twimg.com/card_img/2127920402056032258/ptqeEU_C?format=jpg&name=medium) Large CSV imports in Datasette (Datasette Advent Day 1)](https://t.co/R8uK0qSzxA)[From youtube.com](https://t.co/R8uK0qSzxA) 117 6 100 22K",
+          "createdAt": "2026-12-02T22:41:40.325Z",
           "url": "https://x.com/simonw/status/2127200261739618540"
         },
         {
           "id": "2126735062469370191",
-          "text": "Simon Willison ([@simonw](https://x.com/simonw)) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 \"Deep Blue\": the existential angst [155](https://x.com/compose/post?in_reply_to=2127200261739618540) 28 351 36K",
-          "createdAt": "2026-12-01T17:21:23.561Z",
+          "text": "[Nov 29](https://x.com/lennysan/status/2127139254367338638) Simon Willison ([@simonw](https://x.com/simonw)) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI. Yet he’s never worked harder—or felt more intellectually exhausted. In his second visit to the podcast, we discuss: 🔸 \"Deep Blue\": the existential angst 162 31 362 38K",
+          "createdAt": "2026-12-02T22:41:40.325Z",
           "url": "https://x.com/simonw/status/2126735062469370191"
         },
         {
           "id": "2125998873252605954",
-          "text": "onwillison.net Code-driven AI illustrations are more useful than images from dedicated image models An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …](https://t.co/4hJDOY6YxT) [322](https://x.com/compose/post?in_reply_to=2126735062469370191) 139 969 112K",
-          "createdAt": "2026-12-01T17:21:23.561Z",
+          "text": "d_img/2126735004223012864/S-SUktUc?format=jpg&name=medium) simonwillison.net Code-driven AI illustrations are more useful than images from dedicated image models An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …](https://t.co/4hJDOY6YxT) 325 143 974 116K",
+          "createdAt": "2026-12-02T22:41:40.325Z",
           "url": "https://x.com/simonw/status/2125998873252605954"
-        },
-        {
-          "id": "2125816458911600681",
-          "text": "s/2125767584477790270) I get a few emails a day from people who have applied for jobs at Cloudflare and want me to consider them. A few years ago such an email was rare and a sign that someone was really excited about Cloudflare Workers specifically and were not just sending resumes to 100 companies. [176](https://x.com/compose/post?in_reply_to=2125998873252605954) 27 679 78K",
-          "createdAt": "2026-12-01T17:21:23.561Z",
-          "url": "https://x.com/simonw/status/2125816458911600681"
-        },
-        {
-          "id": "2125640464863056148",
-          "text": "enerates SVG pelicans on bicycles gave it their real launch videos as refs. it actually looks like an official ad lol [Video 3](https://x.com/simonw)![Image 12: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2125658434422865920/img/GAWHuJskxN-5encH?format=jpg&name=medium) 00:00 [89](https://x.com/compose/post?in_reply_to=2125816458911600681) 54 2K 121K",
-          "createdAt": "2026-12-01T17:21:23.561Z",
-          "url": "https://x.com/simonw/status/2125640464863056148"
-        }
-      ]
-    },
-    {
-      "name": "Swyx",
-      "handle": "swyx",
-      "tweets": [
-        {
-          "id": "1638968071129030658",
-          "text": ",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1638968071129030658\",\"sort_index\":\"2127815358118100990\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1638968071129030658\",\"created_at\":\"Thu Mar 23 18:16:53 +0000 2023\",\"display_text_range\":[0,280],\"entities\":{\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/RmzlnvuX5F\",\"expanded_url\":\"",
-          "createdAt": "2023-03-23T18:16:53.000Z",
-          "url": "https://x.com/swyx/status/1638968071129030658"
-        },
-        {
-          "id": "1638550858073006089",
-          "text": "5358118100989\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1638550858073006089\",\"created_at\":\"Wed Mar 22 14:39:02 +0000 2023\",\"display_text_range\":[0,280],\"entities\":{\"user_mentions\":[{\"id_str\":\"14237533\",\"indices\":[16,23],\"name\":\"Thomas Dohmke\",\"screen_name\":\"ashtom\"}],\"media\":[{\"additional_media_info\":{\"monetizable\":false},\"display_url\":\"pic.x.com/CVgagooOg8\",\"expanded_url\":\"",
-          "createdAt": "2023-03-22T14:39:02.000Z",
-          "url": "https://x.com/swyx/status/1638550858073006089"
-        },
-        {
-          "id": "1640491430874591232",
-          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1640491430874591232\",\"sort_index\":\"2127815358118100988\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1640491430874591232\",\"created_at\":\"Mon Mar 27 23:10:10 +0000 2023\",\"display_text_range\":[0,280],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/HIJy8zXBT9\",\"expanded_url\":\"",
-          "createdAt": "2023-03-27T23:10:10.000Z",
-          "url": "https://x.com/swyx/status/1640491430874591232"
-        },
-        {
-          "id": "1610247438958481408",
-          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1610247438958481408\",\"sort_index\":\"2127815358118100987\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1610247438958481408\",\"created_at\":\"Tue Jan 03 12:11:21 +0000 2023\",\"display_text_range\":[0,280],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/wMmaq4EgWZ\",\"expanded_url\":\"",
-          "createdAt": "2023-01-03T12:11:21.000Z",
-          "url": "https://x.com/swyx/status/1610247438958481408"
-        },
-        {
-          "id": "1536832603411451905",
-          "text": "\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1536832603411451905\",\"created_at\":\"Tue Jun 14 22:07:00 +0000 2022\",\"display_text_range\":[0,109],\"entities\":{\"urls\":[{\"display_url\":\"linuxjournal.com/content/git-or…\",\"expanded_url\":\"https://www.linuxjournal.com/content/git-origin-story\",\"indices\":[86,109],\"url\":\"https://t.co/qEYYeWrdCV\"}],\"media\":[{\"display_url\":\"pic.x.com/AAZquBJS2I\",\"expanded_url\":\"",
-          "createdAt": "2022-06-14T22:07:00.000Z",
-          "url": "https://x.com/swyx/status/1536832603411451905"
-        },
-        {
-          "id": "1605620985624788993",
-          "text": "com/klwtts/status/1513299173482942467\",\"url\":\"https://t.co/wBAwoTackF\"}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1605620985624788993\",\"sort_index\":\"2127815358118100983\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1605620985624788993\",\"created_at\":\"Wed Dec 21 17:47:28 +0000 2022\",\"display_text_range\":[0,131],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/nQKPh21G7X\",\"expanded_url\":\"",
-          "createdAt": "2022-12-21T17:47:28.000Z",
-          "url": "https://x.com/swyx/status/1605620985624788993"
-        },
-        {
-          "id": "1657578738345979905",
-          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1657578738345979905\",\"sort_index\":\"2127815358118100982\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1657578738345979905\",\"created_at\":\"Sun May 14 02:49:02 +0000 2023\",\"display_text_range\":[0,277],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/oTcv43YZRu\",\"expanded_url\":\"",
-          "createdAt": "2023-05-14T02:49:02.000Z",
-          "url": "https://x.com/swyx/status/1657578738345979905"
-        },
-        {
-          "id": "1531488793819500550",
-          "text": "StrangerThings",
-          "createdAt": "2022-05-31T04:12:36.000Z",
-          "url": "https://x.com/swyx/status/1531488793819500550"
         }
       ]
     },
@@ -132,52 +78,40 @@
       "handle": "karpathy",
       "tweets": [
         {
-          "id": "1813263734707790301",
-          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1813263734707790301\",\"sort_index\":\"2127815360546603005\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1813263734707790301\",\"created_at\":\"Tue Jul 16 17:25:37 +0000 2024\",\"display_text_range\":[0,279],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/RHPkqdjB8R\",\"expanded_url\":\"",
-          "createdAt": "2024-07-16T17:25:37.000Z",
-          "url": "https://x.com/karpathy/status/1813263734707790301"
+          "id": "2125779541952246039",
+          "text": "## Andrej Karpathy’s posts",
+          "createdAt": "2026-12-02T22:41:41.693Z",
+          "url": "https://x.com/karpathy/status/2125779541952246039"
         },
         {
-          "id": "1902046003567718810",
-          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1902046003567718810\",\"sort_index\":\"2127815360546603004\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1902046003567718810\",\"created_at\":\"Tue Mar 18 17:14:40 +0000 2025\",\"display_text_range\":[0,276],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/gRyeVouko5\",\"expanded_url\":\"",
-          "createdAt": "2025-03-18T17:14:40.000Z",
-          "url": "https://x.com/karpathy/status/1902046003567718810"
+          "id": "2119114537442189652",
+          "text": "e a ton of public data and 7 hours and 45K lines of code later... it works :) - 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA,Show more [Video 2](https://x.com/karpathy)![Image 4: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy?format=jpg&name=medium) 00:00 1.7K 3.5K 29K 3.3M",
+          "createdAt": "2026-12-02T22:41:41.693Z",
+          "url": "https://x.com/karpathy/status/2119114537442189652"
         },
         {
-          "id": "1977755427569111362",
-          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1977755427569111362\",\"sort_index\":\"2127815360546602998\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1977755427569111362\",\"created_at\":\"Mon Oct 13 15:16:53 +0000 2025\",\"display_text_range\":[0,270],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/LLhbLCoZFt\",\"expanded_url\":\"",
-          "createdAt": "2025-10-13T15:16:53.000Z",
-          "url": "https://x.com/karpathy/status/1977755427569111362"
+          "id": "2116957135661945283",
+          "text": "ished his top YouTube channels: [thume.ca/2026/11/01/you…](https://t.co/NZ3UCNo6cT \"https://thume.ca/2026/11/01/youtube-tier-list-2026/\") Which looked excellent so clearly I had to turn it into TristanTube: [karpathy.ai/tristan-tube/](https://t.co/l0KyW1WdNH \"https://karpathy.ai/tristan-tube/\") 47K super nerdy videos +TV mode for laid back watching. (One-shotted with Claude Code in 3 minutes) [](",
+          "createdAt": "2026-12-02T22:41:41.693Z",
+          "url": "https://x.com/karpathy/status/2116957135661945283"
         },
         {
-          "id": "1615398117683388417",
-          "text": "ontent\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1615398117683388417\",\"created_at\":\"Tue Jan 17 17:18:18 +0000 2023\",\"display_text_range\":[0,260],\"entities\":{\"urls\":[{\"display_url\":\"youtube.com/watch?v=kCc8Fm…\",\"expanded_url\":\"https://www.youtube.com/watch?v=kCc8FmEb1nY\",\"indices\":[84,107],\"url\":\"https://t.co/2pKsvgi3dE\"}],\"media\":[{\"display_url\":\"pic.x.com/6dzimsYPB9\",\"expanded_url\":\"",
-          "createdAt": "2023-01-17T17:18:18.000Z",
-          "url": "https://x.com/karpathy/status/1615398117683388417"
+          "id": "2109361546505966046",
+          "text": "to 6,454 videos that keep being recommended. *Significantly* better viewing experience, ~2 hours with Opus 5.5: [hackertube.org](https://t.co/xULTGY6VhH \"https://hackertube.org/\") - Excellent Show more ![Image 9: Image](https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=jpg&name=large) [View media](https://x.com/karpathy/status/2116957135661945283/photo/1) 2.4K 6.7K 52K 6.1M",
+          "createdAt": "2026-12-02T22:41:41.693Z",
+          "url": "https://x.com/karpathy/status/2109361546505966046"
         },
         {
-          "id": "1887211193099825254",
-          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1887211193099825254\",\"sort_index\":\"2127815360546602993\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1887211193099825254\",\"created_at\":\"Wed Feb 05 18:46:25 +0000 2025\",\"display_text_range\":[0,280],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/Di0XNgdlwC\",\"expanded_url\":\"",
-          "createdAt": "2025-02-05T18:46:25.000Z",
-          "url": "https://x.com/karpathy/status/1887211193099825254"
+          "id": "2042334451611693415",
+          "text": "arpathy) [@karpathy](https://x.com/karpathy) [Oct 11](https://x.com/karpathy/status/2109361546505966046) Dusting off this tweet from April because this gap in shared understanding of LLM capability is *widening*. It's now less \"two groups of people speaking past each other\" and more a sharp funnel. - Napkin math somewhere around 6B people (~75% of the population) have barely come Show more [](",
+          "createdAt": "2026-12-02T22:41:41.693Z",
+          "url": "https://x.com/karpathy/status/2042334451611693415"
         },
         {
-          "id": "1727731541781152035",
-          "text": "ontent\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1727731541781152035\",\"created_at\":\"Thu Nov 23 16:51:13 +0000 2023\",\"display_text_range\":[0,277],\"entities\":{\"urls\":[{\"display_url\":\"youtube.com/watch?v=zjkBMF…\",\"expanded_url\":\"https://www.youtube.com/watch?v=zjkBMFhNj_g\",\"indices\":[78,101],\"url\":\"https://t.co/Bl4WNuNyFJ\"}],\"media\":[{\"display_url\":\"pic.x.com/JHOa2mqjdh\",\"expanded_url\":\"",
-          "createdAt": "2023-11-23T16:51:13.000Z",
-          "url": "https://x.com/karpathy/status/1727731541781152035"
-        },
-        {
-          "id": "1891720635363254772",
-          "text": "\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1891720635363254772\",\"sort_index\":\"2127815360546602986\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1891720635363254772\",\"created_at\":\"Tue Feb 18 05:25:20 +0000 2025\",\"display_text_range\":[0,273],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/qIrUAN1IfD\",\"expanded_url\":\"",
-          "createdAt": "2025-02-18T05:25:20.000Z",
-          "url": "https://x.com/karpathy/status/1891720635363254772"
-        },
-        {
-          "id": "1863284668159980007",
-          "text": ",\"withheld_in_countries\":[],\"withheld_scope\":\"\",\"is_blue_verified\":true}}}},{\"type\":\"tweet\",\"entry_id\":\"tweet-1863284668159980007\",\"sort_index\":\"2127815360546602982\",\"content\":{\"tweet\":{\"id\":0,\"location\":\"\",\"conversation_id_str\":\"1863284668159980007\",\"created_at\":\"Sun Dec 01 18:10:57 +0000 2024\",\"display_text_range\":[0,30],\"entities\":{\"media\":[{\"display_url\":\"pic.x.com/lzDBBpPWnr\",\"expanded_url\":\"",
-          "createdAt": "2024-12-01T18:10:57.000Z",
-          "url": "https://x.com/karpathy/status/1863284668159980007"
+          "id": "2105909609487872075",
+          "text": "ps://x.com/karpathy) [Apr 9](https://x.com/karpathy/status/2042334451611693415) Judging by my tl there is a growing gap in understanding of AI capability. The first issue I think is around recency and tier of use. I think a lot of people tried the free tier of ChatGPT somewhere last year and allowed it to inform their views on AI a little too much. This is 2.2K 8.2K 44K 7.1M",
+          "createdAt": "2026-12-02T22:41:41.693Z",
+          "url": "https://x.com/karpathy/status/2105909609487872075"
         }
       ]
     }
