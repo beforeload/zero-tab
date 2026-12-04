@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-02T22:41:35.902Z",
+  "generatedAt": "2026-12-04T01:58:15.132Z",
   "podcasts": [
+    {
+      "name": "Practical AI",
+      "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
+      "url": "https://share.transistor.fm/s/1d32ae52",
+      "guid": "4906a240-eb50-46b0-8447-22256b7ae334",
+      "transcript": "<p>When Chris Benson wants to know what’s moving in his driveway, he can ask the house. It can tell him when deer are crossing the yard, recognize family members as they move from room to room, and turn down the heat when he asks. Frigate supplies the camera footage, Home Assistant connects the devices, and Chris gave the local AI a personality of its own. Nemotron <em>is</em> the house.</p><p><br>How does a model with a 249 GB full-size release fit on his 128 GB DGX Spark? Chris walks through…",
+      "publishedAt": "2026-12-03T10:00:00.000Z"
+    },
     {
       "name": "Practical AI",
       "title": "Humans in a Post-Human World",
@@ -24,14 +32,6 @@
       "guid": "831710d1-ed18-46f7-b479-539ba9a751d3",
       "transcript": "<p>How can AI models learn from private data without compromising privacy? Chris is joined by Lorenzo Sani, Research Scientist at Flower Labs and PhD researcher at Cambridge, to explore federated learning and privacy-preserving AI. They discuss how collaborative learning can expand access to private data for LLM training, how model trajectories can help improve agentic AI systems, and the benefits of open-weight models. The conversation also explores real-world applications of locally hosted AI…",
       "publishedAt": "2026-11-13T17:59:46.000Z"
-    },
-    {
-      "name": "Practical AI",
-      "title": "Abundant Intelligence at the Midwest AI Summit Part 2",
-      "url": "https://share.transistor.fm/s/1b301bdc",
-      "guid": "61100a8a-1794-45d2-9fc9-8cde63686074",
-      "transcript": "<p>How do organizations decide what AI should do, where to set boundaries, and when to keep humans in control? In this special episode, we bring you three more talks from the Midwest AI Summit, exploring how organizations are putting AI into practice. Don Barger of the International Mission Board shares how establishing an AI charter helped define what the organization would and wouldn't use AI for. Mark Lay of Noblis explores four key decisions for managing AI across an organization, from dele…",
-      "publishedAt": "2026-11-05T10:00:00.000Z"
     }
   ]
 }
