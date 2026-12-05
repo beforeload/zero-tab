@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T01:58:15.132Z",
+  "generatedAt": "2026-12-05T08:59:41.063Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -87,6 +87,22 @@
     },
     {
       "name": "OpenAI Blog",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "description": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "content": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "publishedAt": "2026-12-04T16:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "description": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "publishedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
       "title": "How we measure alignment",
       "url": "https://openai.com/index/how-we-measure-alignment",
       "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
@@ -118,20 +134,36 @@
       "publishedAt": "2026-12-02T20:00:00.000Z"
     },
     {
-      "name": "OpenAI Blog",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "description": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "content": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "publishedAt": "2026-12-02T20:00:00.000Z"
+      "name": "Simon Willison",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "description": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p> <p>So why don’t ordinary people g…",
+      "content": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p> <p>So why don’t ordinary people g…",
+      "publishedAt": "2026-12-05T06:14:18.000Z"
     },
     {
-      "name": "OpenAI Blog",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "description": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "content": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "publishedAt": "2026-12-02T01:05:00.000Z"
+      "name": "Simon Willison",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "description": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p> I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, my <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/\">post about why Py…",
+      "content": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p> I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, my <a href=\"https://simonwillison.net/2026/Oct/12/python-3-15/\">post about why Py…",
+      "publishedAt": "2026-12-04T23:54:46.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p> Datasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video intro to what that can do and why it's useful.</p> <p>Also features data from the <a href=\"https://201…",
+      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p> Datasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video intro to what that can do and why it's useful.</p> <p>Also features data from the <a href=\"https://201…",
+      "publishedAt": "2026-12-04T23:34:10.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "description": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p> <ul> <li>LLM inflection points at AIE Code Summit</li> <li>Engineering impact of LLMs on Lenny's Podcast</li> <li>My month of Claude Fable 5.2</li> <li>External sandboxing for coding agents</li> <l…",
+      "content": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p> <ul> <li>LLM inflection points at AIE Code Summit</li> <li>Engineering impact of LLMs on Lenny's Podcast</li> <li>My month of Claude Fable 5.2</li> <li>External sandboxing for coding agents</li> <l…",
+      "publishedAt": "2026-12-04T18:48:52.000Z"
     },
     {
       "name": "Simon Willison",
@@ -148,38 +180,6 @@
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p> <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p> <ul> <li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. <a href=\"https://github.com/simonw/datasette-graphql/issues/97\">#97</a></li> <li>Upgra…",
       "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p> <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p> <ul> <li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. <a href=\"https://github.com/simonw/datasette-graphql/issues/97\">#97</a></li> <li>Upgra…",
       "publishedAt": "2026-12-03T19:04:57.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Quoting Matthew Prince",
-      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-      "description": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/eastdakota/status/2128329678633287903\">Matthew Prince</a>, Cloudflare CEO, on <a href=\"https…",
-      "content": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/eastdakota/status/2128329678633287903\">Matthew Prince</a>, Cloudflare CEO, on <a href=\"https…",
-      "publishedAt": "2026-12-03T05:06:41.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p> <a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p> <p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p> <p><lite-youtube videoid=\"gRBV…",
-      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p> <a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p> <p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts.</p> <p><lite-youtube videoid=\"gRBV…",
-      "publishedAt": "2026-12-02T23:59:03.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette 1.0a47",
-      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p> <p>Several neat new features in today's Datasette alpha:</p> <ul> <li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li> <li>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p> <p>Several neat new features in today's Datasette alpha:</p> <ul> <li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li> <li>You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns…",
-      "publishedAt": "2026-12-02T20:09:05.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p> My open source project Datasette has accumulated a <em>lot</em> of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.</p> <p><l…",
-      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=_M0VqicJWqA\">Large CSV imports in Datasette (Datasette Advent Day 1)</a></strong></p> My open source project Datasette has accumulated a <em>lot</em> of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem.</p> <p><l…",
-      "publishedAt": "2026-12-01T23:59:01.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,51 +231,51 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "description": "December 4, 2026 — Is this loss?",
+      "content": "December 4, 2026 — Is this loss?",
+      "publishedAt": "2026-12-05T02:53:58.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "description": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "content": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+      "publishedAt": "2026-12-04T19:48:56.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "description": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "content": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
+      "publishedAt": "2026-12-04T18:24:42.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "description": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "content": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "publishedAt": "2026-12-04T04:47:10.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
+      "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+      "description": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "content": "When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...",
+      "publishedAt": "2026-12-04T04:16:07.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
       "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
       "description": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
       "content": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
       "publishedAt": "2026-12-03T06:03:43.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "url": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-      "description": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
-      "content": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...",
-      "publishedAt": "2026-12-03T02:15:24.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
-      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
-      "description": "December 1, 2026 — Amazon, the open frontier lab?",
-      "content": "December 1, 2026 — Amazon, the open frontier lab?",
-      "publishedAt": "2026-12-02T00:02:51.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
-      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
-      "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
-      "content": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
-      "publishedAt": "2026-12-01T20:18:12.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
-      "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-      "description": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
-      "content": "November 30, 2026 — What Situational Awareness called early, why it expects a faster 2027, and where investors disagree.",
-      "publishedAt": "2026-11-30T22:02:40.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
-      "url": "https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/",
-      "description": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
-      "content": "A map of a fly brain went viral as a brain upload. What did Google Research and its collaborators actually build, and what would it take to turn that wiring diagram into a simulation that can predict behavior? On Latent Space AI for Science, RJ Honicky...",
-      "publishedAt": "2026-11-30T18:51:36.000Z"
     },
     {
       "name": "Cursor Blog",
