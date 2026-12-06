@@ -1,4 +1,191 @@
 {
-  "generatedAt": "2026-12-05T08:59:41.063Z",
-  "x": []
+  "generatedAt": "2026-12-06T08:50:15.007Z",
+  "x": [
+    {
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
+      "tweets": [
+        {
+          "id": "2089179650891432270",
+          "text": "## Guillermo Rauch’s posts",
+          "createdAt": "2026-12-06T08:50:20.248Z",
+          "url": "https://x.com/rauchg/status/2089179650891432270"
+        },
+        {
+          "id": "2129406860239520128",
+          "text": "856060249595904/8TfcCN0r_normal.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Aug 17](https://x.com/rauchg/status/2089179650891432270) [▲.to](https://t.co/BaVgd3k0dc \"https://xn--c1h.to\") 348 292 4.7K 2.6M",
+          "createdAt": "2026-12-06T08:50:20.248Z",
+          "url": "https://x.com/rauchg/status/2129406860239520128"
+        },
+        {
+          "id": "2129391942257746216",
+          "text": "00 total verifications for each release. It's a compounding investment… the stronger the verification loop, the faster agents can land PRs, the higher the quality of the product… ![Image 9: Image](https://pbs.twimg.com/media/HY0qyiObwAAyZwu?format=png&name=large) [View media](https://x.com/rauchg/status/2129406860239520128/photo/1) [Pranit](https://x.com/fazxes) 70 13 207 16K",
+          "createdAt": "2026-12-06T08:50:20.248Z",
+          "url": "https://x.com/rauchg/status/2129391942257746216"
+        },
+        {
+          "id": "2129347953827668189",
+          "text": "inWill](https://x.com/CeolinWill) [6h](https://x.com/CeolinWill/status/2129385294978011247) Our builds got up to 41% faster just by upgrading to Next.js 16.5 Compile time from a warm cache got 58% faster ![Image 13: Image](https://pbs.twimg.com/media/HY0Yd4vXkAAxWsU?format=jpg&name=large) [View media](https://x.com/CeolinWill/status/2129385294978011247/photo/1) 13 1 109 12K",
+          "createdAt": "2026-12-06T08:50:20.249Z",
+          "url": "https://x.com/rauchg/status/2129347953827668189"
+        },
+        {
+          "id": "2129288810408411533",
+          "text": "l.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 15: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [9h](https://x.com/rauchg/status/2129347953827668189) The 𝕏 MCP has been so useful. Gives any agent the ability to ground on what’s happening! 94 25 907 65K",
+          "createdAt": "2026-12-06T08:50:20.249Z",
+          "url": "https://x.com/rauchg/status/2129288810408411533"
+        }
+      ]
+    },
+    {
+      "name": "Simon Willison",
+      "handle": "simonw",
+      "tweets": [
+        {
+          "id": "2129367277577662902",
+          "text": "[simonwillison.net](https://t.co/p4R0XiEYEc)",
+          "createdAt": "2026-12-06T08:50:20.603Z",
+          "url": "https://x.com/simonw/status/2129367277577662902"
+        },
+        {
+          "id": "2129297278758486401",
+          "text": "our data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts ![Image 6: Card image](https://pbs.twimg.com/card_img/2129367224372932609/1HP-Rx_9?format=jpg&name=medium) youtube.com Datasette Agent - an AI assistant for analyzing data in SQLite... Demonstrating Datasette Agent - a plugin that adds an AI assistant ... 97 8 66 16K",
+          "createdAt": "2026-12-06T08:50:20.603Z",
+          "url": "https://x.com/simonw/status/2129297278758486401"
+        },
+        {
+          "id": "2129039046647415044",
+          "text": "s and data entry in Datasette\" and \"Datasette in WebAssembly using...\" with door 4 selected. Doors 5 through 25 are closed, showing only their numbers. At the bottom is a button labeled \"Open the doors\".](https://pbs.twimg.com/media/HYzIluBaYAAKLDV?format=jpg&name=large) [View media](https://x.com/simonw/status/2129297278758486401/photo/1) read image description ALT 19 3 50 11K",
+          "createdAt": "2026-12-06T08:50:20.604Z",
+          "url": "https://x.com/simonw/status/2129039046647415044"
+        },
+        {
+          "id": "2128653093068042563",
+          "text": "asette web application entirely in the browser using WebAssembly and Pyodide It even supports plugins! ![Image 10: Card image](https://pbs.twimg.com/card_img/2129038967475679233/3X1LoQN2?format=jpg&name=medium) youtube.com Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at https://lite.datasette.io/ runs the server-side D... 131 20 107 24K",
+          "createdAt": "2026-12-06T08:50:20.604Z",
+          "url": "https://x.com/simonw/status/2128653093068042563"
+        },
+        {
+          "id": "2128284377268515188",
+          "text": "## Log in or sign up for X",
+          "createdAt": "2026-12-06T08:50:20.604Z",
+          "url": "https://x.com/simonw/status/2128284377268515188"
+        }
+      ]
+    },
+    {
+      "name": "Addy Osmani",
+      "handle": "addyosmani",
+      "tweets": [
+        {
+          "id": "2114604912520921136",
+          "text": "## Addy Osmani’s posts",
+          "createdAt": "2026-12-06T08:50:21.682Z",
+          "url": "https://x.com/addyosmani/status/2114604912520921136"
+        },
+        {
+          "id": "2129109534765703570",
+          "text": "://pbs.twimg.com/media/HVgF5M4bIAAvLxh?format=jpg&name=medium) Article How the Claude Code team does code review We previously mentioned that Claude writes about 90 percent of the code for Claude Code. So how do we do code review at this scale? Who reads code anyway? What happens if code goes wrong? This post](https://x.com/addyosmani/status/2114604912520921136) 539 3.3K 20K 5.4M",
+          "createdAt": "2026-12-06T08:50:21.682Z",
+          "url": "https://x.com/addyosmani/status/2129109534765703570"
+        },
+        {
+          "id": "2128026328871952420",
+          "text": "e ship a lot at Anthropic. Now there's one place to see what's new. Say hi to the Claude changelog: [claude.com/changelog](https://t.co/x07vSr4xMs \"https://claude.com/changelog\") [Video 2](https://x.com/addyosmani)![Image 7: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2128569211379179520/img/Daem5yHjt6halF6S?format=jpg&name=medium) 00:00 56 38 654 65K",
+          "createdAt": "2026-12-06T08:50:21.682Z",
+          "url": "https://x.com/addyosmani/status/2128026328871952420"
+        },
+        {
+          "id": "2126789804600029549",
+          "text": "/pbs.twimg.com/media/HYghARTagAAW8ET?format=jpg&name=medium) Article Your Ambition is your Agent's Bottleneck. The 10-100x more ambitious version of your goals may be more achievable with today's models than you think. You may be holding yourself back. That's because you need to overcome not just your own but](https://x.com/addyosmani/status/2128026328871952420) 643 3.3K 17K 7.5M",
+          "createdAt": "2026-12-06T08:50:21.682Z",
+          "url": "https://x.com/addyosmani/status/2126789804600029549"
+        },
+        {
+          "id": "2126102059183485294",
+          "text": "//x.com/SpaceXSI) [@poteto](https://x.com/poteto) [Nov 28](https://x.com/poteto/status/2126754224843473374) your prompts should feel a little delusional • make this 100x faster • delete half the codebase without breaking anything • turn every bug we've ever fixed into a property test • find all implicit invariants, formally prove them or find counterexamples 161 109 1.9K 151K",
+          "createdAt": "2026-12-06T08:50:21.682Z",
+          "url": "https://x.com/addyosmani/status/2126102059183485294"
+        }
+      ]
+    },
+    {
+      "name": "Swyx",
+      "handle": "swyx",
+      "tweets": [
+        {
+          "id": "1281424520100737025",
+          "text": "## Log in or sign up for X",
+          "createdAt": "2026-12-06T08:50:22.023Z",
+          "url": "https://x.com/swyx/status/1281424520100737025"
+        },
+        {
+          "id": "2128964891298144590",
+          "text": "swyx](https://x.com/swyx) [Jul 10, 2020](https://x.com/swyx/status/1281424520100737025) 💁‍♂️ How to Play Long Term Games: Systems > Goals Discipline > Motivation Trust > Distrust Principles > Tactics Writing > Reading Vulnerability > Confidence North Stars > Low Hanging Fruit Trends > News Habits > Sprints Questions > Answers Problems > Solutions People > Projects 443 1K 5.9K",
+          "createdAt": "2026-12-06T08:50:22.023Z",
+          "url": "https://x.com/swyx/status/2128964891298144590"
+        },
+        {
+          "id": "2128936645152170067",
+          "text": "ths, $9B+ has been committed to building out FDE orgs, so [@swyx](https://x.com/swyx) and I chatted with [@OdeDevs](https://x.com/OdeDevs)' [@SiegelEddie](https://x.com/SiegelEddie) (CTO & Cofounder) and [@moredataneeded](https://x.com/moredataneeded) about why the next trillion-dollar AI company might be a services business. We get into: - their $1.5B investment 95 28 203 15K",
+          "createdAt": "2026-12-06T08:50:22.023Z",
+          "url": "https://x.com/swyx/status/2128936645152170067"
+        },
+        {
+          "id": "2128807133261205789",
+          "text": "the one released). Claude models are dated at internal release, except for Claude 1 and Claude 2, which are dated at public release. Fable 5.1 is dated at an earlier internal version of that model.](https://pbs.twimg.com/media/HYt8flGa8AAaHvI?format=jpg&name=large) [View media](https://x.com/AnthropicAI/status/2128932614069444731/photo/1) read image description ALT 22 61 13K",
+          "createdAt": "2026-12-06T08:50:22.023Z",
+          "url": "https://x.com/swyx/status/2128807133261205789"
+        },
+        {
+          "id": "2128724609763877013",
+          "text": "le_images/2088074761607987200/25voc1vQ_normal.jpg)](https://x.com/aiDotEngineer) [@swyx](https://x.com/swyx) [Dec 4](https://x.com/swyx/status/2128807133261205789) on belief by far the biggest mistake in the last … [Subscribe to unlock](https://x.com/swyx/superfollows/subscribe) [](https://x.com/swyx/superfollows/subscribe) [](https://x.com/swyx/status/2128807133261205789) 1 79",
+          "createdAt": "2026-12-06T08:50:22.023Z",
+          "url": "https://x.com/swyx/status/2128724609763877013"
+        }
+      ]
+    },
+    {
+      "name": "Andrej Karpathy",
+      "handle": "karpathy",
+      "tweets": [
+        {
+          "id": "2125779541952246039",
+          "text": "## Andrej Karpathy’s posts",
+          "createdAt": "2026-12-06T08:50:22.689Z",
+          "url": "https://x.com/karpathy/status/2125779541952246039"
+        },
+        {
+          "id": "2119114537442189652",
+          "text": "se a ton of public data and 7 hours and 45K lines of code later... it works :) - 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA,Show more [Video 2](https://x.com/karpathy)![Image 4: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy?format=jpg&name=medium) 00:00 1.8K 3.5K 29K 3.3M",
+          "createdAt": "2026-12-06T08:50:22.689Z",
+          "url": "https://x.com/karpathy/status/2119114537442189652"
+        },
+        {
+          "id": "2116957135661945283",
+          "text": "ished his top YouTube channels: [thume.ca/2026/11/01/you…](https://t.co/NZ3UCNo6cT \"https://thume.ca/2026/11/01/youtube-tier-list-2026/\") Which looked excellent so clearly I had to turn it into TristanTube: [karpathy.ai/tristan-tube/](https://t.co/l0KyW1WdNH \"https://karpathy.ai/tristan-tube/\") 47K super nerdy videos +TV mode for laid back watching. (One-shotted with Claude Code in 3 minutes) [](",
+          "createdAt": "2026-12-06T08:50:22.689Z",
+          "url": "https://x.com/karpathy/status/2116957135661945283"
+        },
+        {
+          "id": "2109361546505966046",
+          "text": "to 6,454 videos that keep being recommended. *Significantly* better viewing experience, ~2 hours with Opus 5.5: [hackertube.org](https://t.co/xULTGY6VhH \"https://hackertube.org/\") - Excellent Show more ![Image 9: Image](https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=jpg&name=large) [View media](https://x.com/karpathy/status/2116957135661945283/photo/1) 2.4K 6.7K 52K 6.2M",
+          "createdAt": "2026-12-06T08:50:22.689Z",
+          "url": "https://x.com/karpathy/status/2109361546505966046"
+        },
+        {
+          "id": "2042334451611693415",
+          "text": "arpathy) [@karpathy](https://x.com/karpathy) [Oct 11](https://x.com/karpathy/status/2109361546505966046) Dusting off this tweet from April because this gap in shared understanding of LLM capability is *widening*. It's now less \"two groups of people speaking past each other\" and more a sharp funnel. - Napkin math somewhere around 6B people (~75% of the population) have barely come Show more [](",
+          "createdAt": "2026-12-06T08:50:22.689Z",
+          "url": "https://x.com/karpathy/status/2042334451611693415"
+        },
+        {
+          "id": "2105909609487872075",
+          "text": "tps://x.com/karpathy) [Apr 9](https://x.com/karpathy/status/2042334451611693415) Judging by my tl there is a growing gap in understanding of AI capability. The first issue I think is around recency and tier of use. I think a lot of people tried the free tier of ChatGPT somewhere last year and allowed it to inform their views on AI a little too much. This is 2.2K 8.2K 44K 7.1M",
+          "createdAt": "2026-12-06T08:50:22.689Z",
+          "url": "https://x.com/karpathy/status/2105909609487872075"
+        }
+      ]
+    }
+  ]
 }

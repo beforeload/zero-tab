@@ -1,38 +1,6 @@
 {
-  "generatedAt": "2026-12-05T08:59:41.063Z",
+  "generatedAt": "2026-12-06T08:50:15.007Z",
   "podcasts": [
-    {
-      "name": "Latent Space",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly",
-      "guid": "01a2427a-14b8-79a0-a673-7dbadc6cdc64",
-      "transcript": "<p>Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman &amp; Friedman are among the investors who put $1.5 billion ( https://techcrunch.com/2026/05/04/anthropic-and-open...</p>",
-      "publishedAt": "2026-12-04T19:38:29.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt",
-      "guid": "01a2423f-00a7-79b0-bbe7-94b86bb3c8ae",
-      "transcript": "<p>When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...</p>",
-      "publishedAt": "2026-12-04T18:24:42.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "Deep Dive on Grok Bot 1.0 — Lauren Tan & Matt Palmer, SpaceXSI",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi",
-      "guid": "01a23f3d-c179-714f-b133-e0927c964c0d",
-      "transcript": "<p>When Matt Palmer (@mattyp) ( https://x.com/mattyp ) joined Cursor, he set himself a small onboarding challenge. How much could he learn without Slacking his new manager, Lee Robinson? He gave an early Grok Bot access to the team’s knowledge bases and s...</p>",
-      "publishedAt": "2026-12-04T04:16:07.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": " Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant",
-      "guid": "01a239ac-d265-7df0-b662-80ddbf84da4e",
-      "transcript": "<p>Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the...</p>",
-      "publishedAt": "2026-12-03T02:15:24.000Z"
-    },
     {
       "name": "Practical AI",
       "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
