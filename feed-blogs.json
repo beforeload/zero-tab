@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:47:48.215Z",
+  "generatedAt": "2026-12-08T11:50:35.211Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,30 @@
     },
     {
       "name": "Simon Willison",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p> I've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p>I demonstrate the two biggest features to land in LLM this year, both <a href…",
+      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p> I've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p>I demonstrate the two biggest features to land in LLM this year, both <a href…",
+      "publishedAt": "2026-12-07T23:57:32.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "description": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p> <p>The new models score well on <a href=\"https://huggingface.co/spaces/hf-audio/open_asr_leaderboard\">the Hugging Face OpenASR leaderboard</a>. The <a…",
+      "content": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p> <p>The new models score well on <a href=\"https://huggingface.co/spaces/hf-audio/open_asr_leaderboard\">the Hugging Face OpenASR leaderboard</a>. The <a…",
+      "publishedAt": "2026-12-07T21:46:56.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote> <ul> <li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, at <code>/-/llm</code>. Settings in <code>datasette.yaml</code> take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. <a href=\"https://…",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote> <ul> <li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, at <code>/-/llm</code>. Settings in <code>datasette.yaml</code> take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. <a href=\"https://…",
+      "publishedAt": "2026-12-07T07:03:41.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "LLM UI Smells & How to Avoid Them",
       "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "description": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-cliche-highlighter\">etc</a>. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p> <p>Taylor Finley collected…",
@@ -156,30 +180,6 @@
       "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agen…",
       "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agen…",
       "publishedAt": "2026-12-05T23:57:34.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette-llm 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p> <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p> <…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p> <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:</p> <…",
-      "publishedAt": "2026-12-05T23:12:52.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "description": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p> <p>We strongly support the <a href=\"https…",
-      "content": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]</p> <p>We strongly support the <a href=\"https…",
-      "publishedAt": "2026-12-05T18:13:53.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Quoting Lawrence Lessig",
-      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-      "description": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p> <p>So why don’t ordinary people g…",
-      "content": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.</p> <p>So why don’t ordinary people g…",
-      "publishedAt": "2026-12-05T06:14:18.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,22 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "description": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "content": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
+      "publishedAt": "2026-12-08T04:26:52.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply/",
+      "description": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "content": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...",
+      "publishedAt": "2026-12-07T22:44:03.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "The Case for AI Systems Engineering",
       "url": "https://latent.space/p/aisys/",
       "description": "A systems thinking approach to AI Engineering",
@@ -241,8 +257,8 @@
       "name": "Latent Space",
       "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
       "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "description": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "content": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "description": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
+      "content": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
       "publishedAt": "2026-12-06T05:37:01.000Z"
     },
     {
@@ -260,22 +276,6 @@
       "description": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
       "content": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
       "publishedAt": "2026-12-04T19:48:56.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "description": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-      "content": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica...",
-      "publishedAt": "2026-12-04T18:24:42.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-      "description": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-      "content": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
-      "publishedAt": "2026-12-04T04:47:10.000Z"
     },
     {
       "name": "Cursor Blog",
