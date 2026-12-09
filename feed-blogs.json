@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T11:50:35.211Z",
+  "generatedAt": "2026-12-09T12:43:42.126Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -87,6 +87,30 @@
     },
     {
       "name": "OpenAI Blog",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "description": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "content": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "publishedAt": "2026-12-08T18:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "description": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "content": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "publishedAt": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "description": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "content": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "publishedAt": "2026-12-08T05:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
       "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
@@ -110,76 +134,52 @@
       "publishedAt": "2026-12-04T00:00:00.000Z"
     },
     {
-      "name": "OpenAI Blog",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "content": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "publishedAt": "2026-12-03T12:00:00.000Z"
-    },
-    {
-      "name": "OpenAI Blog",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "content": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "publishedAt": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "name": "OpenAI Blog",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "content": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "publishedAt": "2026-12-03T08:00:00.000Z"
+      "name": "Simon Willison",
+      "title": "datasette 1.0a48",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p> <p>Another substantial feature release for the Datasette alpha series:</p> <ul> <li>A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo <a href=\"https://github.com/simonw/datasette/pull/3174\">in the PR</a>.</li> <li>A much improved UI for creating restricted API tokens. I <a href=\"https://www.youtube.com/…",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a48\">datasette 1.0a48</a></p> <p>Another substantial feature release for the Datasette alpha series:</p> <ul> <li>A new table filter form, which now includes autocomplete search against foreign keys and common values. There's a video demo <a href=\"https://github.com/simonw/datasette/pull/3174\">in the PR</a>.</li> <li>A much improved UI for creating restricted API tokens. I <a href=\"https://www.youtube.com/…",
+      "publishedAt": "2026-12-09T05:52:48.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "url": "https://simonwillison.net/2026/Dec/7/llm/",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p> I've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p>I demonstrate the two biggest features to land in LLM this year, both <a href…",
-      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p> I've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p>I demonstrate the two biggest features to land in LLM this year, both <a href…",
-      "publishedAt": "2026-12-07T23:57:32.000Z"
+      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+      "description": "<p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. <strong>dbshare.town</strong> uses this to st…",
+      "content": "<p><a href=\"https://dbshare.town/\">dbshare.town</a> by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's <a href=\"https://atproto.com\">AT Protocol</a> distributed social network. AT Protocol is mostly used for social media posts, images, and videos, but the underlying PDS (Personal Data Server) mechanism can host files of other types as well, and the protocol actively supports experimentation with different formats. <strong>dbshare.town</strong> uses this to st…",
+      "publishedAt": "2026-12-09T04:01:29.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "description": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p> <p>The new models score well on <a href=\"https://huggingface.co/spaces/hf-audio/open_asr_leaderboard\">the Hugging Face OpenASR leaderboard</a>. The <a…",
-      "content": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p> <p>The new models score well on <a href=\"https://huggingface.co/spaces/hf-audio/open_asr_leaderboard\">the Hugging Face OpenASR leaderboard</a>. The <a…",
-      "publishedAt": "2026-12-07T21:46:56.000Z"
+      "title": "The Datasette JSON API (Datasette Advent Day 8)",
+      "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p> A video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Datasette 1.0 alpha JSON API</a>, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.</p> <p><lite-youtube vide…",
+      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=bCYrY5N1Rzo\">The Datasette JSON API (Datasette Advent Day 8)</a></strong></p> A video introduction to the <a href=\"https://docs.datasette.io/en/latest/json_api.html\">Datasette 1.0 alpha JSON API</a>, for both reading and modifying data. Data modifications require API keys, so I demonstrate the new interface for creating an API key that can take action on your behalf using all or a subset of your account's permissions.</p> <p><lite-youtube vide…",
+      "publishedAt": "2026-12-08T23:58:28.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "datasette-llm 0.3a0",
-      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote> <ul> <li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, at <code>/-/llm</code>. Settings in <code>datasette.yaml</code> take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. <a href=\"https://…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote> <ul> <li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, at <code>/-/llm</code>. Settings in <code>datasette.yaml</code> take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. <a href=\"https://…",
-      "publishedAt": "2026-12-07T07:03:41.000Z"
+      "title": "Earshot: speech to text that stays on your device",
+      "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+      "description": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p> I <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p> <p>... or so I thought. Robert Wittams used Opus 5.5 to help <a href=\"https://h…",
+      "content": "<p><strong><a href=\"https://robert.wittams.com/posts/earshot/\">Earshot: speech to text that stays on your device</a></strong></p> I <a href=\"https://simonwillison.net/2026/Dec/7/transcribe-2/\">wrote about Cohere Transcript 2 Nano</a> yesterday, and how I was able to get it working for real time transcription on my Mac. That model is still 933MB though, so too big to comfortably run in WebAssembly in a browser...</p> <p>... or so I thought. Robert Wittams used Opus 5.5 to help <a href=\"https://h…",
+      "publishedAt": "2026-12-08T22:38:00.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "LLM UI Smells & How to Avoid Them",
-      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "description": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-cliche-highlighter\">etc</a>. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p> <p>Taylor Finley collected…",
-      "content": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-cliche-highlighter\">etc</a>. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.</p> <p>Taylor Finley collected…",
-      "publishedAt": "2026-12-07T05:33:18.000Z"
+      "title": "Quoting Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+      "description": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">Anthropic</a>, Updates to our Usage Policy and cyber safeguard…",
+      "content": "<blockquote cite=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\"><p>Starting today, our <a href=\"https://www.anthropic.com/legal/aup\">Usage Policy</a> will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">Anthropic</a>, Updates to our Usage Policy and cyber safeguard…",
+      "publishedAt": "2026-12-08T19:17:25.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p> Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p> <p>In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.</p> <p>Read more abo…",
-      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p> Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p> <p>In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.</p> <p>Read more abo…",
-      "publishedAt": "2026-12-06T21:40:29.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
-      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agen…",
-      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's integration with <a href=\"https://charts.datasette.io/\">Datasette Charts</a>, including asking the agen…",
-      "publishedAt": "2026-12-05T23:57:34.000Z"
+      "title": "datasette 0.65.7",
+      "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/0.65.7\">datasette 0.65.7</a></p> <blockquote> <ul> <li>Fixed an exception caused by a POST to a non-write canned query. (<a href=\"https://github.com/simonw/datasette/issues/3172\">#3172</a>)</li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/0.65.7\">datasette 0.65.7</a></p> <blockquote> <ul> <li>Fixed an exception caused by a POST to a non-write canned query. (<a href=\"https://github.com/simonw/datasette/issues/3172\">#3172</a>)</li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "publishedAt": "2026-12-08T03:34:43.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,30 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] Nano Banana 3: Editability is All You Need",
+      "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+      "description": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "content": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+      "publishedAt": "2026-12-09T12:07:44.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify/",
+      "description": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "content": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...",
+      "publishedAt": "2026-12-08T16:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+      "url": "https://latent.space/p/time-travel/",
+      "description": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "content": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+      "publishedAt": "2026-12-08T15:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
       "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
       "description": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
@@ -252,30 +276,6 @@
       "description": "A systems thinking approach to AI Engineering",
       "content": "A systems thinking approach to AI Engineering",
       "publishedAt": "2026-12-06T21:52:58.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-      "description": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "content": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year, we talked with the alphaXiv team about finding good papers and making it easier to try th...",
-      "publishedAt": "2026-12-06T05:37:01.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "description": "December 4, 2026 — Is this loss?",
-      "content": "December 4, 2026 — Is this loss?",
-      "publishedAt": "2026-12-05T02:53:58.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "description": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "content": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-      "publishedAt": "2026-12-04T19:48:56.000Z"
     },
     {
       "name": "Cursor Blog",
