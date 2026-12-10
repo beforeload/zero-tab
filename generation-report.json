@@ -1,14 +1,15 @@
 {
-  "generatedAt": "2026-12-09T12:43:42.126Z",
+  "generatedAt": "2026-12-10T15:21:08.909Z",
   "hasData": true,
   "counts": {
-    "xBuilders": 6,
-    "xTweets": 33,
+    "xBuilders": 5,
+    "xTweets": 27,
     "blogs": 42,
     "podcasts": 4
   },
   "errors": [
     "x:@boris_cherny: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/boris_cherny",
+    "x:@swyx: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/swyx",
     "podcast:Latent Space: HTTP 403 for https://api.substack.com/feed/podcast/1084089.rss"
   ]
 }

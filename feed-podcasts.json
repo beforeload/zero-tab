@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-09T12:43:42.126Z",
+  "generatedAt": "2026-12-10T15:21:08.909Z",
   "podcasts": [
+    {
+      "name": "Practical AI",
+      "title": "Building Safer AI Agents: Zero Trust & Risk Management",
+      "url": "https://share.transistor.fm/s/0c5ed172",
+      "guid": "ba05f2a1-bbf4-40f9-9ed4-513c93ed1bbe",
+      "transcript": "<p>How do you bring AI agents into enterprise workflows without creating new security risks or losing control? Chris is joined by Brendon Ford, Head of Product at SuiteFiles, to discuss the challenges of integrating agentic AI into enterprise software. They explore zero-trust principles, least-privilege access, observability, software supply chain risks, and the importance of making risk management an enabler rather than a roadblock. They also look ahead to how AI agents could automate mundane…",
+      "publishedAt": "2026-12-10T10:00:00.000Z"
+    },
     {
       "name": "Practical AI",
       "title": "AI Street Cred in 4 Bits or Less — How to Talk Quantization at a Holiday Party",
@@ -24,14 +32,6 @@
       "guid": "3cb337f1-41e8-46b6-b2c4-c7b5da3a0944",
       "transcript": "<p>How can enterprises adopt AI and agentic systems while keeping people, business value, and trust at the center?</p><p>Chris is joined by Dr. Gautham Pallapa, Principal Director of AI and Innovation at Scotiabank and author of <em>Invaluable</em>, to explore how organizations can approach AI-driven transformation. They discuss identifying meaningful opportunities for AI in highly regulated industries like banking, rethinking developer productivity, and using multi-agent systems to bring diffe…",
       "publishedAt": "2026-11-19T10:00:00.000Z"
-    },
-    {
-      "name": "Practical AI",
-      "title": "Implementing Federated Learning to enhance Agentic AI",
-      "url": "https://share.transistor.fm/s/58a69653",
-      "guid": "831710d1-ed18-46f7-b479-539ba9a751d3",
-      "transcript": "<p>How can AI models learn from private data without compromising privacy? Chris is joined by Lorenzo Sani, Research Scientist at Flower Labs and PhD researcher at Cambridge, to explore federated learning and privacy-preserving AI. They discuss how collaborative learning can expand access to private data for LLM training, how model trajectories can help improve agentic AI systems, and the benefits of open-weight models. The conversation also explores real-world applications of locally hosted AI…",
-      "publishedAt": "2026-11-13T17:59:46.000Z"
     }
   ]
 }
