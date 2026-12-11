@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2026-12-10T15:21:08.909Z",
+  "generatedAt": "2026-12-11T16:21:31.869Z",
   "x": [
-    {
-      "name": "Anthropic",
-      "handle": "AnthropicAI",
-      "tweets": [
-        {
-          "id": "2130790798488994004",
-          "text": "## Anthropic’s posts",
-          "createdAt": "2026-12-10T15:21:13.070Z",
-          "url": "https://x.com/AnthropicAI/status/2130790798488994004"
-        },
-        {
-          "id": "2130380794904317956",
-          "text": "ing data can contribute to model misalignment. We recommend that AI developers filter high-risk data out of pretraining: [![Image 6: Card image](https://pbs.twimg.com/card_img/2130756405619798016/oNwGJOK1?format=jpg&name=medium) Pretraining Data Can Play a Large Role in Misalignment](https://t.co/HEF3DmeJiT)[From alignment.anthropic.com](https://t.co/HEF3DmeJiT) 583 690 3.6K 764K",
-          "createdAt": "2026-12-10T15:21:13.071Z",
-          "url": "https://x.com/AnthropicAI/status/2130380794904317956"
-        },
-        {
-          "id": "2129264898932899987",
-          "text": "dies in our solar system beyond Neptune. Using Claude, Nolan Koblischke, a PhD student who studies galaxies, has found a new dwarf planet candidate hidden in public telescope data. [Video 2](https://video.twimg.com/tweet_video/HZChPMlW0AAQrpg.mp4)![Image 8: Video thumbnail](https://pbs.twimg.com/tweet_video_thumb/HZChPMlW0AAQrpg?format=jpg&name=large) GIF 960 4.1K 28K 6M",
-          "createdAt": "2026-12-10T15:21:13.071Z",
-          "url": "https://x.com/AnthropicAI/status/2129264898932899987"
-        },
-        {
-          "id": "2128932614069444731",
-          "text": "tus/2129264898932899987) Joint statement from Anthropic and OpenAI on recent advances in cryptography [![Image 10: Anthropic logo](https://pbs.twimg.com/card_img/2129427143415484417/H_to16kY?format=jpg&name=medium) Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://t.co/LLcLRz2ghQ)[From anthropic.com](https://t.co/LLcLRz2ghQ) 2.3K 7.4K 23K 10M",
-          "createdAt": "2026-12-10T15:21:13.071Z",
-          "url": "https://x.com/AnthropicAI/status/2128932614069444731"
-        },
-        {
-          "id": "2128328091781226844",
-          "text": "one released). Claude models are dated at internal release, except for Claude 1 and Claude 2, which are dated at public release. Fable 5.1 is dated at an earlier internal version of that model.](https://pbs.twimg.com/media/HYt8flGa8AAaHvI?format=jpg&name=large) [View media](https://x.com/AnthropicAI/status/2128932614069444731/photo/1) read image description ALT 1.3K 3K 20K 8.2M",
-          "createdAt": "2026-12-10T15:21:13.071Z",
-          "url": "https://x.com/AnthropicAI/status/2128328091781226844"
-        }
-      ]
-    },
     {
       "name": "Guillermo Rauch",
       "handle": "rauchg",
@@ -44,68 +8,32 @@
         {
           "id": "2089179650891432270",
           "text": "## Guillermo Rauch’s posts",
-          "createdAt": "2026-12-10T15:21:13.577Z",
+          "createdAt": "2026-12-11T16:21:36.115Z",
           "url": "https://x.com/rauchg/status/2089179650891432270"
         },
         {
-          "id": "2131026567585521758",
+          "id": "2131082259918938388",
           "text": "856060249595904/8TfcCN0r_normal.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Aug 17](https://x.com/rauchg/status/2089179650891432270) [▲.to](https://t.co/BaVgd3k0dc \"https://xn--c1h.to\") 352 294 4.7K 2.7M",
-          "createdAt": "2026-12-10T15:21:13.577Z",
+          "createdAt": "2026-12-11T16:21:36.115Z",
+          "url": "https://x.com/rauchg/status/2131082259918938388"
+        },
+        {
+          "id": "2131026567585521758",
+          "text": "he reasons for choosing a framework. Beyond our core features, we've invested in security hardening, daily regression benchmarks, and new agent evals, so that every upgrade makes your apps safer, faster, and better. [nextjs.org/blog/how-nextj…](https://t.co/AKHuBCDR91 \"https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release\") 94 22 219 28K",
+          "createdAt": "2026-12-11T16:21:36.115Z",
           "url": "https://x.com/rauchg/status/2131026567585521758"
         },
         {
           "id": "2130844732251324793",
-          "text": "://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 8: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [23m](https://x.com/rauchg/status/2131026567585521758) We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?” 43 17 134 5.1K",
-          "createdAt": "2026-12-10T15:21:13.577Z",
+          "text": ".com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 13: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Dec 10](https://x.com/rauchg/status/2131026567585521758) We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?” 305 130 2K 86K",
+          "createdAt": "2026-12-11T16:21:36.115Z",
           "url": "https://x.com/rauchg/status/2130844732251324793"
         },
         {
           "id": "2130797506183467454",
-          "text": "t from iOS/macOS apps) will hit a security error and refuse to Show more [![Image 11: Is my website post-quantum? Sample report for secure.com scoring 100/100 (A+).](https://pbs.twimg.com/card_img/2128589957308743680/Bs1B_Xjg?format=jpg&name=medium) Is my website post-quantum?](https://t.co/rdssnXKWtk)[From ismywebsitepostquantum.vercel.app](https://t.co/rdssnXKWtk) 66 51 688 49K",
-          "createdAt": "2026-12-10T15:21:13.577Z",
+          "text": "t from iOS/macOS apps) will hit a security error and refuse to Show more [![Image 16: Is my website post-quantum? Sample report for secure.com scoring 100/100 (A+).](https://pbs.twimg.com/card_img/2131146403971784704/cis9U7uY?format=jpg&name=medium) Is my website post-quantum?](https://t.co/rdssnXKWtk)[From ismywebsitepostquantum.vercel.app](https://t.co/rdssnXKWtk) 75 63 870 67K",
+          "createdAt": "2026-12-11T16:21:36.115Z",
           "url": "https://x.com/rauchg/status/2130797506183467454"
-        },
-        {
-          "id": "2130788550509830350",
-          "text": "s fx users run Gemini 4 Neon, Carbon, and Hydrogen on your Google AI Ultra plan. No API key or Google Cloud project needed. Type /𝚙𝚛𝚘𝚟𝚒𝚍𝚎𝚛, pick 𝚐𝚘𝚘𝚐𝚕𝚎, and sign in. [Video 2](https://x.com/rauchg)![Image 16: Video thumbnail](https://pbs.twimg.com/ext_tw_video_thumb/2130796583490920449/pu/img/Z2gKYZTTEgJ_t2C-?format=jpg&name=medium) 00:00 40 13 304 34K",
-          "createdAt": "2026-12-10T15:21:13.577Z",
-          "url": "https://x.com/rauchg/status/2130788550509830350"
-        }
-      ]
-    },
-    {
-      "name": "Simon Willison",
-      "handle": "simonw",
-      "tweets": [
-        {
-          "id": "2131033941788524745",
-          "text": "## Simon Willison’s posts",
-          "createdAt": "2026-12-10T15:21:14.043Z",
-          "url": "https://x.com/simonw/status/2131033941788524745"
-        },
-        {
-          "id": "2130831125681693005",
-          "text": "tus/2130325035122618787) If you ask your agent to search for data, it will secretly guess, then smuggle its guess into the search, wrecking your data. [danshapiro.com/blog/2026/12/s…](https://t.co/e81cOrVyuD \"https://www.danshapiro.com/blog/2026/12/search-smuggling/\") All major models, all thinking levels. BUT - if you tell it to read this blog post, it will stop! 53 6 71 5.7K",
-          "createdAt": "2026-12-10T15:21:14.043Z",
-          "url": "https://x.com/simonw/status/2130831125681693005"
-        },
-        {
-          "id": "2130768751650054626",
-          "text": "5681693005) Qwen 3.5 4B and Qwen 4 35B-A3B can both be used as local models to power Datasette Agent - both handle SQL well, and the larger 35B can even build custom JS dashboards Video also introduces the new datasette-llama-server plugin for running local modals [youtube.com/watch?v=_cUd4W…](https://t.co/nmaEfDEPi3 \"https://www.youtube.com/watch?v=_cUd4W6HMXI\") 156 22 198 21K",
-          "createdAt": "2026-12-10T15:21:14.043Z",
-          "url": "https://x.com/simonw/status/2130768751650054626"
-        },
-        {
-          "id": "2130668383368818898",
-          "text": "thon.org/\") ![Image 7: It's a light purple snake with a dark purple bandana, sunglasses, and a hairstyle that looks like how I want my hair to be - on a dance floor with disco lighting and a mirror ball](https://pbs.twimg.com/media/HZICdKsbEAkn0S1?format=jpg&name=large) [View media](https://x.com/simonw/status/2130768751650054626/photo/1) read image description ALT 19 4 34 10K",
-          "createdAt": "2026-12-10T15:21:14.043Z",
-          "url": "https://x.com/simonw/status/2130668383368818898"
-        },
-        {
-          "id": "2130486239854047346",
-          "text": "9](https://x.com/simonw/status/2130668383368818898) Ten days left to submit your talk proposals for PyCon US 2027 - the conference is in Long Beach, California from May 12th to 16th, call for proposals deadline is 19th December [pycon.blogspot.com/2026/11/pycon-…](https://t.co/GyqzAiM4x9 \"https://pycon.blogspot.com/2026/11/pycon-us-2027-call-for-proposals-now.html\") 16 6 36 12K",
-          "createdAt": "2026-12-10T15:21:14.043Z",
-          "url": "https://x.com/simonw/status/2130486239854047346"
         }
       ]
     },
@@ -116,80 +44,80 @@
         {
           "id": "2114604912520921136",
           "text": "Claude Code [@anthropicai](https://x.com/anthropicai)",
-          "createdAt": "2026-12-10T15:21:17.372Z",
+          "createdAt": "2026-12-11T16:21:40.391Z",
           "url": "https://x.com/addyosmani/status/2114604912520921136"
         },
         {
           "id": "2130925260404842690",
           "text": "://pbs.twimg.com/media/HVgF5M4bIAAvLxh?format=jpg&name=medium) Article How the Claude Code team does code review We previously mentioned that Claude writes about 90 percent of the code for Claude Code. So how do we do code review at this scale? Who reads code anyway? What happens if code goes wrong? This post](https://x.com/addyosmani/status/2114604912520921136) 538 3.3K 20K 5.5M",
-          "createdAt": "2026-12-10T15:21:17.372Z",
+          "createdAt": "2026-12-11T16:21:40.391Z",
           "url": "https://x.com/addyosmani/status/2130925260404842690"
         },
         {
           "id": "2130565205382009002",
-          "text": "ing artifacts people share and making your own version. Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one. In beta on web and desktop. [Video 2](blob:https://x.com/afd39eee-134a-4d9e-ac2b-7ba83bcb5503)![Image 8: Video thumbnail](https://pbs.twimg.com/media/HZHnR-CWQAAh3z-?format=jpg&name=medium) 00:00 76 20 404 38K",
-          "createdAt": "2026-12-10T15:21:17.372Z",
+          "text": "ing artifacts people share and making your own version. Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one. In beta on web and desktop. [Video 2](blob:https://x.com/a76b73aa-8c8f-4aec-967f-45a98afc2019)![Image 8: Video thumbnail](https://pbs.twimg.com/media/HZHnR-CWQAAh3z-?format=jpg&name=medium) 00:00 90 30 534 56K",
+          "createdAt": "2026-12-11T16:21:40.391Z",
           "url": "https://x.com/addyosmani/status/2130565205382009002"
         },
         {
           "id": "2130198795678015606",
-          "text": "AI) [@ClaudeDevs](https://x.com/ClaudeDevs) [Dec 8](https://x.com/ClaudeDevs/status/2130377920824877172) Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them. [claude.dev/blog/unhobblin…](https://t.co/wT8br5yfsr \"https://claude.dev/blog/unhobbling-agent-harnesses/\") 149 56 855 102K",
-          "createdAt": "2026-12-10T15:21:17.372Z",
+          "text": "AI) [@ClaudeDevs](https://x.com/ClaudeDevs) [Dec 8](https://x.com/ClaudeDevs/status/2130377920824877172) Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them. [claude.dev/blog/unhobblin…](https://t.co/wT8br5yfsr \"https://claude.dev/blog/unhobbling-agent-harnesses/\") 150 60 866 108K",
+          "createdAt": "2026-12-11T16:21:40.391Z",
           "url": "https://x.com/addyosmani/status/2130198795678015606"
         },
         {
           "id": "2129840104697135426",
-          "text": "ge](https://pbs.twimg.com/media/HY_8d4makAEpJBu?format=jpg&name=medium) Article Good writing, with or without an agent Good writing is something only you can write: your perspective, your experiences, your passion for something. If you don't have these, no amount of polish from agents will save it. Writing is](https://x.com/addyosmani/status/2130198795678015606) 177 763 4.2K 874K",
-          "createdAt": "2026-12-10T15:21:17.372Z",
+          "text": "age](https://pbs.twimg.com/media/HY_8d4makAEpJBu?format=jpg&name=medium) Article Good writing, with or without an agent Good writing is something only you can write: your perspective, your experiences, your passion for something. If you don't have these, no amount of polish from agents will save it. Writing is](https://x.com/addyosmani/status/2130198795678015606) 195 1K 5.4K 1.4M",
+          "createdAt": "2026-12-11T16:21:40.391Z",
           "url": "https://x.com/addyosmani/status/2129840104697135426"
         },
         {
           "id": "2117512471930167377",
           "text": "## Log in or sign up for X",
-          "createdAt": "2026-12-10T15:21:17.372Z",
+          "createdAt": "2026-12-11T16:21:40.391Z",
           "url": "https://x.com/addyosmani/status/2117512471930167377"
         }
       ]
     },
     {
-      "name": "Andrej Karpathy",
-      "handle": "karpathy",
+      "name": "Swyx",
+      "handle": "swyx",
       "tweets": [
         {
-          "id": "2125779541952246039",
-          "text": "## Andrej Karpathy’s posts",
-          "createdAt": "2026-12-10T15:21:20.889Z",
-          "url": "https://x.com/karpathy/status/2125779541952246039"
+          "id": "1281424520100737025",
+          "text": "## Log in or sign up for X",
+          "createdAt": "2026-12-11T16:21:40.970Z",
+          "url": "https://x.com/swyx/status/1281424520100737025"
         },
         {
-          "id": "2119114537442189652",
-          "text": "se a ton of public data and 7 hours and 45K lines of code later... it works :) - 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA,Show more [Video 2](https://x.com/karpathy)![Image 4: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy?format=jpg&name=medium) 00:00 1.8K 3.5K 29K 3.4M",
-          "createdAt": "2026-12-10T15:21:20.889Z",
-          "url": "https://x.com/karpathy/status/2119114537442189652"
+          "id": "2131082118365319305",
+          "text": "swyx](https://x.com/swyx) [Jul 10, 2020](https://x.com/swyx/status/1281424520100737025) 💁‍♂️ How to Play Long Term Games: Systems > Goals Discipline > Motivation Trust > Distrust Principles > Tactics Writing > Reading Vulnerability > Confidence North Stars > Low Hanging Fruit Trends > News Habits > Sprints Questions > Answers Problems > Solutions People > Projects 451 1K 5.9K",
+          "createdAt": "2026-12-11T16:21:40.970Z",
+          "url": "https://x.com/swyx/status/2131082118365319305"
         },
         {
-          "id": "2116957135661945283",
-          "text": "ished his top YouTube channels: [thume.ca/2026/11/01/you…](https://t.co/NZ3UCNo6cT \"https://thume.ca/2026/11/01/youtube-tier-list-2026/\") Which looked excellent so clearly I had to turn it into TristanTube: [karpathy.ai/tristan-tube/](https://t.co/l0KyW1WdNH \"https://karpathy.ai/tristan-tube/\") 47K super nerdy videos +TV mode for laid back watching. (One-shotted with Claude Code in 3 minutes) [](",
-          "createdAt": "2026-12-10T15:21:20.889Z",
-          "url": "https://x.com/karpathy/status/2116957135661945283"
+          "id": "2131026948637999429",
+          "text": "llag @ neurips sydney](https://x.com/dccsillag) [@dccsillag](https://x.com/dccsillag) [Dec 10](https://x.com/dccsillag/status/2130927360388051327) neurips 2027 will be in london! + at least a US satellite ![Image 14: Image](https://pbs.twimg.com/media/HZKTIDYWcAAtAt_?format=jpg&name=large) [View media](https://x.com/dccsillag/status/2130927360388051327/photo/1) 26 4 134 11K",
+          "createdAt": "2026-12-11T16:21:40.970Z",
+          "url": "https://x.com/swyx/status/2131026948637999429"
         },
         {
-          "id": "2109361546505966046",
-          "text": "to 6,454 videos that keep being recommended. *Significantly* better viewing experience, ~2 hours with Opus 5.5: [hackertube.org](https://t.co/xULTGY6VhH \"https://hackertube.org/\") - Excellent Show more ![Image 9: Image](https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=jpg&name=large) [View media](https://x.com/karpathy/status/2116957135661945283/photo/1) 2.4K 6.7K 52K 6.2M",
-          "createdAt": "2026-12-10T15:21:20.889Z",
-          "url": "https://x.com/karpathy/status/2109361546505966046"
+          "id": "2130672517320949942",
+          "text": "epod](https://x.com/latentspacepod), [@jeffrey_hawke](https://x.com/jeffrey_hawke) at [@odysseyml](https://x.com/odysseyml), [@keeleyhoek](https://x.com/keeleyhoek) at Schematic and Fabio Ramos at [@nvidia](https://x.com/nvidia) on stage with us for Off the Record last night. Bring back [#NeurIPS2026](https://x.com/hashtag/NeurIPS2026?src=hashtag_click) next year! 40 5 96 8.5K",
+          "createdAt": "2026-12-11T16:21:40.970Z",
+          "url": "https://x.com/swyx/status/2130672517320949942"
         },
         {
-          "id": "2042334451611693415",
-          "text": "arpathy) [@karpathy](https://x.com/karpathy) [Oct 11](https://x.com/karpathy/status/2109361546505966046) Dusting off this tweet from April because this gap in shared understanding of LLM capability is *widening*. It's now less \"two groups of people speaking past each other\" and more a sharp funnel. - Napkin math somewhere around 6B people (~75% of the population) have barely come Show more [](",
-          "createdAt": "2026-12-10T15:21:20.889Z",
-          "url": "https://x.com/karpathy/status/2042334451611693415"
+          "id": "2130639720166404205",
+          "text": "59) ![Image 36: Image](https://pbs.twimg.com/media/HZFsbnWWgAAZPBZ?format=jpg&name=large) [View media](https://x.com/fofrAI/status/2130603419153133859/photo/1) Here's a helpful guide to using visual perception in Nano Banana 3: [aistudio.google.com/learn/visual-p…](https://t.co/GgRK5cH0Dj \"https://aistudio.google.com/learn/visual-perception-with-nano-banana-3\") 32 10 248 20K",
+          "createdAt": "2026-12-11T16:21:40.970Z",
+          "url": "https://x.com/swyx/status/2130639720166404205"
         },
         {
-          "id": "2105909609487872075",
-          "text": "tps://x.com/karpathy) [Apr 9](https://x.com/karpathy/status/2042334451611693415) Judging by my tl there is a growing gap in understanding of AI capability. The first issue I think is around recency and tier of use. I think a lot of people tried the free tier of ChatGPT somewhere last year and allowed it to inform their views on AI a little too much. This is 2.2K 8.3K 44K 7.1M",
-          "createdAt": "2026-12-10T15:21:20.889Z",
-          "url": "https://x.com/karpathy/status/2105909609487872075"
+          "id": "1672306744884887553",
+          "text": "leared out a lot of obvious junk - \"Tomorrow, Today by Shekhar Show more ![Image 39: Image](https://pbs.twimg.com/media/HZGM5GgawAAuHmj?format=jpg&name=large) [View media](https://x.com/swyx/status/2130639720166404205/photo/1) ![Image 40: Image](https://pbs.twimg.com/media/HZGM6iNagAASaRG?format=jpg&name=large) [View media](https://x.com/swyx/status/2130639720166404205/photo/2) [](",
+          "createdAt": "2026-12-11T16:21:40.970Z",
+          "url": "https://x.com/swyx/status/1672306744884887553"
         }
       ]
     }
