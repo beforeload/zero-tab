@@ -1,42 +1,6 @@
 {
-  "generatedAt": "2026-12-11T16:21:31.869Z",
+  "generatedAt": "2026-12-12T15:34:06.766Z",
   "x": [
-    {
-      "name": "Guillermo Rauch",
-      "handle": "rauchg",
-      "tweets": [
-        {
-          "id": "2089179650891432270",
-          "text": "## Guillermo Rauch’s posts",
-          "createdAt": "2026-12-11T16:21:36.115Z",
-          "url": "https://x.com/rauchg/status/2089179650891432270"
-        },
-        {
-          "id": "2131082259918938388",
-          "text": "856060249595904/8TfcCN0r_normal.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Aug 17](https://x.com/rauchg/status/2089179650891432270) [▲.to](https://t.co/BaVgd3k0dc \"https://xn--c1h.to\") 352 294 4.7K 2.7M",
-          "createdAt": "2026-12-11T16:21:36.115Z",
-          "url": "https://x.com/rauchg/status/2131082259918938388"
-        },
-        {
-          "id": "2131026567585521758",
-          "text": "he reasons for choosing a framework. Beyond our core features, we've invested in security hardening, daily regression benchmarks, and new agent evals, so that every upgrade makes your apps safer, faster, and better. [nextjs.org/blog/how-nextj…](https://t.co/AKHuBCDR91 \"https://nextjs.org/blog/how-nextjs-makes-your-apps-safer-faster-and-better-with-every-release\") 94 22 219 28K",
-          "createdAt": "2026-12-11T16:21:36.115Z",
-          "url": "https://x.com/rauchg/status/2131026567585521758"
-        },
-        {
-          "id": "2130844732251324793",
-          "text": ".com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 13: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Dec 10](https://x.com/rauchg/status/2131026567585521758) We’ll look back on our pre-AI software engineering and think: “we accomplished all of that by hand!?” 305 130 2K 86K",
-          "createdAt": "2026-12-11T16:21:36.115Z",
-          "url": "https://x.com/rauchg/status/2130844732251324793"
-        },
-        {
-          "id": "2130797506183467454",
-          "text": "t from iOS/macOS apps) will hit a security error and refuse to Show more [![Image 16: Is my website post-quantum? Sample report for secure.com scoring 100/100 (A+).](https://pbs.twimg.com/card_img/2131146403971784704/cis9U7uY?format=jpg&name=medium) Is my website post-quantum?](https://t.co/rdssnXKWtk)[From ismywebsitepostquantum.vercel.app](https://t.co/rdssnXKWtk) 75 63 870 67K",
-          "createdAt": "2026-12-11T16:21:36.115Z",
-          "url": "https://x.com/rauchg/status/2130797506183467454"
-        }
-      ]
-    },
     {
       "name": "Addy Osmani",
       "handle": "addyosmani",
@@ -44,80 +8,38 @@
         {
           "id": "2114604912520921136",
           "text": "Claude Code [@anthropicai](https://x.com/anthropicai)",
-          "createdAt": "2026-12-11T16:21:40.391Z",
+          "createdAt": "2026-12-12T15:34:16.141Z",
           "url": "https://x.com/addyosmani/status/2114604912520921136"
         },
         {
           "id": "2130925260404842690",
           "text": "://pbs.twimg.com/media/HVgF5M4bIAAvLxh?format=jpg&name=medium) Article How the Claude Code team does code review We previously mentioned that Claude writes about 90 percent of the code for Claude Code. So how do we do code review at this scale? Who reads code anyway? What happens if code goes wrong? This post](https://x.com/addyosmani/status/2114604912520921136) 538 3.3K 20K 5.5M",
-          "createdAt": "2026-12-11T16:21:40.391Z",
+          "createdAt": "2026-12-12T15:34:16.141Z",
           "url": "https://x.com/addyosmani/status/2130925260404842690"
         },
         {
           "id": "2130565205382009002",
-          "text": "ing artifacts people share and making your own version. Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one. In beta on web and desktop. [Video 2](blob:https://x.com/a76b73aa-8c8f-4aec-967f-45a98afc2019)![Image 8: Video thumbnail](https://pbs.twimg.com/media/HZHnR-CWQAAh3z-?format=jpg&name=medium) 00:00 90 30 534 56K",
-          "createdAt": "2026-12-11T16:21:40.391Z",
+          "text": "ing artifacts people share and making your own version. Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one. In beta on web and desktop. [Video 2](blob:https://x.com/cbf682d6-b90d-44aa-84f8-dcb03f5038bd)![Image 8: Video thumbnail](https://pbs.twimg.com/media/HZHnR-CWQAAh3z-?format=jpg&name=medium) 00:00 93 31 549 60K",
+          "createdAt": "2026-12-12T15:34:16.142Z",
           "url": "https://x.com/addyosmani/status/2130565205382009002"
         },
         {
           "id": "2130198795678015606",
-          "text": "AI) [@ClaudeDevs](https://x.com/ClaudeDevs) [Dec 8](https://x.com/ClaudeDevs/status/2130377920824877172) Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them. [claude.dev/blog/unhobblin…](https://t.co/wT8br5yfsr \"https://claude.dev/blog/unhobbling-agent-harnesses/\") 150 60 866 108K",
-          "createdAt": "2026-12-11T16:21:40.391Z",
+          "text": "AI) [@ClaudeDevs](https://x.com/ClaudeDevs) [Dec 8](https://x.com/ClaudeDevs/status/2130377920824877172) Our new blog post covers common agent harness anti-patterns that can limit Claude's performance. We also share a skill to help you find and fix them. [claude.dev/blog/unhobblin…](https://t.co/wT8br5yfsr \"https://claude.dev/blog/unhobbling-agent-harnesses/\") 151 61 867 109K",
+          "createdAt": "2026-12-12T15:34:16.142Z",
           "url": "https://x.com/addyosmani/status/2130198795678015606"
         },
         {
           "id": "2129840104697135426",
-          "text": "age](https://pbs.twimg.com/media/HY_8d4makAEpJBu?format=jpg&name=medium) Article Good writing, with or without an agent Good writing is something only you can write: your perspective, your experiences, your passion for something. If you don't have these, no amount of polish from agents will save it. Writing is](https://x.com/addyosmani/status/2130198795678015606) 195 1K 5.4K 1.4M",
-          "createdAt": "2026-12-11T16:21:40.391Z",
+          "text": "age](https://pbs.twimg.com/media/HY_8d4makAEpJBu?format=jpg&name=medium) Article Good writing, with or without an agent Good writing is something only you can write: your perspective, your experiences, your passion for something. If you don't have these, no amount of polish from agents will save it. Writing is](https://x.com/addyosmani/status/2130198795678015606) 198 1K 5.7K 1.5M",
+          "createdAt": "2026-12-12T15:34:16.142Z",
           "url": "https://x.com/addyosmani/status/2129840104697135426"
         },
         {
           "id": "2117512471930167377",
           "text": "## Log in or sign up for X",
-          "createdAt": "2026-12-11T16:21:40.391Z",
+          "createdAt": "2026-12-12T15:34:16.142Z",
           "url": "https://x.com/addyosmani/status/2117512471930167377"
-        }
-      ]
-    },
-    {
-      "name": "Swyx",
-      "handle": "swyx",
-      "tweets": [
-        {
-          "id": "1281424520100737025",
-          "text": "## Log in or sign up for X",
-          "createdAt": "2026-12-11T16:21:40.970Z",
-          "url": "https://x.com/swyx/status/1281424520100737025"
-        },
-        {
-          "id": "2131082118365319305",
-          "text": "swyx](https://x.com/swyx) [Jul 10, 2020](https://x.com/swyx/status/1281424520100737025) 💁‍♂️ How to Play Long Term Games: Systems > Goals Discipline > Motivation Trust > Distrust Principles > Tactics Writing > Reading Vulnerability > Confidence North Stars > Low Hanging Fruit Trends > News Habits > Sprints Questions > Answers Problems > Solutions People > Projects 451 1K 5.9K",
-          "createdAt": "2026-12-11T16:21:40.970Z",
-          "url": "https://x.com/swyx/status/2131082118365319305"
-        },
-        {
-          "id": "2131026948637999429",
-          "text": "llag @ neurips sydney](https://x.com/dccsillag) [@dccsillag](https://x.com/dccsillag) [Dec 10](https://x.com/dccsillag/status/2130927360388051327) neurips 2027 will be in london! + at least a US satellite ![Image 14: Image](https://pbs.twimg.com/media/HZKTIDYWcAAtAt_?format=jpg&name=large) [View media](https://x.com/dccsillag/status/2130927360388051327/photo/1) 26 4 134 11K",
-          "createdAt": "2026-12-11T16:21:40.970Z",
-          "url": "https://x.com/swyx/status/2131026948637999429"
-        },
-        {
-          "id": "2130672517320949942",
-          "text": "epod](https://x.com/latentspacepod), [@jeffrey_hawke](https://x.com/jeffrey_hawke) at [@odysseyml](https://x.com/odysseyml), [@keeleyhoek](https://x.com/keeleyhoek) at Schematic and Fabio Ramos at [@nvidia](https://x.com/nvidia) on stage with us for Off the Record last night. Bring back [#NeurIPS2026](https://x.com/hashtag/NeurIPS2026?src=hashtag_click) next year! 40 5 96 8.5K",
-          "createdAt": "2026-12-11T16:21:40.970Z",
-          "url": "https://x.com/swyx/status/2130672517320949942"
-        },
-        {
-          "id": "2130639720166404205",
-          "text": "59) ![Image 36: Image](https://pbs.twimg.com/media/HZFsbnWWgAAZPBZ?format=jpg&name=large) [View media](https://x.com/fofrAI/status/2130603419153133859/photo/1) Here's a helpful guide to using visual perception in Nano Banana 3: [aistudio.google.com/learn/visual-p…](https://t.co/GgRK5cH0Dj \"https://aistudio.google.com/learn/visual-perception-with-nano-banana-3\") 32 10 248 20K",
-          "createdAt": "2026-12-11T16:21:40.970Z",
-          "url": "https://x.com/swyx/status/2130639720166404205"
-        },
-        {
-          "id": "1672306744884887553",
-          "text": "leared out a lot of obvious junk - \"Tomorrow, Today by Shekhar Show more ![Image 39: Image](https://pbs.twimg.com/media/HZGM5GgawAAuHmj?format=jpg&name=large) [View media](https://x.com/swyx/status/2130639720166404205/photo/1) ![Image 40: Image](https://pbs.twimg.com/media/HZGM6iNagAASaRG?format=jpg&name=large) [View media](https://x.com/swyx/status/2130639720166404205/photo/2) [](",
-          "createdAt": "2026-12-11T16:21:40.970Z",
-          "url": "https://x.com/swyx/status/1672306744884887553"
         }
       ]
     }
