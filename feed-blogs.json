@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T15:34:06.766Z",
+  "generatedAt": "2026-12-13T14:25:03.292Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,22 @@
     },
     {
       "name": "Simon Willison",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p> This video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.</p> <p>Unlike <a href=\"https://github.com/simonw/datasette-…",
+      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p> This video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.</p> <p>Unlike <a href=\"https://github.com/simonw/datasette-…",
+      "publishedAt": "2026-12-12T23:54:53.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "datasette-auth-atproto 0.1",
+      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p> <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's advent video</a>. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.</p> <p>The experience feels a lot like OpenAI, even to the point of using a URL-like iden…",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p> <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's advent video</a>. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier.</p> <p>The experience feels a lot like OpenAI, even to the point of using a URL-like iden…",
+      "publishedAt": "2026-12-12T23:35:39.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
       "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
       "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p> The <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.</p> <p>The <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">latest release</a> of that plugin adds support for…",
@@ -164,22 +180,6 @@
       "description": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. </p> <p>If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to…",
       "content": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. </p> <p>If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to…",
       "publishedAt": "2026-12-11T08:30:19.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p> I added database migrations to <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-0\">sqlite-utils in version 4</a> in July, then today I extended them to add CLI commands for creating new migrations in <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-3\">version 4.3</a>. Tod…",
-      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p> I added database migrations to <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-0\">sqlite-utils in version 4</a> in July, then today I extended them to add CLI commands for creating new migrations in <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-3\">version 4.3</a>. Tod…",
-      "publishedAt": "2026-12-10T23:29:13.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "sqlite-utils 4.3",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.3\">sqlite-utils 4.3</a></p> <p>As is increasingly the case this month, recording <a href=\"https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/\">an advent calendar video</a> about migrations in <code>sqlite-utils</code> inspired me to add a new feature: you can now create and update migration files <a href=\"https://sqlite-utils.datasette.io/en/latest/migrations.html#creating-migrations-from-the-…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.3\">sqlite-utils 4.3</a></p> <p>As is increasingly the case this month, recording <a href=\"https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/\">an advent calendar video</a> about migrations in <code>sqlite-utils</code> inspired me to add a new feature: you can now create and update migration files <a href=\"https://sqlite-utils.datasette.io/en/latest/migrations.html#creating-migrations-from-the-…",
-      "publishedAt": "2026-12-10T23:17:18.000Z"
     },
     {
       "name": "Julia Evans",

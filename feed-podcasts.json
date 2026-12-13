@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-12T15:34:06.766Z",
+  "generatedAt": "2026-12-13T14:25:03.292Z",
   "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+      "url": "https://latent.space/p/lovable",
+      "guid": "01a26192-840d-73c7-8c7e-fd4b60dacb16",
+      "transcript": "<p>Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax ( https://syntax.fm/about ) to ask Lovable cofounder and CTO Fabian ...</p>",
+      "publishedAt": "2026-12-10T21:51:50.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://latent.space/p/apify",
+      "guid": "01a2562a-96b4-7910-a98f-6cebe16fcc6e",
+      "transcript": "<p>What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ...</p>",
+      "publishedAt": "2026-12-08T16:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": " Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+      "url": "https://latent.space/p/multiply",
+      "guid": "01a252aa-c85c-79b6-b1a5-9ef409bb00d0",
+      "transcript": "<p>“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. How do you get the economics of mass production when t...</p>",
+      "publishedAt": "2026-12-07T22:44:03.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026",
+      "guid": "01a248d3-1efc-7875-82d0-8d4ec80a004c",
+      "transcript": "<p>What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th...</p>",
+      "publishedAt": "2026-12-06T05:37:01.000Z"
+    },
     {
       "name": "Practical AI",
       "title": "Building Safer AI Agents: Zero Trust & Risk Management",
