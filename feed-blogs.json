@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:25:03.292Z",
+  "generatedAt": "2026-12-14T15:36:20.027Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,22 @@
     },
     {
       "name": "Simon Willison",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=jvSoHC_Phfg\">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></strong></p> Earlier this year I added the <code>shot-scraper video</code> command to my <a href=\"https://shot-scraper.datasette.io/\">shot-scraper</a> CLI tool for taking screenshots and interacting with web pages from the terminal.</p> <p><a href=\"https://shot-scraper.datasette.io/en/stable/video.html\">shot-scraper video</a> uses a YAML for…",
+      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=jvSoHC_Phfg\">shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)</a></strong></p> Earlier this year I added the <code>shot-scraper video</code> command to my <a href=\"https://shot-scraper.datasette.io/\">shot-scraper</a> CLI tool for taking screenshots and interacting with web pages from the terminal.</p> <p><a href=\"https://shot-scraper.datasette.io/en/stable/video.html\">shot-scraper video</a> uses a YAML for…",
+      "publishedAt": "2026-12-13T23:45:15.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "description": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">new GPT-6.3 Astra</a> is its talent for 2D and 3D animation and modeling.</p> <p>I'll share some of my own experiments and dig into how it achieved these results.</p> <h4 id=\"2d-animated-ai-mega-slop\">2D animated AI mega-slop</h4> <p>Matthew Berman <a href=\"https://twitter.com/matthewbe…",
+      "content": "<p>It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's <a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">new GPT-6.3 Astra</a> is its talent for 2D and 3D animation and modeling.</p> <p>I'll share some of my own experiments and dig into how it achieved these results.</p> <h4 id=\"2d-animated-ai-mega-slop\">2D animated AI mega-slop</h4> <p>Matthew Berman <a href=\"https://twitter.com/matthewbe…",
+      "publishedAt": "2026-12-13T22:16:51.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p> This video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance.</p> <p>Unlike <a href=\"https://github.com/simonw/datasette-…",
@@ -164,22 +180,6 @@
       "description": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p> Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p> <p>OpenAI's self-reported benchmarks are strong:</p> <blockquote> <p>On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.</p> </blockquote> <p>Artificial Analysis still <a href=\"https://x.com/ArtificialAnlys/status/213146…",
       "content": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p> Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p> <p>OpenAI's self-reported benchmarks are strong:</p> <blockquote> <p>On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.</p> </blockquote> <p>Artificial Analysis still <a href=\"https://x.com/ArtificialAnlys/status/213146…",
       "publishedAt": "2026-12-11T22:30:41.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">datasette-graphql 3.2a0</a></p> <blockquote> <ul> <li>Optional integration with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. If you install <code>datasette-graphql</code> alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. <a href=\"https://github.com/simonw/datasette-graphql/pull/110\">#110</a></li> </ul> </blockquote> <p>Demonstrated in <a hr…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">datasette-graphql 3.2a0</a></p> <blockquote> <ul> <li>Optional integration with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. If you install <code>datasette-graphql</code> alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. <a href=\"https://github.com/simonw/datasette-graphql/pull/110\">#110</a></li> </ul> </blockquote> <p>Demonstrated in <a hr…",
-      "publishedAt": "2026-12-11T21:16:05.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "description": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. </p> <p>If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to…",
-      "content": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. </p> <p>If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to…",
-      "publishedAt": "2026-12-11T08:30:19.000Z"
     },
     {
       "name": "Julia Evans",
