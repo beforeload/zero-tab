@@ -1,111 +1,75 @@
 {
-  "generatedAt": "2026-12-14T15:36:20.027Z",
+  "generatedAt": "2026-12-15T20:17:37.702Z",
   "x": [
     {
       "name": "Anthropic",
       "handle": "AnthropicAI",
       "tweets": [
         {
-          "id": "2131398848014888976",
+          "id": "2132907661876142081",
           "text": "## Anthropic’s posts",
-          "createdAt": "2026-12-14T15:36:24.149Z",
+          "createdAt": "2026-12-15T20:17:41.982Z",
+          "url": "https://x.com/AnthropicAI/status/2132907661876142081"
+        },
+        {
+          "id": "2131398848014888976",
+          "text": "rked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents Show more [![Image 6: Card image](https://pbs.twimg.com/card_img/2132748231637336064/BkA36S1j?format=jpg&name=medium) Evidence from scaling agents at Anthropic](https://t.co/mAGVsZgNqR)[From anthropic.com](https://t.co/mAGVsZgNqR) 225 294 1.8K 165K",
+          "createdAt": "2026-12-15T20:17:41.982Z",
           "url": "https://x.com/AnthropicAI/status/2131398848014888976"
         },
         {
           "id": "2131186019987063040",
-          "text": "tus/2131398848014888976) We’re making a podcast. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way. [Video 3](https://x.com/AnthropicAI)![Image 6: Video thumbnail](https://pbs.twimg.com/media/HZRAM8aXUAAWfFZ?format=jpg&name=medium) 00:00 584 704 6.5K 483K",
-          "createdAt": "2026-12-14T15:36:24.150Z",
+          "text": "atus/2131398848014888976) We’re making a podcast. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way. [Video 2](https://x.com/AnthropicAI)![Image 8: Video thumbnail](https://pbs.twimg.com/media/HZRAM8aXUAAWfFZ?format=jpg&name=medium) 00:00 624 720 6.5K 515K",
+          "createdAt": "2026-12-15T20:17:41.982Z",
           "url": "https://x.com/AnthropicAI/status/2131186019987063040"
         },
         {
           "id": "2131077830750732795",
-          "text": "[Image 8: Collage of navy dots joined by gray lines on pink ledger paper, beside yellow paper covered in small handwritten numbers.](https://pbs.twimg.com/card_img/2131184460146040832/-yGJHAzC?format=jpg&name=medium) Updating the alignment and AI R&D risk assessments from our August Risk Report](https://t.co/FCrMtYr5Z1)[From anthropic.com](https://t.co/FCrMtYr5Z1) 715 1.1K 5K 2.4M",
-          "createdAt": "2026-12-14T15:36:24.150Z",
+          "text": "age 10: Collage of navy dots joined by gray lines on pink ledger paper, beside yellow paper covered in small handwritten numbers.](https://pbs.twimg.com/card_img/2131184460146040832/-yGJHAzC?format=jpg&name=medium) Updating the alignment and AI R&D risk assessments from our August Risk Report](https://t.co/FCrMtYr5Z1)[From anthropic.com](https://t.co/FCrMtYr5Z1) 739 1.1K 5.1K 2.4M",
+          "createdAt": "2026-12-15T20:17:41.982Z",
           "url": "https://x.com/AnthropicAI/status/2131077830750732795"
         },
         {
           "id": "2130790798488994004",
-          "text": "hat they want from the companies building it. We're sharing the results, along with 187,098 transcripts from people who gave us permission. [![Image 10: Your thoughts on AI, 2026](https://pbs.twimg.com/card_img/2131223647012728832/dydCs3WU?format=png&name=medium) Your thoughts on AI](https://t.co/BDZ24pe71q)[From institute.anthropic.com](https://t.co/BDZ24pe71q) 488 751 4.4K 803K",
-          "createdAt": "2026-12-14T15:36:24.150Z",
+          "text": "hat they want from the companies building it. We're sharing the results, along with 187,098 transcripts from people who gave us permission. [![Image 12: Your thoughts on AI, 2026](https://pbs.twimg.com/card_img/2131223647012728832/dydCs3WU?format=png&name=medium) Your thoughts on AI](https://t.co/BDZ24pe71q)[From institute.anthropic.com](https://t.co/BDZ24pe71q) 497 761 4.4K 819K",
+          "createdAt": "2026-12-15T20:17:41.982Z",
           "url": "https://x.com/AnthropicAI/status/2130790798488994004"
-        },
-        {
-          "id": "2130380794904317956",
-          "text": "ng data can contribute to model misalignment. We recommend that AI developers filter high-risk data out of pretraining: [![Image 12: Card image](https://pbs.twimg.com/card_img/2130756405619798016/oNwGJOK1?format=jpg&name=medium) Pretraining Data Can Play a Large Role in Misalignment](https://t.co/HEF3DmeJiT)[From alignment.anthropic.com](https://t.co/HEF3DmeJiT) 664 869 4.4K 1.2M",
-          "createdAt": "2026-12-14T15:36:24.150Z",
-          "url": "https://x.com/AnthropicAI/status/2130380794904317956"
         }
       ]
     },
     {
-      "name": "Simon Willison",
-      "handle": "simonw",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
       "tweets": [
         {
-          "id": "2132480399901364253",
-          "text": "## Simon Willison’s posts",
-          "createdAt": "2026-12-14T15:36:25.127Z",
-          "url": "https://x.com/simonw/status/2132480399901364253"
+          "id": "2089179650891432270",
+          "text": "## Guillermo Rauch’s posts",
+          "createdAt": "2026-12-15T20:17:42.763Z",
+          "url": "https://x.com/rauchg/status/2089179650891432270"
         },
         {
-          "id": "2132277146353860683",
-          "text": "5 [Video 3](https://x.com/simonw)![Image 5: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2132451561867767809/img/HTD29DG4hKewj25z?format=jpg&name=medium) 00:00 [Video 4](https://x.com/simonw)![Image 6: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2132451580628901888/img/veMmmAnhsCORxUbR?format=jpg&name=medium) 00:00 43 3 110 7.5K",
-          "createdAt": "2026-12-14T15:36:25.127Z",
-          "url": "https://x.com/simonw/status/2132277146353860683"
+          "id": "2132663978543534086",
+          "text": "856060249595904/8TfcCN0r_normal.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Aug 17](https://x.com/rauchg/status/2089179650891432270) [▲.to](https://t.co/BaVgd3k0dc \"https://xn--c1h.to\") 352 294 4.7K 2.7M",
+          "createdAt": "2026-12-15T20:17:42.763Z",
+          "url": "https://x.com/rauchg/status/2132663978543534086"
         },
         {
-          "id": "2132238660703842669",
-          "text": "ications based on a storyboard.yml file, a format designed to be easy for agents to write so they can create demos of their work [![Image 8: Card image](https://pbs.twimg.com/card_img/2132277146588774400/g8apkEVg?format=jpg&name=medium) shot-scraper video, to help agents make videos of their work](https://t.co/UJPr6qDIYq)[From datasette.io](https://t.co/UJPr6qDIYq) 173 32 275 23K",
-          "createdAt": "2026-12-14T15:36:25.127Z",
-          "url": "https://x.com/simonw/status/2132238660703842669"
+          "id": "2132615010811851148",
+          "text": "72/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [17h](https://x.com/rauchg/status/2132663978543534086) ✅ ver · cél ❌ vér · cel [](https://x.com/nvidia/status/2132616627472732374)![Image 9: @nvidia](https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_normal.jpg) NVIDIA @nvidia 20h ✅ en-VID-ee-uh ❌ nuh-VID-ee-uh 108 89 1.3K 124K",
+          "createdAt": "2026-12-15T20:17:42.763Z",
+          "url": "https://x.com/rauchg/status/2132615010811851148"
         },
         {
-          "id": "2132181246231060504",
-          "text": "ttps://pbs.twimg.com/card_img/2132238650134188032/lQj9ikQy?format=jpg&name=medium) simonwillison.net GPT-6.3 Astra is a beast at video creation and 3D modeling It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …](https://t.co/EzLlhy37IQ) 68 19 350 38K",
-          "createdAt": "2026-12-14T15:36:25.127Z",
-          "url": "https://x.com/simonw/status/2132181246231060504"
+          "id": "2132268668138688620",
+          "text": "_images/2108973816865067008/eES3dbLy_normal.jpg)](https://x.com/SpaceXSI) @bot 22h Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. [Video 2](https://x.com/rauchg)![Image 14: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2132581378818486272/img/8462_46vS1zVVGrS?format=jpg&name=medium) 00:00 199 209 2.1K 453K",
+          "createdAt": "2026-12-15T20:17:42.763Z",
+          "url": "https://x.com/rauchg/status/2132268668138688620"
         },
         {
-          "id": "2132162157269876744",
-          "text": "I now publishing these videos with an illustrated transcript combining what I said with frames from the video [![Image 12: Card image](https://pbs.twimg.com/card_img/2132181227407089664/Ol59JcMz?format=jpg&name=medium) Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions](https://t.co/L0EiWN6gCe)[From datasette.io](https://t.co/L0EiWN6gCe) 35 5 61 14K",
-          "createdAt": "2026-12-14T15:36:25.127Z",
-          "url": "https://x.com/simonw/status/2132162157269876744"
-        }
-      ]
-    },
-    {
-      "name": "Addy Osmani",
-      "handle": "addyosmani",
-      "tweets": [
-        {
-          "id": "2114604912520921136",
-          "text": "Claude Code [@anthropicai](https://x.com/anthropicai)",
-          "createdAt": "2026-12-14T15:36:32.186Z",
-          "url": "https://x.com/addyosmani/status/2114604912520921136"
-        },
-        {
-          "id": "2131875184990986437",
-          "text": "://pbs.twimg.com/media/HVgF5M4bIAAvLxh?format=jpg&name=medium) Article How the Claude Code team does code review We previously mentioned that Claude writes about 90 percent of the code for Claude Code. So how do we do code review at this scale? Who reads code anyway? What happens if code goes wrong? This post](https://x.com/addyosmani/status/2114604912520921136) 538 3.3K 20K 5.5M",
-          "createdAt": "2026-12-14T15:36:32.186Z",
-          "url": "https://x.com/addyosmani/status/2131875184990986437"
-        },
-        {
-          "id": "2130925260404842690",
-          "text": "6: @aidenybai](https://pbs.twimg.com/profile_images/1652572951282343936/BXVLE8nu_normal.jpg)](https://x.com/aidenybai)[Aiden Bai](https://x.com/aidenybai) [@aidenybai](https://x.com/aidenybai) [Dec 11](https://x.com/aidenybai/status/2131518476372398419) the best engineers I know have gone through ego death and are exceptionally good at reinventing themselves 93 454 3.7K 123K",
-          "createdAt": "2026-12-14T15:36:32.186Z",
-          "url": "https://x.com/addyosmani/status/2130925260404842690"
-        },
-        {
-          "id": "2130565205382009002",
-          "text": "ng artifacts people share and making your own version. Companies on Team and Enterprise plans get their own Explore page, and anyone can browse a public one. In beta on web and desktop. [Video 2](blob:https://x.com/8c6383a8-703a-4d0c-96b5-7058d6ad5afa)![Image 10: Video thumbnail](https://pbs.twimg.com/media/HZHnR-CWQAAh3z-?format=jpg&name=medium) 00:00 97 31 561 63K",
-          "createdAt": "2026-12-14T15:36:32.186Z",
-          "url": "https://x.com/addyosmani/status/2130565205382009002"
-        },
-        {
-          "id": "2130198795678015606",
-          "text": "## Log in or sign up for X",
-          "createdAt": "2026-12-14T15:36:32.186Z",
-          "url": "https://x.com/addyosmani/status/2130198795678015606"
+          "id": "2132198167341109454",
+          "text": "ages/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Dec 14](https://x.com/rauchg/status/2132268668138688620) 𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past. 171 105 2.7K 141K",
+          "createdAt": "2026-12-15T20:17:42.763Z",
+          "url": "https://x.com/rauchg/status/2132198167341109454"
         }
       ]
     }
