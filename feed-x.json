@@ -1,75 +1,81 @@
 {
-  "generatedAt": "2026-12-15T20:17:37.702Z",
+  "generatedAt": "2026-12-16T12:20:20.349Z",
   "x": [
     {
-      "name": "Anthropic",
-      "handle": "AnthropicAI",
+      "name": "Simon Willison",
+      "handle": "simonw",
       "tweets": [
         {
-          "id": "2132907661876142081",
-          "text": "## Anthropic’s posts",
-          "createdAt": "2026-12-15T20:17:41.982Z",
-          "url": "https://x.com/AnthropicAI/status/2132907661876142081"
+          "id": "2133049126451544567",
+          "text": "## Simon Willison’s posts",
+          "createdAt": "2026-12-16T12:20:24.514Z",
+          "url": "https://x.com/simonw/status/2133049126451544567"
         },
         {
-          "id": "2131398848014888976",
-          "text": "rked by AI agents at Anthropic has increased around 500-fold. Our median researcher works with up to 10 agents at once; 38% of agents Show more [![Image 6: Card image](https://pbs.twimg.com/card_img/2132748231637336064/BkA36S1j?format=jpg&name=medium) Evidence from scaling agents at Anthropic](https://t.co/mAGVsZgNqR)[From anthropic.com](https://t.co/mAGVsZgNqR) 225 294 1.8K 165K",
-          "createdAt": "2026-12-15T20:17:41.982Z",
-          "url": "https://x.com/AnthropicAI/status/2131398848014888976"
+          "id": "2133026223786012790",
+          "text": "educed thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via more intelligent prewarming. This is the time between hitting Enter in a new thread and kicking off the first model request. ![Image 5: Image](https://pbs.twimg.com/media/HZm6e1hXEAEMXXZ?format=png&name=large) [View media](https://x.com/charliermarsh/status/2132941377189110236/photo/1) 150 15 482 21K",
+          "createdAt": "2026-12-16T12:20:24.515Z",
+          "url": "https://x.com/simonw/status/2133026223786012790"
         },
         {
-          "id": "2131186019987063040",
-          "text": "atus/2131398848014888976) We’re making a podcast. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way. [Video 2](https://x.com/AnthropicAI)![Image 8: Video thumbnail](https://pbs.twimg.com/media/HZRAM8aXUAAWfFZ?format=jpg&name=medium) 00:00 624 720 6.5K 515K",
-          "createdAt": "2026-12-15T20:17:41.982Z",
-          "url": "https://x.com/AnthropicAI/status/2131186019987063040"
+          "id": "2132631889890713613",
+          "text": "es. Sprites 2.0 is generally available today. It’s more reliable and performs better (restores are 2x faster!) than Sprites 1.0. Forking is now available, custom images are live, Sprites can finally talk to ![Image 8: Image](https://pbs.twimg.com/media/HZl3ZzhWUAA1h4Q?format=jpg&name=large) [View media](https://x.com/flydotio/status/2132867187635331215/photo/1) 79 16 90 12K",
+          "createdAt": "2026-12-16T12:20:24.515Z",
+          "url": "https://x.com/simonw/status/2132631889890713613"
         },
         {
-          "id": "2131077830750732795",
-          "text": "age 10: Collage of navy dots joined by gray lines on pink ledger paper, beside yellow paper covered in small handwritten numbers.](https://pbs.twimg.com/card_img/2131184460146040832/-yGJHAzC?format=jpg&name=medium) Updating the alignment and AI R&D risk assessments from our August Risk Report](https://t.co/FCrMtYr5Z1)[From anthropic.com](https://t.co/FCrMtYr5Z1) 739 1.1K 5.1K 2.4M",
-          "createdAt": "2026-12-15T20:17:41.982Z",
-          "url": "https://x.com/AnthropicAI/status/2131077830750732795"
+          "id": "2132480399901364253",
+          "text": "tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table Here's the demo video [![Image 10: Card image](https://pbs.twimg.com/card_img/2132631875017646080/USkaUMAK?format=jpg&name=medium) Refactoring tables in Datasette with \"extract columns\"](https://t.co/BNdX6ixvtp)[From datasette.io](https://t.co/BNdX6ixvtp) 89 11 87 17K",
+          "createdAt": "2026-12-16T12:20:24.515Z",
+          "url": "https://x.com/simonw/status/2132480399901364253"
         },
         {
-          "id": "2130790798488994004",
-          "text": "hat they want from the companies building it. We're sharing the results, along with 187,098 transcripts from people who gave us permission. [![Image 12: Your thoughts on AI, 2026](https://pbs.twimg.com/card_img/2131223647012728832/dydCs3WU?format=png&name=medium) Your thoughts on AI](https://t.co/BDZ24pe71q)[From institute.anthropic.com](https://t.co/BDZ24pe71q) 497 761 4.4K 819K",
-          "createdAt": "2026-12-15T20:17:41.982Z",
-          "url": "https://x.com/AnthropicAI/status/2130790798488994004"
+          "id": "2132277146353860683",
+          "text": "[Video 3](https://x.com/simonw)![Image 13: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2132451561867767809/img/HTD29DG4hKewj25z?format=jpg&name=medium) 00:00 [Video 4](https://x.com/simonw)![Image 14: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2132451580628901888/img/veMmmAnhsCORxUbR?format=jpg&name=medium) 00:00 117 17 297 27K",
+          "createdAt": "2026-12-16T12:20:24.515Z",
+          "url": "https://x.com/simonw/status/2132277146353860683"
         }
       ]
     },
     {
-      "name": "Guillermo Rauch",
-      "handle": "rauchg",
+      "name": "Andrej Karpathy",
+      "handle": "karpathy",
       "tweets": [
         {
-          "id": "2089179650891432270",
-          "text": "## Guillermo Rauch’s posts",
-          "createdAt": "2026-12-15T20:17:42.763Z",
-          "url": "https://x.com/rauchg/status/2089179650891432270"
+          "id": "2125779541952246039",
+          "text": "## Andrej Karpathy’s posts",
+          "createdAt": "2026-12-16T12:20:25.781Z",
+          "url": "https://x.com/karpathy/status/2125779541952246039"
         },
         {
-          "id": "2132663978543534086",
-          "text": "856060249595904/8TfcCN0r_normal.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Aug 17](https://x.com/rauchg/status/2089179650891432270) [▲.to](https://t.co/BaVgd3k0dc \"https://xn--c1h.to\") 352 294 4.7K 2.7M",
-          "createdAt": "2026-12-15T20:17:42.763Z",
-          "url": "https://x.com/rauchg/status/2132663978543534086"
+          "id": "2119114537442189652",
+          "text": "rse a ton of public data and 7 hours and 45K lines of code later... it works :) - 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA,Show more [Video 2](https://x.com/karpathy)![Image 4: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy?format=jpg&name=medium) 00:00 1.9K 3.6K 30K 3.5M",
+          "createdAt": "2026-12-16T12:20:25.781Z",
+          "url": "https://x.com/karpathy/status/2119114537442189652"
         },
         {
-          "id": "2132615010811851148",
-          "text": "72/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [17h](https://x.com/rauchg/status/2132663978543534086) ✅ ver · cél ❌ vér · cel [](https://x.com/nvidia/status/2132616627472732374)![Image 9: @nvidia](https://pbs.twimg.com/profile_images/1828904711124078593/SRvCZSfQ_normal.jpg) NVIDIA @nvidia 20h ✅ en-VID-ee-uh ❌ nuh-VID-ee-uh 108 89 1.3K 124K",
-          "createdAt": "2026-12-15T20:17:42.763Z",
-          "url": "https://x.com/rauchg/status/2132615010811851148"
+          "id": "2116957135661945283",
+          "text": "ished his top YouTube channels: [thume.ca/2026/11/01/you…](https://t.co/NZ3UCNo6cT \"https://thume.ca/2026/11/01/youtube-tier-list-2026/\") Which looked excellent so clearly I had to turn it into TristanTube: [karpathy.ai/tristan-tube/](https://t.co/l0KyW1WdNH \"https://karpathy.ai/tristan-tube/\") 47K super nerdy videos +TV mode for laid back watching. (One-shotted with Claude Code in 3 minutes) [](",
+          "createdAt": "2026-12-16T12:20:25.781Z",
+          "url": "https://x.com/karpathy/status/2116957135661945283"
         },
         {
-          "id": "2132268668138688620",
-          "text": "_images/2108973816865067008/eES3dbLy_normal.jpg)](https://x.com/SpaceXSI) @bot 22h Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. [Video 2](https://x.com/rauchg)![Image 14: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2132581378818486272/img/8462_46vS1zVVGrS?format=jpg&name=medium) 00:00 199 209 2.1K 453K",
-          "createdAt": "2026-12-15T20:17:42.763Z",
-          "url": "https://x.com/rauchg/status/2132268668138688620"
+          "id": "2109361546505966046",
+          "text": "to 6,454 videos that keep being recommended. *Significantly* better viewing experience, ~2 hours with Opus 5.5: [hackertube.org](https://t.co/xULTGY6VhH \"https://hackertube.org/\") - Excellent Show more ![Image 9: Image](https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=jpg&name=large) [View media](https://x.com/karpathy/status/2116957135661945283/photo/1) 2.4K 6.7K 53K 6.2M",
+          "createdAt": "2026-12-16T12:20:25.781Z",
+          "url": "https://x.com/karpathy/status/2109361546505966046"
         },
         {
-          "id": "2132198167341109454",
-          "text": "ages/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Dec 14](https://x.com/rauchg/status/2132268668138688620) 𝕏 auto-translate feature is genius. It’s bringing the world together. I’m finding truly exceptional and original content from eg: Japanese and Chinese posters I would have been oblivious to in the past. 171 105 2.7K 141K",
-          "createdAt": "2026-12-15T20:17:42.763Z",
-          "url": "https://x.com/rauchg/status/2132198167341109454"
+          "id": "2042334451611693415",
+          "text": "arpathy) [@karpathy](https://x.com/karpathy) [Oct 11](https://x.com/karpathy/status/2109361546505966046) Dusting off this tweet from April because this gap in shared understanding of LLM capability is *widening*. It's now less \"two groups of people speaking past each other\" and more a sharp funnel. - Napkin math somewhere around 6B people (~75% of the population) have barely come Show more [](",
+          "createdAt": "2026-12-16T12:20:25.781Z",
+          "url": "https://x.com/karpathy/status/2042334451611693415"
+        },
+        {
+          "id": "2105909609487872075",
+          "text": "images/1296667294148382721/9Pr6XrPB_normal.jpg) Andrej Karpathy @karpathy Apr 9 Judging by my tl there is a growing gap in understanding of AI capability. The first issue I think is around recency and tier of use. I think a lot of people tried the free tier of ChatGPT somewhere last year and allowed it to inform their views on AI a little too much. This is 2.2K 8.3K 44K 7.1M",
+          "createdAt": "2026-12-16T12:20:25.781Z",
+          "url": "https://x.com/karpathy/status/2105909609487872075"
         }
       ]
     }
