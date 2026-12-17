@@ -1,81 +1,75 @@
 {
-  "generatedAt": "2026-12-16T12:20:20.349Z",
+  "generatedAt": "2026-12-17T07:14:31.318Z",
   "x": [
     {
-      "name": "Simon Willison",
-      "handle": "simonw",
+      "name": "Guillermo Rauch",
+      "handle": "rauchg",
       "tweets": [
         {
-          "id": "2133049126451544567",
-          "text": "## Simon Willison’s posts",
-          "createdAt": "2026-12-16T12:20:24.514Z",
-          "url": "https://x.com/simonw/status/2133049126451544567"
+          "id": "2089179650891432270",
+          "text": "## Guillermo Rauch’s posts",
+          "createdAt": "2026-12-17T07:14:38.964Z",
+          "url": "https://x.com/rauchg/status/2089179650891432270"
         },
         {
-          "id": "2133026223786012790",
-          "text": "educed thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via more intelligent prewarming. This is the time between hitting Enter in a new thread and kicking off the first model request. ![Image 5: Image](https://pbs.twimg.com/media/HZm6e1hXEAEMXXZ?format=png&name=large) [View media](https://x.com/charliermarsh/status/2132941377189110236/photo/1) 150 15 482 21K",
-          "createdAt": "2026-12-16T12:20:24.515Z",
-          "url": "https://x.com/simonw/status/2133026223786012790"
+          "id": "2133355992280887723",
+          "text": "856060249595904/8TfcCN0r_normal.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Aug 17](https://x.com/rauchg/status/2089179650891432270) [▲.to](https://t.co/BaVgd3k0dc \"https://xn--c1h.to\") 352 294 4.7K 2.7M",
+          "createdAt": "2026-12-17T07:14:38.965Z",
+          "url": "https://x.com/rauchg/status/2133355992280887723"
         },
         {
-          "id": "2132631889890713613",
-          "text": "es. Sprites 2.0 is generally available today. It’s more reliable and performs better (restores are 2x faster!) than Sprites 1.0. Forking is now available, custom images are live, Sprites can finally talk to ![Image 8: Image](https://pbs.twimg.com/media/HZl3ZzhWUAA1h4Q?format=jpg&name=large) [View media](https://x.com/flydotio/status/2132867187635331215/photo/1) 79 16 90 12K",
-          "createdAt": "2026-12-16T12:20:24.515Z",
-          "url": "https://x.com/simonw/status/2132631889890713613"
+          "id": "2133315860152631532",
+          "text": "ef Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years. Excited to build the next chapter of Vercel together [![Image 9: Card image](https://pbs.twimg.com/card_img/2133355993593733120/b-gFT3SD?format=jpg&name=medium) Mark Mildenberger joins Vercel as Chief Legal Officer](https://t.co/Ls52XWNwcL)[From vercel.com](https://t.co/Ls52XWNwcL) 11 8 273 16K",
+          "createdAt": "2026-12-17T07:14:38.965Z",
+          "url": "https://x.com/rauchg/status/2133315860152631532"
         },
         {
-          "id": "2132480399901364253",
-          "text": "tool for refactoring denormalized tables by extracting one or more columns out into a separate foreign key table Here's the demo video [![Image 10: Card image](https://pbs.twimg.com/card_img/2132631875017646080/USkaUMAK?format=jpg&name=medium) Refactoring tables in Datasette with \"extract columns\"](https://t.co/BNdX6ixvtp)[From datasette.io](https://t.co/BNdX6ixvtp) 89 11 87 17K",
-          "createdAt": "2026-12-16T12:20:24.515Z",
-          "url": "https://x.com/simonw/status/2132480399901364253"
+          "id": "2133314906212745528",
+          "text": "ith [@awsdevelopers](https://x.com/awsdevelopers), [@github](https://x.com/github), [@OpenAIDevs](https://x.com/OpenAIDevs), [@SpaceXSI](https://x.com/SpaceXSI), and our newest member [@GoogleDeepMind](https://x.com/GoogleDeepMind). [vercel.com/changelog/agen…](https://t.co/mPOt2007yv \"https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents\") 37 6 174 18K",
+          "createdAt": "2026-12-17T07:14:38.965Z",
+          "url": "https://x.com/rauchg/status/2133314906212745528"
         },
         {
-          "id": "2132277146353860683",
-          "text": "[Video 3](https://x.com/simonw)![Image 13: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2132451561867767809/img/HTD29DG4hKewj25z?format=jpg&name=medium) 00:00 [Video 4](https://x.com/simonw)![Image 14: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2132451580628901888/img/veMmmAnhsCORxUbR?format=jpg&name=medium) 00:00 117 17 297 27K",
-          "createdAt": "2026-12-16T12:20:24.515Z",
-          "url": "https://x.com/simonw/status/2132277146353860683"
+          "id": "2132663978543534086",
+          "text": "ng) Vercel @vercel 12h A two-second stall in our build traces led us to a regression in the Linux kernel, so we patched it and sent the fix upstream. Builds now initialize 2.3s faster on average and 14s faster at P99. [vercel.com/blog/patching-…](https://t.co/Dr66p7PwOY \"https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization\") 31 5 177 17K",
+          "createdAt": "2026-12-17T07:14:38.965Z",
+          "url": "https://x.com/rauchg/status/2132663978543534086"
         }
       ]
     },
     {
-      "name": "Andrej Karpathy",
-      "handle": "karpathy",
+      "name": "Swyx",
+      "handle": "swyx",
       "tweets": [
         {
-          "id": "2125779541952246039",
-          "text": "## Andrej Karpathy’s posts",
-          "createdAt": "2026-12-16T12:20:25.781Z",
-          "url": "https://x.com/karpathy/status/2125779541952246039"
+          "id": "1281424520100737025",
+          "text": "## Log in or sign up for X",
+          "createdAt": "2026-12-17T07:14:45.609Z",
+          "url": "https://x.com/swyx/status/1281424520100737025"
         },
         {
-          "id": "2119114537442189652",
-          "text": "rse a ton of public data and 7 hours and 45K lines of code later... it works :) - 31 real data sources including Census, BEA, BLS, EIA, NOAA, USGS, DoD, NPS, FAA, FEMA,Show more [Video 2](https://x.com/karpathy)![Image 4: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2125775560517570561/img/GDE8h47dSgwy5uSy?format=jpg&name=medium) 00:00 1.9K 3.6K 30K 3.5M",
-          "createdAt": "2026-12-16T12:20:25.781Z",
-          "url": "https://x.com/karpathy/status/2119114537442189652"
+          "id": "2133250191809712613",
+          "text": "[@swyx](https://x.com/swyx) [Jul 9, 2020](https://x.com/swyx/status/1281424520100737025) 💁‍♂️ How to Play Long Term Games: Systems > Goals Discipline > Motivation Trust > Distrust Principles > Tactics Writing > Reading Vulnerability > Confidence North Stars > Low Hanging Fruit Trends > News Habits > Sprints Questions > Answers Problems > Solutions People > Projects 455 1K 6K",
+          "createdAt": "2026-12-17T07:14:45.609Z",
+          "url": "https://x.com/swyx/status/2133250191809712613"
         },
         {
-          "id": "2116957135661945283",
-          "text": "ished his top YouTube channels: [thume.ca/2026/11/01/you…](https://t.co/NZ3UCNo6cT \"https://thume.ca/2026/11/01/youtube-tier-list-2026/\") Which looked excellent so clearly I had to turn it into TristanTube: [karpathy.ai/tristan-tube/](https://t.co/l0KyW1WdNH \"https://karpathy.ai/tristan-tube/\") 47K super nerdy videos +TV mode for laid back watching. (One-shotted with Claude Code in 3 minutes) [](",
-          "createdAt": "2026-12-16T12:20:25.781Z",
-          "url": "https://x.com/karpathy/status/2116957135661945283"
+          "id": "2132969891343090109",
+          "text": "x.com/swyx) [13h](https://x.com/swyx/status/2133250191809712613) just caught one of the weird bot accounts on our youtube leaking their prompt why do people do this? ![Image 13: Image](https://pbs.twimg.com/media/HZrTlk8bgAA2lrr?format=jpg&name=large) [View media](https://x.com/swyx/status/2133250191809712613/photo/1) [AI.Engineer](https://x.com/aiDotEngineer) 88 1 115 18K",
+          "createdAt": "2026-12-17T07:14:45.609Z",
+          "url": "https://x.com/swyx/status/2132969891343090109"
         },
         {
-          "id": "2109361546505966046",
-          "text": "to 6,454 videos that keep being recommended. *Significantly* better viewing experience, ~2 hours with Opus 5.5: [hackertube.org](https://t.co/xULTGY6VhH \"https://hackertube.org/\") - Excellent Show more ![Image 9: Image](https://pbs.twimg.com/media/HWDnuuCaIAA__wa?format=jpg&name=large) [View media](https://x.com/karpathy/status/2116957135661945283/photo/1) 2.4K 6.7K 53K 6.2M",
-          "createdAt": "2026-12-16T12:20:25.781Z",
-          "url": "https://x.com/karpathy/status/2109361546505966046"
+          "id": "2132643502832169199",
+          "text": "file_images/1888346877428641792/rMxtG84Z_normal.jpg) Latent.Space @latentspacepod Dec 15 🆕 How did Harbor become the de facto standard for AI Agent Evals? When we went to a Harbor meetup in February it was standing room only. By NeurIPS, everyone from frontier labs to university researchers was building benchmarks on it. Harbor now processes over 600 TRILLION 42 2 110 7.9K",
+          "createdAt": "2026-12-17T07:14:45.609Z",
+          "url": "https://x.com/swyx/status/2132643502832169199"
         },
         {
-          "id": "2042334451611693415",
-          "text": "arpathy) [@karpathy](https://x.com/karpathy) [Oct 11](https://x.com/karpathy/status/2109361546505966046) Dusting off this tweet from April because this gap in shared understanding of LLM capability is *widening*. It's now less \"two groups of people speaking past each other\" and more a sharp funnel. - Napkin math somewhere around 6B people (~75% of the population) have barely come Show more [](",
-          "createdAt": "2026-12-16T12:20:25.781Z",
-          "url": "https://x.com/karpathy/status/2042334451611693415"
-        },
-        {
-          "id": "2105909609487872075",
-          "text": "images/1296667294148382721/9Pr6XrPB_normal.jpg) Andrej Karpathy @karpathy Apr 9 Judging by my tl there is a growing gap in understanding of AI capability. The first issue I think is around recency and tier of use. I think a lot of people tried the free tier of ChatGPT somewhere last year and allowed it to inform their views on AI a little too much. This is 2.2K 8.3K 44K 7.1M",
-          "createdAt": "2026-12-16T12:20:25.781Z",
-          "url": "https://x.com/karpathy/status/2105909609487872075"
+          "id": "2132541663084249478",
+          "text": "had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.” [@thesteveway](https://x.com/thesteveway) to [@DannyKurtzman](https://x.com/DannyKurtzman) of [@THE_GOOD_BAD_X](https://x.com/THE_GOOD_BAD_X) when he tried Skydive in ChatGPT 132 11 213 16K",
+          "createdAt": "2026-12-17T07:14:45.609Z",
+          "url": "https://x.com/swyx/status/2132541663084249478"
         }
       ]
     }
