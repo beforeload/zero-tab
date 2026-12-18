@@ -1,6 +1,14 @@
 {
-  "generatedAt": "2026-12-17T07:14:31.318Z",
+  "generatedAt": "2026-12-18T06:31:49.171Z",
   "podcasts": [
+    {
+      "name": "Practical AI",
+      "title": "An AI Agent Walks Into a Bank…",
+      "url": "https://share.transistor.fm/s/687949d4",
+      "guid": "5b4574ef-8303-4d79-87fd-624388b69071",
+      "transcript": "<p>Chris Benson studied finance and became an engineer. Aser Blanco studied engineering and became a banker. Get the two of them together on Practical AI and, naturally, they end up talking about shoes.</p><p>Specifically, how do you give an AI agent permission to spend up to $300 on a pair of shoes and exactly $0 on anything else?</p><p>Aser, now NVIDIA’s Global Head of Banking and Insurance, joins Chris for a lively exploration of what he believes is the biggest transformation in banking sinc…",
+      "publishedAt": "2026-12-17T10:00:00.000Z"
+    },
     {
       "name": "Practical AI",
       "title": "Building Safer AI Agents: Zero Trust & Risk Management",
@@ -24,14 +32,6 @@
       "guid": "ddeffa18-28ec-4837-ab2f-42fa8403c7a9",
       "transcript": "<p>I’ve spent more than forty years writing software. AI agents now write it better than I do. My daughter Athena is fourteen and earns straight A’s in high school. How do I help her choose a career when her AI study partner will likely do that work better than she can?</p><p>Today those agents are my teammates, and I still decide what we’re trying to build. If machines eventually do all the work, where does that leave me? And who earns the money to buy what they make?</p><p>As an AI and autono…",
       "publishedAt": "2026-11-26T10:00:00.000Z"
-    },
-    {
-      "name": "Practical AI",
-      "title": "Building Human-Centered AI",
-      "url": "https://share.transistor.fm/s/bb4dad17",
-      "guid": "3cb337f1-41e8-46b6-b2c4-c7b5da3a0944",
-      "transcript": "<p>How can enterprises adopt AI and agentic systems while keeping people, business value, and trust at the center?</p><p>Chris is joined by Dr. Gautham Pallapa, Principal Director of AI and Innovation at Scotiabank and author of <em>Invaluable</em>, to explore how organizations can approach AI-driven transformation. They discuss identifying meaningful opportunities for AI in highly regulated industries like banking, rethinking developer productivity, and using multi-agent systems to bring diffe…",
-      "publishedAt": "2026-11-19T10:00:00.000Z"
     }
   ]
 }

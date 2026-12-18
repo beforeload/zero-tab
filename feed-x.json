@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-17T07:14:31.318Z",
+  "generatedAt": "2026-12-18T06:31:49.171Z",
   "x": [
     {
-      "name": "Guillermo Rauch",
-      "handle": "rauchg",
+      "name": "Simon Willison",
+      "handle": "simonw",
       "tweets": [
         {
-          "id": "2089179650891432270",
-          "text": "## Guillermo Rauch’s posts",
-          "createdAt": "2026-12-17T07:14:38.964Z",
-          "url": "https://x.com/rauchg/status/2089179650891432270"
+          "id": "2133702879563465154",
+          "text": "## Simon Willison’s posts",
+          "createdAt": "2026-12-18T06:31:53.449Z",
+          "url": "https://x.com/simonw/status/2133702879563465154"
         },
         {
-          "id": "2133355992280887723",
-          "text": "856060249595904/8TfcCN0r_normal.jpg)](https://x.com/rauchg) [Guillermo Rauch](https://x.com/rauchg)[![Image 6: Vercel](https://pbs.twimg.com/profile_images/1767351110228918272/3Pndc5OT_normal.png)](https://x.com/vercel) [@rauchg](https://x.com/rauchg) [Aug 17](https://x.com/rauchg/status/2089179650891432270) [▲.to](https://t.co/BaVgd3k0dc \"https://xn--c1h.to\") 352 294 4.7K 2.7M",
-          "createdAt": "2026-12-17T07:14:38.965Z",
-          "url": "https://x.com/rauchg/status/2133355992280887723"
+          "id": "2133675858108026985",
+          "text": "for you, courtesy of a burst of vibe coding with GPT-6.3 Astra: [tools.simonwillison.net/fits-in-grand-…](https://t.co/vchd2P72QX \"https://tools.simonwillison.net/fits-in-grand-canyon\") [Video 2](https://x.com/simonw) ![Image 4: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2133702839579164672/img/tgi6F7tnUnlqdX4L?format=jpg&name=medium) 00:21 62 6 86 12K",
+          "createdAt": "2026-12-18T06:31:53.449Z",
+          "url": "https://x.com/simonw/status/2133675858108026985"
         },
         {
-          "id": "2133315860152631532",
-          "text": "ef Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years. Excited to build the next chapter of Vercel together [![Image 9: Card image](https://pbs.twimg.com/card_img/2133355993593733120/b-gFT3SD?format=jpg&name=medium) Mark Mildenberger joins Vercel as Chief Legal Officer](https://t.co/Ls52XWNwcL)[From vercel.com](https://t.co/Ls52XWNwcL) 11 8 273 16K",
-          "createdAt": "2026-12-17T07:14:38.965Z",
-          "url": "https://x.com/rauchg/status/2133315860152631532"
+          "id": "2133049126451544567",
+          "text": "ting Datasette Paper, a collaborative Markdown editor plugin for Datasette with deep integration to your existing tables [![Image 6: Card image](https://pbs.twimg.com/card_img/2133675858330357760/bEfPfSIB?format=jpg&name=medium) Datasette Paper, collaborative markdown documents inside of Datasette](https://t.co/QygsFPCOnG)[From datasette.io](https://t.co/QygsFPCOnG) 24 10 38 9.7K",
+          "createdAt": "2026-12-18T06:31:53.449Z",
+          "url": "https://x.com/simonw/status/2133049126451544567"
         },
         {
-          "id": "2133314906212745528",
-          "text": "ith [@awsdevelopers](https://x.com/awsdevelopers), [@github](https://x.com/github), [@OpenAIDevs](https://x.com/OpenAIDevs), [@SpaceXSI](https://x.com/SpaceXSI), and our newest member [@GoogleDeepMind](https://x.com/GoogleDeepMind). [vercel.com/changelog/agen…](https://t.co/mPOt2007yv \"https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents\") 37 6 174 18K",
-          "createdAt": "2026-12-17T07:14:38.965Z",
-          "url": "https://x.com/rauchg/status/2133314906212745528"
+          "id": "2133026223786012790",
+          "text": "educed thread start latency in Codex by ~75% (3.34s to 0.87s on macOS) via more intelligent prewarming. This is the time between hitting Enter in a new thread and kicking off the first model request. ![Image 9: Image](https://pbs.twimg.com/media/HZm6e1hXEAEMXXZ?format=png&name=large) [View media](https://x.com/charliermarsh/status/2132941377189110236/photo/1) 255 38 1K 107K",
+          "createdAt": "2026-12-18T06:31:53.449Z",
+          "url": "https://x.com/simonw/status/2133026223786012790"
         },
         {
-          "id": "2132663978543534086",
-          "text": "ng) Vercel @vercel 12h A two-second stall in our build traces led us to a regression in the Linux kernel, so we patched it and sent the fix upstream. Builds now initialize 2.3s faster on average and 14s faster at P99. [vercel.com/blog/patching-…](https://t.co/Dr66p7PwOY \"https://vercel.com/blog/patching-the-linux-kernel-for-99-faster-build-cache-initialization\") 31 5 177 17K",
-          "createdAt": "2026-12-17T07:14:38.965Z",
-          "url": "https://x.com/rauchg/status/2132663978543534086"
+          "id": "2132631889890713613",
+          "text": "Sprites 2.0 is generally available today. It’s more reliable and performs better (restores are 2x faster!) than Sprites 1.0. Forking is now available, custom images are live, Sprites can finally talk to ![Image 12: Image](https://pbs.twimg.com/media/HZl3ZzhWUAA1h4Q?format=jpg&name=large) [View media](https://x.com/flydotio/status/2132867187635331215/photo/1) 120 27 139 19K",
+          "createdAt": "2026-12-18T06:31:53.449Z",
+          "url": "https://x.com/simonw/status/2132631889890713613"
         }
       ]
     },
@@ -44,32 +44,38 @@
         {
           "id": "1281424520100737025",
           "text": "## Log in or sign up for X",
-          "createdAt": "2026-12-17T07:14:45.609Z",
+          "createdAt": "2026-12-18T06:31:54.312Z",
           "url": "https://x.com/swyx/status/1281424520100737025"
         },
         {
+          "id": "2133743419722019090",
+          "text": "[@swyx](https://x.com/swyx) [Jul 10, 2020](https://x.com/swyx/status/1281424520100737025) 💁‍♂️ How to Play Long Term Games: Systems > Goals Discipline > Motivation Trust > Distrust Principles > Tactics Writing > Reading Vulnerability > Confidence North Stars > Low Hanging Fruit Trends > News Habits > Sprints Questions > Answers Problems > Solutions People > Projects 455 1K 6K",
+          "createdAt": "2026-12-18T06:31:54.312Z",
+          "url": "https://x.com/swyx/status/2133743419722019090"
+        },
+        {
+          "id": "2133601461502419140",
+          "text": "nuously, communicates judiciously, and takes action when needed. [thinkingmachines.ai/news/inkling-i…](https://t.co/zbBCWC9TTM \"https://thinkingmachines.ai/news/inkling-interaction/\") [Video 2](https://x.com/swyx) ![Image 14: Video thumbnail](https://pbs.twimg.com/amplify_video_thumb/2133649314429947904/img/HanpOn7MkC5W8HGv?format=jpg&name=medium) 01:54 55 6 215 11K",
+          "createdAt": "2026-12-18T06:31:54.312Z",
+          "url": "https://x.com/swyx/status/2133601461502419140"
+        },
+        {
+          "id": "2085143944258879784",
+          "text": "2133601461502419140) holy shit, sergey went insane founder mode on GDM ![Image 17: Image](https://pbs.twimg.com/media/HZwTBylbIAQwsJ0?format=jpg&name=large) [View media](https://x.com/swyx/status/2133601461502419140/photo/1) ![Image 18: Image](https://pbs.twimg.com/media/HZwTOCcbgAAUy8H?format=jpg&name=large) [View media](https://x.com/swyx/status/2133601461502419140/photo/2) [](",
+          "createdAt": "2026-12-18T06:31:54.312Z",
+          "url": "https://x.com/swyx/status/2085143944258879784"
+        },
+        {
           "id": "2133250191809712613",
-          "text": "[@swyx](https://x.com/swyx) [Jul 9, 2020](https://x.com/swyx/status/1281424520100737025) 💁‍♂️ How to Play Long Term Games: Systems > Goals Discipline > Motivation Trust > Distrust Principles > Tactics Writing > Reading Vulnerability > Confidence North Stars > Low Hanging Fruit Trends > News Habits > Sprints Questions > Answers Problems > Solutions People > Projects 455 1K 6K",
-          "createdAt": "2026-12-17T07:14:45.609Z",
+          "text": "/pbs.twimg.com/profile_images/2073162797354217472/hNny55eF_normal.jpg) swyx ![Image 20: AI.Engineer](https://pbs.twimg.com/profile_images/2088074761607987200/25voc1vQ_normal.jpg) @swyx Aug 5 ![Image 21: Image](https://pbs.twimg.com/media/HO_rUFqboAAmIbB?format=jpg&name=large) [View media](https://x.com/swyx/status/2085143944258879784/photo/1) sign of the times 87 88 2K 505K",
+          "createdAt": "2026-12-18T06:31:54.312Z",
           "url": "https://x.com/swyx/status/2133250191809712613"
         },
         {
           "id": "2132969891343090109",
-          "text": "x.com/swyx) [13h](https://x.com/swyx/status/2133250191809712613) just caught one of the weird bot accounts on our youtube leaking their prompt why do people do this? ![Image 13: Image](https://pbs.twimg.com/media/HZrTlk8bgAA2lrr?format=jpg&name=large) [View media](https://x.com/swyx/status/2133250191809712613/photo/1) [AI.Engineer](https://x.com/aiDotEngineer) 88 1 115 18K",
-          "createdAt": "2026-12-17T07:14:45.609Z",
+          "text": "m/swyx) [Dec 16](https://x.com/swyx/status/2133250191809712613) just caught one of the weird bot accounts on our youtube leaking their prompt why do people do this? ![Image 24: Image](https://pbs.twimg.com/media/HZrTlk8bgAA2lrr?format=jpg&name=large) [View media](https://x.com/swyx/status/2133250191809712613/photo/1) [AI.Engineer](https://x.com/aiDotEngineer) 108 2 141 22K",
+          "createdAt": "2026-12-18T06:31:54.312Z",
           "url": "https://x.com/swyx/status/2132969891343090109"
-        },
-        {
-          "id": "2132643502832169199",
-          "text": "file_images/1888346877428641792/rMxtG84Z_normal.jpg) Latent.Space @latentspacepod Dec 15 🆕 How did Harbor become the de facto standard for AI Agent Evals? When we went to a Harbor meetup in February it was standing room only. By NeurIPS, everyone from frontier labs to university researchers was building benchmarks on it. Harbor now processes over 600 TRILLION 42 2 110 7.9K",
-          "createdAt": "2026-12-17T07:14:45.609Z",
-          "url": "https://x.com/swyx/status/2132643502832169199"
-        },
-        {
-          "id": "2132541663084249478",
-          "text": "had this when my body started to decline, I would not have had all the mental anguish and self-deprecation that I had. But I’m so grateful that at 35, I now have something I lost forever.” [@thesteveway](https://x.com/thesteveway) to [@DannyKurtzman](https://x.com/DannyKurtzman) of [@THE_GOOD_BAD_X](https://x.com/THE_GOOD_BAD_X) when he tried Skydive in ChatGPT 132 11 213 16K",
-          "createdAt": "2026-12-17T07:14:45.609Z",
-          "url": "https://x.com/swyx/status/2132541663084249478"
         }
       ]
     }
