@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T06:31:49.171Z",
+  "generatedAt": "2026-12-19T06:09:17.978Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -87,99 +87,99 @@
     },
     {
       "name": "OpenAI Blog",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "description": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
-      "content": "<p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>",
-      "publishedAt": "2026-12-17T17:00:00.000Z"
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "description": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "content": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "publishedAt": "2026-12-18T11:30:00.000Z"
     },
     {
       "name": "OpenAI Blog",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "description": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
-      "content": "<p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>",
-      "publishedAt": "2026-12-17T00:00:00.000Z"
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "description": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "content": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
       "name": "OpenAI Blog",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "description": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
-      "content": "<p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>",
-      "publishedAt": "2026-12-16T00:00:00.000Z"
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "description": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+      "content": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+      "publishedAt": "2026-12-18T08:00:00.000Z"
     },
     {
       "name": "OpenAI Blog",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "description": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
-      "content": "<p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>",
-      "publishedAt": "2026-12-16T00:00:00.000Z"
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "description": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+      "content": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
       "name": "OpenAI Blog",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "description": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-      "content": "<p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "description": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "content": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
       "name": "OpenAI Blog",
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "description": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-      "content": "<p>OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.</p>",
-      "publishedAt": "2026-12-15T18:00:00.000Z"
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "description": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+      "content": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+      "publishedAt": "2026-12-18T00:00:00.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "Quoting Gilad Edelman",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "description": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow…",
-      "content": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow…",
-      "publishedAt": "2026-12-18T00:27:27.000Z"
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p> Two new plugins for Datasette Advent today:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li> <li><a href=\"https://github.com/datasette/datasette-open-data-search\">dataset…",
+      "content": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p> Two new plugins for Datasette Advent today:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li> <li><a href=\"https://github.com/datasette/datasette-open-data-search\">dataset…",
+      "publishedAt": "2026-12-18T21:31:00.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "UK mountains in the Grand Canyon",
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "description": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href=\"https://en.wikipedia.org/wiki/Brecon_Beacons\">Brecon Beacons</a> in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.</p> <p>Thanks to GPT-6.3 Astra and <a href=\"htt…",
-      "content": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href=\"https://en.wikipedia.org/wiki/Brecon_Beacons\">Brecon Beacons</a> in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.</p> <p>Thanks to GPT-6.3 Astra and <a href=\"htt…",
-      "publishedAt": "2026-12-17T22:32:19.000Z"
+      "title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "publishedAt": "2026-12-18T19:58:31.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "description": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p> Today's <a href=\"https://datasette.io/advent\">Datasette Advent</a> video is the first by a guest presenter: frequent collaborator <a href=\"https://alexgarcia.xyz\">Alex Garcia</a> demonstrates his collaborative document editing plugin for Datasette, <a href=\"https://github.com/datasette/datasette-paper\">Datasette…",
-      "content": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p> Today's <a href=\"https://datasette.io/advent\">Datasette Advent</a> video is the first by a guest presenter: frequent collaborator <a href=\"https://alexgarcia.xyz\">Alex Garcia</a> demonstrates his collaborative document editing plugin for Datasette, <a href=\"https://github.com/datasette/datasette-paper\">Datasette…",
-      "publishedAt": "2026-12-17T21:14:21.000Z"
+      "title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
+      "publishedAt": "2026-12-18T19:54:46.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "datasette-enrichments-re2 0.2a0",
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0\">datasette-enrichments-re2 0.2a0</a></p> <p>Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's <a href=\"\">re2</a> library.</p> <p>This version adds hints for Datasette Agent (see <a href=\"https://simonwillison.net/2026/Dec/16/datasette-enrichments/\">recent video</a>), a preview of the expected edits, and uses my new <a href=\"…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments-re2/releases/tag/0.2a0\">datasette-enrichments-re2 0.2a0</a></p> <p>Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's <a href=\"\">re2</a> library.</p> <p>This version adds hints for Datasette Agent (see <a href=\"https://simonwillison.net/2026/Dec/16/datasette-enrichments/\">recent video</a>), a preview of the expected edits, and uses my new <a href=\"…",
-      "publishedAt": "2026-12-17T01:02:01.000Z"
+      "title": "ijson-pyodide 3.6.0.post1",
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p> <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p> <p>You can use it in <code>pyproject.t…",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p> <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p> <p>You can use it in <code>pyproject.t…",
+      "publishedAt": "2026-12-18T17:30:39.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "re2-pyodide v1.1.20261208",
-      "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p> <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.</p> <p>It's published as <a href=\"https://pypi.org/project/google-re2/#files\"…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/re2-pyodide/releases/tag/v1.1.20261208\">re2-pyodide v1.1.20261208</a></p> <p>Google's <a href=\"https://github.com/google/re2\">re2</a> library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example) without risk of catastrophic performance edge-cases.</p> <p>It's published as <a href=\"https://pypi.org/project/google-re2/#files\"…",
-      "publishedAt": "2026-12-17T00:42:42.000Z"
+      "title": "datasette-unsafe-root-for-all 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p> <p>A really simple Datasette plugin - here's the full implementation:</p> <pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span> <span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span> <span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_fr…",
+      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p> <p>A really simple Datasette plugin - here's the full implementation:</p> <pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span> <span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span> <span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_fr…",
+      "publishedAt": "2026-12-18T15:33:37.000Z"
     },
     {
       "name": "Simon Willison",
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "description": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p> Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.</p> <p>The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.</p> <p><lite-youtube videoid=\"WpLscCvXOCg\" js-api=\"js-api\" tit…",
-      "content": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p> Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.</p> <p>The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichments for you to run against your data.</p> <p><lite-youtube videoid=\"WpLscCvXOCg\" js-api=\"js-api\" tit…",
-      "publishedAt": "2026-12-16T23:54:15.000Z"
+      "title": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "description": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p> <p><img alt=\"Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a si…",
+      "content": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p> <p><img alt=\"Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a si…",
+      "publishedAt": "2026-12-18T08:03:51.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,22 @@
     },
     {
       "name": "Latent Space",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "description": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "content": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "publishedAt": "2026-12-18T17:59:00.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian/",
+      "description": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "content": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+      "publishedAt": "2026-12-18T15:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
       "url": "https://latent.space/p/ainews-claude-conjectures/",
       "description": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
@@ -260,22 +276,6 @@
       "description": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
       "content": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
       "publishedAt": "2026-12-17T08:45:17.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-      "url": "https://latent.space/p/dyno/",
-      "description": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
-      "content": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a decept...",
-      "publishedAt": "2026-12-17T02:22:56.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-      "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-      "description": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-      "content": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-      "publishedAt": "2026-12-16T05:10:37.000Z"
     },
     {
       "name": "Cursor Blog",
