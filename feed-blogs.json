@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T06:09:17.978Z",
+  "generatedAt": "2026-12-20T06:15:02.197Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,22 @@
     },
     {
       "name": "Simon Willison",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p> A behind-the-scenes look at how <a href=\"https://datasette.io/\">datasette.io</a> runs on top of Datasette, how the new <a href=\"https://datasette.io/advent\">Advent calendar</a> works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also <a href=\"https://simonwill…",
+      "content": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p> A behind-the-scenes look at how <a href=\"https://datasette.io/\">datasette.io</a> runs on top of Datasette, how the new <a href=\"https://datasette.io/advent\">Advent calendar</a> works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also <a href=\"https://simonwill…",
+      "publishedAt": "2026-12-19T23:56:01.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "description": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations…",
+      "content": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations…",
+      "publishedAt": "2026-12-19T21:53:24.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
       "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
       "description": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p> Two new plugins for Datasette Advent today:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li> <li><a href=\"https://github.com/datasette/datasette-open-data-search\">dataset…",
@@ -164,22 +180,6 @@
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p> <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p> <p>You can use it in <code>pyproject.t…",
       "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p> <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own.</p> <p>You can use it in <code>pyproject.t…",
       "publishedAt": "2026-12-18T17:30:39.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p> <p>A really simple Datasette plugin - here's the full implementation:</p> <pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span> <span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span> <span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_fr…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p> <p>A really simple Datasette plugin - here's the full implementation:</p> <pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span> <span class=\"pl-en\">@<span class=\"pl-en\">hookimpl</span></span> <span class=\"pl-k\">def</span> <span class=\"pl-en\">actor_fr…",
-      "publishedAt": "2026-12-18T15:33:37.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Quoting Hang Xu",
-      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
-      "description": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p> <p><img alt=\"Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a si…",
-      "content": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p> <p><img alt=\"Meme comparing three software development approaches as rows of cartoon vehicles, each ending in the same plain pink four-door sedan. WATERFALL: a si…",
-      "publishedAt": "2026-12-18T08:03:51.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,14 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "description": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "content": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
+      "publishedAt": "2026-12-19T06:17:33.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
       "url": "https://latent.space/p/databricks-unity-ontology/",
       "description": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
@@ -268,14 +276,6 @@
       "description": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
       "content": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
       "publishedAt": "2026-12-17T14:07:52.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
-      "description": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
-      "content": "December 16, 2026 — Google reports 140 previously unknown vulnerabilities in Chromium. Access is limited to approved partners.",
-      "publishedAt": "2026-12-17T08:45:17.000Z"
     },
     {
       "name": "Cursor Blog",
