@@ -1,4 +1,47 @@
 {
-  "generatedAt": "2026-12-20T06:15:02.197Z",
-  "x": []
+  "generatedAt": "2026-12-21T07:13:57.829Z",
+  "x": [
+    {
+      "name": "Addy Osmani",
+      "handle": "addyosmani",
+      "tweets": [
+        {
+          "id": "2114604912520921136",
+          "text": "Claude Code [@anthropicai](https://x.com/anthropicai)",
+          "createdAt": "2026-12-21T07:14:05.168Z",
+          "url": "https://x.com/addyosmani/status/2114604912520921136"
+        },
+        {
+          "id": "2134453729986560380",
+          "text": "://pbs.twimg.com/media/HVgF5M4bIAAvLxh?format=jpg&name=medium) Article How the Claude Code team does code review We previously mentioned that Claude writes about 90 percent of the code for Claude Code. So how do we do code review at this scale? Who reads code anyway? What happens if code goes wrong? This post](https://x.com/addyosmani/status/2114604912520921136) 544 3.3K 20K 5.6M",
+          "createdAt": "2026-12-21T07:14:05.169Z",
+          "url": "https://x.com/addyosmani/status/2134453729986560380"
+        },
+        {
+          "id": "2132737146096353512",
+          "text": "it runs before it says it's done. One little script solves this - no more copy-pasting errors. Just add a Stop hook in your repository that automatically fires whenever Claude attempts to complete. You could implement this Show more ![Image 7: Image](https://pbs.twimg.com/media/HZ8ZXICaMAANDMj?format=jpg&name=large) [View media](https://x.com/addyosmani/status/2134453729986560380/photo/1) [](",
+          "createdAt": "2026-12-21T07:14:05.169Z",
+          "url": "https://x.com/addyosmani/status/2132737146096353512"
+        },
+        {
+          "id": "2134195032739754184",
+          "text": "Dec 15 ![Image 9: Article cover image](https://pbs.twimg.com/media/HZjIR-4bkAAiObf?format=png&name=medium) Article How I use Claude Code to build apps TL;DR: Be ambitious. Pick the task you think is too big for Claude and ask for all of it. Then give Claude a way to verify its own work, like letting it run the app and try it. When Claude gets stuck, 157 148 1.2K 84K",
+          "createdAt": "2026-12-21T07:14:05.169Z",
+          "url": "https://x.com/addyosmani/status/2134195032739754184"
+        },
+        {
+          "id": "2133821323004760171",
+          "text": "ith your agent. Claude Code can start your app and click through a journey like a user would. If you put these steps into a \"verify\" skill, Claude can make sure they are followed before code Show more ![Image 11: Image](https://pbs.twimg.com/media/HZ4uisMboAAtMfl?format=jpg&name=large) [View media](https://x.com/addyosmani/status/2134195032739754184/photo/1) 179 132 1.5K 103K",
+          "createdAt": "2026-12-21T07:14:05.169Z",
+          "url": "https://x.com/addyosmani/status/2133821323004760171"
+        },
+        {
+          "id": "2133626124265816114",
+          "text": "## Log in or sign up for X",
+          "createdAt": "2026-12-21T07:14:05.169Z",
+          "url": "https://x.com/addyosmani/status/2133626124265816114"
+        }
+      ]
+    }
+  ]
 }
