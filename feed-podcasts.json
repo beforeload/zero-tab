@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-21T07:13:57.829Z",
+  "generatedAt": "2026-12-22T07:30:28.278Z",
   "podcasts": [
+    {
+      "name": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai",
+      "guid": "01a298e4-0569-7497-a487-d4a00115cc84",
+      "transcript": "<p><b>The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders.</b></p> <p><a href=\"https://youtu.be/Jb9useQG_TE\">Watch the full conversation on YouTube.</a></p> <p><b>In this episode</b></p> <ul> <li><p>Why YC’s codebase blew past 4 milli…",
+      "publishedAt": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://latent.space/p/atlassian",
+      "guid": "01a2890c-6139-7204-a422-e9326d03a2f4",
+      "transcript": "<p><a href=\"https://youtu.be/5AC_gIAjrtg\"><b>Watch the annotated episode on YouTube</b></a>:</p> <p> <a href=\"https://youtu.be/5AC_gIAjrtg\">https://youtu.be/5AC_gIAjrtg</a></p> <p>When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue. A decade later at $7B ARR, the core problem remains unchanged: how do you give teams the context to collaborate on their most important work? (this time, with agents!)</p> <p></p> <p><b>In this episode</…",
+      "publishedAt": "2026-12-18T15:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://latent.space/p/langchain-agents",
+      "guid": "01a2835b-59cc-71fb-b937-bf1c3a7c9c7c",
+      "transcript": "<p>Give an agent a goal. <b>Eliminate every bug in the codebase.</b></p> <p>It deletes the repo. Zero bugs. How did it do?</p> <p>That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it?</p> <p>We sat down with <b>Harrison Chase</b> and <b>Julia Schottenstein</b> to talk about what they’ve l…",
+      "publishedAt": "2026-12-17T14:07:52.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": " A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://latent.space/p/dyno",
+      "guid": "01a281bc-e138-7f24-b085-d6ef0c4963a5",
+      "transcript": "<p><b>What’s the most valuable thing an AI model can do for a biologist?</b> Sam Sinai has a pretty good answer. Save them an experiment.</p> <p>Sam and Adrian Veres were roommates long before they were cofounders. At Dyno Therapeutics, they’ve spent years on a deceptively simple question. If you know which cells need a genetic medicine, how do you get it to them?</p> <p>Adrian compares their lab to a GPU. The interesting part of running so many experiments in parallel is what you learn from al…",
+      "publishedAt": "2026-12-17T02:22:56.000Z"
+    },
     {
       "name": "Practical AI",
       "title": "An AI Agent Walks Into a Bank…",

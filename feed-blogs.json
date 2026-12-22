@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T07:13:57.829Z",
+  "generatedAt": "2026-12-22T07:30:28.278Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -59,8 +59,8 @@
     },
     {
       "name": "Anthropic News",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment…",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work…",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
       "description": "",
       "content": ""
     },
@@ -73,17 +73,57 @@
     },
     {
       "name": "Anthropic News",
-      "title": "Measuring model capabilities for pacing the frontier Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier…",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "title": "Sharing our current approach to aligning Claude We’re publishing two technical reports on our process for alignment. One provides an overview of our alignment training methods, an…",
+      "url": "https://www.anthropic.com/research/aligning-claude",
       "description": "",
       "content": ""
     },
     {
       "name": "Anthropic News",
-      "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, an…",
-      "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+      "title": "Updating Claude’s constitution We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
       "description": "",
       "content": ""
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "description": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+      "content": "<p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p>",
+      "publishedAt": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "description": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+      "content": "<p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>",
+      "publishedAt": "2026-12-21T06:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "description": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+      "content": "<p>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p>",
+      "publishedAt": "2026-12-21T05:44:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "description": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+      "content": "<p>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p>",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "name": "OpenAI Blog",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "description": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+      "content": "<p>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p>",
+      "publishedAt": "2026-12-21T00:00:00.000Z"
     },
     {
       "name": "OpenAI Blog",
@@ -94,44 +134,28 @@
       "publishedAt": "2026-12-18T11:30:00.000Z"
     },
     {
-      "name": "OpenAI Blog",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "description": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
-      "content": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
-      "publishedAt": "2026-12-18T08:00:00.000Z"
+      "name": "Simon Willison",
+      "title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "description": "<blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p> <p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than O…",
+      "content": "<blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p> <p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than O…",
+      "publishedAt": "2026-12-21T23:59:32.000Z"
     },
     {
-      "name": "OpenAI Blog",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "description": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
-      "content": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
-      "publishedAt": "2026-12-18T08:00:00.000Z"
+      "name": "Simon Willison",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "description": "<p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p> <p>The release is overshadowed by Anthropic's <a href=\"https://www.anthropic…",
+      "content": "<p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period.</p> <p>The release is overshadowed by Anthropic's <a href=\"https://www.anthropic…",
+      "publishedAt": "2026-12-21T23:47:39.000Z"
     },
     {
-      "name": "OpenAI Blog",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "description": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
-      "content": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
-      "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "name": "OpenAI Blog",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "description": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
-      "content": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
-      "publishedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "name": "OpenAI Blog",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "description": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
-      "content": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
-      "publishedAt": "2026-12-18T00:00:00.000Z"
+      "name": "Simon Willison",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p> <a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin that adds file storage and management to Datasette.</p> <p>File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like <a href=\"https://github.com/datasette/datasette-files-s3\">datasette-files-s3</a>.</p> <p>Files can be attached to existing…",
+      "content": "<p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p> <a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin that adds file storage and management to Datasette.</p> <p>File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like <a href=\"https://github.com/datasette/datasette-files-s3\">datasette-files-s3</a>.</p> <p>Files can be attached to existing…",
+      "publishedAt": "2026-12-21T20:27:51.000Z"
     },
     {
       "name": "Simon Willison",
@@ -156,30 +180,6 @@
       "description": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations…",
       "content": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations…",
       "publishedAt": "2026-12-19T21:53:24.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-      "description": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p> Two new plugins for Datasette Advent today:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li> <li><a href=\"https://github.com/datasette/datasette-open-data-search\">dataset…",
-      "content": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p> Two new plugins for Datasette Advent today:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table</li> <li><a href=\"https://github.com/datasette/datasette-open-data-search\">dataset…",
-      "publishedAt": "2026-12-18T21:31:00.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette-import-from-url 0.1a1",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "publishedAt": "2026-12-18T19:58:31.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette-open-data-search 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "publishedAt": "2026-12-18T19:54:46.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,30 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "description": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "content": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+      "publishedAt": "2026-12-22T03:18:21.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "description": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "content": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+      "publishedAt": "2026-12-21T19:58:55.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://latent.space/p/yc-ai/",
+      "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "content": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
+      "publishedAt": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
       "url": "https://latent.space/p/ainews-gpt-live-1-2/",
       "description": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
@@ -252,30 +276,6 @@
       "description": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
       "content": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
       "publishedAt": "2026-12-18T15:00:00.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "url": "https://latent.space/p/ainews-claude-conjectures/",
-      "description": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-      "content": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-      "publishedAt": "2026-12-18T03:39:31.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "Top 5 AI Software Development Trends of 2026",
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-      "description": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-      "content": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-      "publishedAt": "2026-12-17T15:00:00.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "url": "https://latent.space/p/langchain-agents/",
-      "description": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
-      "content": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfe...",
-      "publishedAt": "2026-12-17T14:07:52.000Z"
     },
     {
       "name": "Cursor Blog",
