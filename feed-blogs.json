@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:23:49.970Z",
+  "generatedAt": "2026-12-25T07:38:39.944Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,14 @@
     },
     {
       "name": "Simon Willison",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p> <a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p> <p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration…",
+      "content": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p> <a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p> <p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration…",
+      "publishedAt": "2026-12-24T22:58:15.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "description": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p> Datasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p> <p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette Lite</a> - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of suppor…",
@@ -172,14 +180,6 @@
       "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p> <blockquote> <ul> <li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claud…",
       "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p> <blockquote> <ul> <li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claud…",
       "publishedAt": "2026-12-22T23:53:09.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "asgi-gzip 0.4",
-      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementati…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catches up to <a href=\"https://github.com/simonw/asgi-gzip/issues/9\">Starlette's most recent implementati…",
-      "publishedAt": "2026-12-22T23:49:26.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,22 @@
     },
     {
       "name": "Latent Space",
+      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "url": "https://latent.space/p/greptile/",
+      "description": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "content": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
+      "publishedAt": "2026-12-24T19:22:22.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "description": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "content": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+      "publishedAt": "2026-12-24T08:09:05.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
       "url": "https://latent.space/p/openai-agentic-modes/",
       "description": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
@@ -260,22 +276,6 @@
       "description": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
       "content": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
       "publishedAt": "2026-12-21T19:58:55.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "url": "https://latent.space/p/yc-ai/",
-      "description": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
-      "content": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed Y...",
-      "publishedAt": "2026-12-21T16:00:00.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
-      "description": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "content": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-      "publishedAt": "2026-12-19T06:17:33.000Z"
     },
     {
       "name": "Cursor Blog",
