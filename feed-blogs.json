@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T07:38:39.944Z",
+  "generatedAt": "2026-12-26T07:14:07.822Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,30 @@
     },
     {
       "name": "Simon Willison",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "description": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent\">p…",
+      "content": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent\">p…",
+      "publishedAt": "2026-12-26T05:10:47.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "description": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p> <p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves f…",
+      "content": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p> <p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves f…",
+      "publishedAt": "2026-12-25T15:45:33.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "description": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p> <p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\"…",
+      "content": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p> <p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\"…",
+      "publishedAt": "2026-12-25T11:31:54.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
       "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
       "description": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p> <a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p> <p>In today's <a href=\"https://simonwillison.net/series/advent-2026/\">Datasette Advent</a> video Alex shows how it works, its integration…",
@@ -156,30 +180,6 @@
       "description": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p> <p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the p…",
       "content": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p> <p>When I started the Claude Code team, we built six-month roadmaps to plot the course for where the p…",
       "publishedAt": "2026-12-23T10:29:47.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "description": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p> Alex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flig…",
-      "content": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p> Alex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasette Advent video</a> he uses it to track down a slow SQL query in a dashboard built on 7 million flig…",
-      "publishedAt": "2026-12-22T23:58:27.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "datasette-export-database 0.3a3",
-      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p> <blockquote> <ul> <li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li> </ul> </blockquote> <p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p> <blockquote> <ul> <li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li> </ul> </blockquote> <p>Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>",
-      "publishedAt": "2026-12-22T23:57:20.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "llm-anthropic 0.32",
-      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "description": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p> <blockquote> <ul> <li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claud…",
-      "content": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p> <blockquote> <ul> <li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://simonwillison.net/tags/anthropic\">anthropic</a>, <a href=\"https://simonwillison.net/tags/claude\">claud…",
-      "publishedAt": "2026-12-22T23:53:09.000Z"
     },
     {
       "name": "Julia Evans",
