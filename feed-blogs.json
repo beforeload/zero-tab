@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T08:03:01.596Z",
+  "generatedAt": "2026-12-29T08:17:45.097Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -231,6 +231,22 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "description": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "content": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "publishedAt": "2026-12-29T06:27:20.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "url": "https://latent.space/p/ai-media-2026/",
+      "description": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "content": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+      "publishedAt": "2026-12-28T15:00:00.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
       "url": "https://latent.space/p/goodfire-2/",
       "description": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
@@ -260,22 +276,6 @@
       "description": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
       "content": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
       "publishedAt": "2026-12-23T15:00:00.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] The $100M market for your company's data",
-      "url": "https://latent.space/p/ainews-openhands-micro1/",
-      "description": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-      "content": "December 22, 2026 — A founder got $25K for his codebase. One of OpenHands’ biggest customers wants the whole company.",
-      "publishedAt": "2026-12-23T07:44:11.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "description": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-      "content": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-      "publishedAt": "2026-12-22T03:18:21.000Z"
     },
     {
       "name": "Cursor Blog",

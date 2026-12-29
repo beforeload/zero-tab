@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-28T08:03:01.596Z",
+  "generatedAt": "2026-12-29T08:17:45.097Z",
   "hasData": true,
   "counts": {
-    "xBuilders": 2,
-    "xTweets": 16,
+    "xBuilders": 0,
+    "xTweets": 0,
     "blogs": 42,
     "podcasts": 4
   },
@@ -13,6 +13,8 @@
     "x:@rauchg: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/rauchg",
     "x:@simonw: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/simonw",
     "x:@addyosmani: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/addyosmani",
+    "x:@swyx: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/swyx",
+    "x:@karpathy: HTTP 429 for https://syndication.twitter.com/srv/timeline-profile/screen-name/karpathy",
     "podcast:Latent Space: HTTP 403 for https://api.substack.com/feed/podcast/1084089.rss"
   ]
 }
