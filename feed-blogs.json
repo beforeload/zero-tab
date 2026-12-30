@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T08:17:45.097Z",
+  "generatedAt": "2026-12-30T07:53:01.044Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,30 @@
     },
     {
       "name": "Simon Willison",
+      "title": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "description": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/3d-printing\">3d-printing</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"htt…",
+      "content": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/3d-printing\">3d-printing</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"htt…",
+      "publishedAt": "2026-12-30T01:28:11.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "description": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never wanted to be a software engineer, or an artisanal coder.</p> <p>As a kid? I wanted to be an <em>inve…",
+      "content": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never wanted to be a software engineer, or an artisanal coder.</p> <p>As a kid? I wanted to be an <em>inve…",
+      "publishedAt": "2026-12-30T01:19:23.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "description": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img src=\"https://static.simonwillison.net/static/2026/datasette-advent-grid.webp\" alt=\"A grid of 25 video thumbnails - day one is Large CSV import…",
+      "content": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img src=\"https://static.simonwillison.net/static/2026/datasette-advent-grid.webp\" alt=\"A grid of 25 video thumbnails - day one is Large CSV import…",
+      "publishedAt": "2026-12-29T20:24:35.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "Publishing Git repos with a static site generator",
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "description": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p> Lovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static fi…",
@@ -156,30 +180,6 @@
       "description": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can't Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p> <p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short…",
       "content": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can't Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p> <p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short…",
       "publishedAt": "2026-12-27T10:05:56.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-      "description": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent\">p…",
-      "content": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-checks-and-overseers-and-often-seem-focused-on-appearing-compliant-rather-than-underlying-intent\">p…",
-      "publishedAt": "2026-12-26T05:10:47.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Pelican brass band Christmas carols",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "description": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p> <p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves f…",
-      "content": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p> <p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican carol concert. On a snowy pier at dusk, nine 3D-rendered brown pelicans in festive hats and scarves f…",
-      "publishedAt": "2026-12-25T15:45:33.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-      "description": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p> <p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\"…",
-      "content": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.</p> <p>The plugin built in the video is <a href=\"https://github.com/datasette/datasette-sparklines\"…",
-      "publishedAt": "2026-12-25T11:31:54.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,14 @@
     },
     {
       "name": "Latent Space",
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://latent.space/p/dailygram/",
+      "description": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "content": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
+      "publishedAt": "2026-12-29T21:57:06.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
       "url": "https://latent.space/p/ainews-declaude/",
       "description": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
@@ -268,14 +276,6 @@
       "description": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
       "content": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
       "publishedAt": "2026-12-24T08:09:05.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-      "url": "https://latent.space/p/openai-agentic-modes/",
-      "description": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-      "content": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-      "publishedAt": "2026-12-23T15:00:00.000Z"
     },
     {
       "name": "Cursor Blog",
