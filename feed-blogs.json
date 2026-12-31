@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:53:01.044Z",
+  "generatedAt": "2026-12-31T07:55:58.024Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,14 @@
     },
     {
       "name": "Simon Willison",
+      "title": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "description": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/hlntnr/status/2138042531569188966\">Helen Toner</a>, responding to Google's frustrating…",
+      "content": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/hlntnr/status/2138042531569188966\">Helen Toner</a>, responding to Google's frustrating…",
+      "publishedAt": "2026-12-30T12:44:22.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "Jarvis",
       "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
       "description": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/tags/3d-printing\">3d-printing</a>, <a href=\"https://simonwillison.net/tags/ai\">ai</a>, <a href=\"htt…",
@@ -172,14 +180,6 @@
       "description": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p> <blockquote> <p>Many of the people…",
       "content": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p> <blockquote> <p>Many of the people…",
       "publishedAt": "2026-12-27T11:54:04.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "description": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can't Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p> <p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short…",
-      "content": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can't Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p> <p>It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short…",
-      "publishedAt": "2026-12-27T10:05:56.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,30 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "description": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "content": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+      "publishedAt": "2026-12-31T06:33:49.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+      "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+      "description": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "content": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+      "publishedAt": "2026-12-30T22:45:31.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "description": "December 29, 2026 — CFP closes tomorrow!",
+      "content": "December 29, 2026 — CFP closes tomorrow!",
+      "publishedAt": "2026-12-30T10:40:07.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
       "url": "https://latent.space/p/dailygram/",
       "description": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
@@ -252,30 +276,6 @@
       "description": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
       "content": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
       "publishedAt": "2026-12-28T15:00:00.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "url": "https://latent.space/p/goodfire-2/",
-      "description": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
-      "content": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a b...",
-      "publishedAt": "2026-12-26T23:44:20.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
-      "url": "https://latent.space/p/greptile/",
-      "description": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
-      "content": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to...",
-      "publishedAt": "2026-12-24T19:22:22.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "url": "https://latent.space/p/ainews-agent-oversight/",
-      "description": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "content": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-      "publishedAt": "2026-12-24T08:09:05.000Z"
     },
     {
       "name": "Cursor Blog",
