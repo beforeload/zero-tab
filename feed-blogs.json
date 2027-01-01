@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:55:58.024Z",
+  "generatedAt": "2027-01-01T08:12:20.160Z",
   "blogs": [
     {
       "name": "Anthropic Engineering",
@@ -135,6 +135,30 @@
     },
     {
       "name": "Simon Willison",
+      "title": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "description": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. </p> <p>A lot of people assume people making stuff are constantly getting drowned in compliments. It's actual…",
+      "content": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. </p> <p>A lot of people assume people making stuff are constantly getting drowned in compliments. It's actual…",
+      "publishedAt": "2027-01-01T01:39:12.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "description": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p> unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href=\"https://nitro.build/\">Nitro</a>, <a href=\"https://h3.dev/\">H3</a>, and <a href=\"https://github.com/unjs\">UnJS</a>.</p> <p>I've previously experimented with <a href=\"\">v86</a> for running Lin…",
+      "content": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p> unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href=\"https://nitro.build/\">Nitro</a>, <a href=\"https://h3.dev/\">H3</a>, and <a href=\"https://github.com/unjs\">UnJS</a>.</p> <p>I've previously experimented with <a href=\"\">v86</a> for running Lin…",
+      "publishedAt": "2026-12-31T23:47:39.000Z"
+    },
+    {
+      "name": "Simon Willison",
+      "title": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "description": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p> <p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI\" embarrassment</a> by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service <a href=\"https://spacexsi.com/legal/terms-of-service/previous-2026-10-12\">on October 12th</a>) just <a href=\"https://spacexsi.com/news/grok-5\">announced Grok 5</a>.</p> <…",
+      "content": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p> <p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI\" embarrassment</a> by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service <a href=\"https://spacexsi.com/legal/terms-of-service/previous-2026-10-12\">on October 12th</a>) just <a href=\"https://spacexsi.com/news/grok-5\">announced Grok 5</a>.</p> <…",
+      "publishedAt": "2026-12-31T23:33:36.000Z"
+    },
+    {
+      "name": "Simon Willison",
       "title": "Quoting Helen Toner",
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "description": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitter.com/hlntnr/status/2138042531569188966\">Helen Toner</a>, responding to Google's frustrating…",
@@ -156,30 +180,6 @@
       "description": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never wanted to be a software engineer, or an artisanal coder.</p> <p>As a kid? I wanted to be an <em>inve…",
       "content": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never wanted to be a software engineer, or an artisanal coder.</p> <p>As a kid? I wanted to be an <em>inve…",
       "publishedAt": "2026-12-30T01:19:23.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "description": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img src=\"https://static.simonwillison.net/static/2026/datasette-advent-grid.webp\" alt=\"A grid of 25 video thumbnails - day one is Large CSV import…",
-      "content": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img src=\"https://static.simonwillison.net/static/2026/datasette-advent-grid.webp\" alt=\"A grid of 25 video thumbnails - day one is Large CSV import…",
-      "publishedAt": "2026-12-29T20:24:35.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Publishing Git repos with a static site generator",
-      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "description": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p> Lovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static fi…",
-      "content": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p> Lovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_protocol\">dumb protocol</a>\", which supports serving a read-only copy of a repository using static fi…",
-      "publishedAt": "2026-12-27T12:25:25.000Z"
-    },
-    {
-      "name": "Simon Willison",
-      "title": "Endings and Beginnings",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "description": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p> <blockquote> <p>Many of the people…",
-      "content": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction:</p> <blockquote> <p>Many of the people…",
-      "publishedAt": "2026-12-27T11:54:04.000Z"
     },
     {
       "name": "Julia Evans",
@@ -231,6 +231,22 @@
     },
     {
       "name": "Latent Space",
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "description": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "content": "December 31, 2026 — Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "publishedAt": "2027-01-01T02:03:22.000Z"
+    },
+    {
+      "name": "Latent Space",
+      "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "url": "https://latent.space/p/2026-recap/",
+      "description": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "content": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) (",
+      "publishedAt": "2026-12-31T21:37:40.000Z"
+    },
+    {
+      "name": "Latent Space",
       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
       "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
       "description": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
@@ -260,22 +276,6 @@
       "description": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
       "content": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founder of Daily and Head of Open Source at Deepgram, bui...",
       "publishedAt": "2026-12-29T21:57:06.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
-      "url": "https://latent.space/p/ainews-declaude/",
-      "description": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
-      "content": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
-      "publishedAt": "2026-12-29T06:27:20.000Z"
-    },
-    {
-      "name": "Latent Space",
-      "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-      "url": "https://latent.space/p/ai-media-2026/",
-      "description": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-      "content": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-      "publishedAt": "2026-12-28T15:00:00.000Z"
     },
     {
       "name": "Cursor Blog",
